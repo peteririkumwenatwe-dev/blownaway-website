@@ -1,0 +1,24 @@
+{
+  "items": [
+    {
+      "kind": "lighting",
+      "photo": "",
+      "title_en": "EARR church hall lighting",
+      "title_rw": "Amatara y'inzu y'urusengero rwa EARR",
+      "subtitle_en": "Lighting installation · Kigali",
+      "subtitle_rw": "Gushyiraho amatara · Kigali",
+      "story_en": "",
+      "story_rw": ""
+    },
+    {
+      "kind": "cold",
+      "photo": "",
+      "title_en": "Cold room sliding door",
+      "title_rw": "Urugi runyerera rw'icyumba gikonje",
+      "subtitle_en": "Cold room upgrade · Kigali",
+      "subtitle_rw": "Kuvugurura icyumba gikonje · Kigali",
+      "story_en": "We converted the cold room door into a sliding door, so it saves space and closes tightly.",
+      "story_rw": "Twahinduye urugi rw'icyumba gikonje ruba urugi runyerera, rutwara umwanya muto kandi rufunga neza."
+    }
+  ]
+}

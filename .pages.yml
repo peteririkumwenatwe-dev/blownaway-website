@@ -1,0 +1,177 @@
+# Pages CMS setup: open https://app.pagescms.org, sign in with GitHub, pick this repository.
+media:
+  input: site/img/uploads
+  output: /img/uploads
+
+content:
+  - name: business
+    label: "1. Business details & prices"
+    type: file
+    path: content/settings.json
+    fields:
+      - name: contact
+        label: Contact details
+        type: object
+        fields:
+          - { name: phone, label: "Phone number (as people read it)", type: string, description: "e.g. 0785 848 639" }
+          - { name: whatsapp, label: "WhatsApp number with country code", type: string, description: "e.g. 250785848639 — used for all WhatsApp buttons" }
+          - { name: email, label: Email, type: string }
+          - { name: area, label: "Where you are based", type: string, description: "e.g. Kicukiro, Gatenga" }
+      - name: plans
+        label: Maintenance plans
+        type: object
+        description: "Leave a price empty to show 'Price on request'."
+        fields:
+          - { name: essential_price, label: "Essential plan price (RWF per month)", type: string, description: "Just the number, e.g. 25,000" }
+          - { name: standard_price, label: "Standard plan price (RWF per month)", type: string }
+          - { name: full_price, label: "Full care plan price (RWF per month)", type: string }
+          - { name: every_months, label: "AC service every how many months?", type: string, description: "e.g. 3" }
+          - { name: response_hours, label: "Full care: priority response within how many hours?", type: string, description: "e.g. 24" }
+
+  - name: answers
+    label: "2. Answers & short texts"
+    type: file
+    path: content/answers.json
+    description: "Empty answers show 'Ask us on WhatsApp'. Write English first; Kinyarwanda is used on the /rw/ pages."
+    fields:
+      - { name: ac_service_en, label: "How often should an AC be serviced? — English", type: text }
+      - { name: ac_service_rw, label: "How often should an AC be serviced? — Kinyarwanda", type: text }
+      - { name: guarantee_en, label: "Do you give a guarantee on your work? — English", type: text }
+      - { name: guarantee_rw, label: "Do you give a guarantee on your work? — Kinyarwanda", type: text }
+      - { name: payment_en, label: "How do I pay? — English", type: text }
+      - { name: payment_rw, label: "How do I pay? — Kinyarwanda", type: text }
+      - { name: ac_supply_en, label: "Do you supply the AC unit? — English", type: text }
+      - { name: ac_supply_rw, label: "Do you supply the AC unit? — Kinyarwanda", type: text }
+      - { name: ac_install_time_en, label: "How long does an AC installation take? — English", type: text }
+      - { name: ac_install_time_rw, label: "How long does an AC installation take? — Kinyarwanda", type: text }
+      - { name: cold_room_time_en, label: "How long does a new cold room take? — English", type: text }
+      - { name: cold_room_time_rw, label: "How long does a new cold room take? — Kinyarwanda", type: text }
+      - { name: audit_price_en, label: "How much does the full energy audit cost? — English", type: text }
+      - { name: audit_price_rw, label: "How much does the full energy audit cost? — Kinyarwanda", type: text }
+      - { name: ac_clean_tip_en, label: "AC page tip: how often to clean the filter (empty = hidden) — English", type: text }
+      - { name: ac_clean_tip_rw, label: "AC page tip: how often to clean the filter (empty = hidden) — Kinyarwanda", type: text }
+      - { name: hours_en, label: "Your working hours (Contact page) — English", type: text }
+      - { name: hours_rw, label: "Your working hours (Contact page) — Kinyarwanda", type: text }
+      - { name: story_en, label: "About us: why you started the company, 2–3 sentences (empty = hidden) — English", type: text }
+      - { name: story_rw, label: "About us: why you started the company, 2–3 sentences (empty = hidden) — Kinyarwanda", type: text }
+
+  - name: projects
+    label: "3. Projects (Our work)"
+    type: file
+    path: content/projects.json
+    description: "The first 3 projects also show on the home page. Drag to reorder."
+    fields:
+      - name: items
+        label: Projects
+        type: object
+        list: true
+        fields:
+          - name: kind
+            label: Type of work
+            type: select
+            options:
+              values:
+                - { value: ac, label: "AC" }
+                - { value: cold, label: "Cold rooms" }
+                - { value: electrical, label: "Electrical" }
+                - { value: lighting, label: "Lighting" }
+                - { value: energy, label: "Energy" }
+          - { name: photo, label: Photo, type: image }
+          - { name: title_en, label: "Title — English", type: string, required: true }
+          - { name: title_rw, label: "Title — Kinyarwanda", type: string }
+          - { name: subtitle_en, label: "Service · Area — English", type: string, description: "e.g. AC installation · Nyarutarama" }
+          - { name: subtitle_rw, label: "Service · Area — Kinyarwanda", type: string }
+          - { name: story_en, label: "Short story — English", type: text, description: "Need · what we did · result" }
+          - { name: story_rw, label: "Short story — Kinyarwanda", type: text }
+
+  - name: reviews
+    label: "4. Client reviews"
+    type: file
+    path: content/reviews.json
+    description: "Only real reviews, with the client's permission. The section is hidden while the list is empty."
+    fields:
+      - name: items
+        label: Reviews
+        type: object
+        list: true
+        fields:
+          - name: kind
+            label: Client type
+            type: select
+            options:
+              values:
+                - { value: church, label: Church }
+                - { value: home, label: Home }
+                - { value: business, label: Business }
+                - { value: hotel, label: Hotel }
+                - { value: office, label: Office }
+                - { value: school, label: School }
+          - { name: quote_en, label: "What they said — English", type: text, required: true }
+          - { name: quote_rw, label: "What they said — Kinyarwanda", type: text }
+          - { name: name, label: Client name, type: string }
+          - { name: place, label: "Organisation or area", type: string }
+
+  - name: team
+    label: "5. Team (About us)"
+    type: file
+    path: content/team.json
+    fields:
+      - name: items
+        label: Team members
+        type: object
+        list: true
+        fields:
+          - { name: name, label: Name, type: string, required: true }
+          - { name: photo, label: Portrait photo, type: image }
+          - { name: role_en, label: "Role — English", type: string }
+          - { name: role_rw, label: "Role — Kinyarwanda", type: string }
+
+  - name: photos
+    label: "6. Photos on the pages"
+    type: file
+    path: content/photos.json
+    description: "Each spot is used on both the English and Kinyarwanda page. Empty = grey placeholder box."
+    fields:
+      - { name: about_1, label: "About us — Photo: the team at work", type: image }
+      - { name: ac_installation_maintenance_1, label: "AC page — Photo: AC indoor unit we installed", type: image }
+      - { name: ac_installation_maintenance_2, label: "AC page — Photo: client WhatsApp chat", type: image }
+      - { name: ac_installation_maintenance_3, label: "AC page — Photo: technician measuring room", type: image }
+      - { name: ac_installation_maintenance_4, label: "AC page — Photo: quote", type: image }
+      - { name: ac_installation_maintenance_5, label: "AC page — Photo: finished install", type: image }
+      - { name: cold_rooms_1, label: "Cold rooms page — Photo: cold room door or inside a cold room", type: image }
+      - { name: cold_rooms_2, label: "Cold rooms page — Photo: empty space before", type: image }
+      - { name: cold_rooms_3, label: "Cold rooms page — Photo: drawing or plan", type: image }
+      - { name: cold_rooms_4, label: "Cold rooms page — Photo: installation in progress", type: image }
+      - { name: cold_rooms_5, label: "Cold rooms page — Photo: service visit", type: image }
+      - { name: contact_1, label: "Contact — Map: {{s.area}}", type: image }
+      - { name: electrical_installation_1, label: "Electrical page — Photo: neat distribution board we installed", type: image }
+      - { name: electrical_installation_2, label: "Electrical page — Photo: site visit", type: image }
+      - { name: electrical_installation_3, label: "Electrical page — Photo: circuit plan", type: image }
+      - { name: electrical_installation_4, label: "Electrical page — Photo: wiring work", type: image }
+      - { name: electrical_installation_5, label: "Electrical page — Photo: testing with meter", type: image }
+      - { name: energy_audit_1, label: "Energy audit page — Photo: engineer checking equipment with a meter", type: image }
+      - { name: energy_audit_2, label: "Energy audit page — Photo: walk-through", type: image }
+      - { name: energy_audit_3, label: "Energy audit page — Photo: meter reading", type: image }
+      - { name: energy_audit_4, label: "Energy audit page — Photo: report", type: image }
+      - { name: energy_audit_5, label: "Energy audit page — Photo: follow-up visit", type: image }
+      - { name: index_1, label: "Home page — Hero photo: our technician installing an AC unit (landscape, daylight)", type: image }
+      - { name: index_2, label: "Home page — Photo: AC indoor unit installed on a wall", type: image }
+      - { name: index_3, label: "Home page — Photo: cold room door or inside a cold room", type: image }
+      - { name: index_4, label: "Home page — Photo: neat distribution board", type: image }
+      - { name: index_5, label: "Home page — Photo: church hall lighting – after", type: image }
+      - { name: index_6, label: "Home page — Photo: engineer checking equipment with a meter", type: image }
+      - { name: index_7, label: "Home page — Photo: phone with WhatsApp chat", type: image }
+      - { name: index_8, label: "Home page — Photo: technician arriving", type: image }
+      - { name: index_9, label: "Home page — Photo: technician checking AC", type: image }
+      - { name: index_10, label: "Home page — Photo: quote on paper or phone", type: image }
+      - { name: index_11, label: "Home page — Photo: finished job, happy client", type: image }
+      - { name: index_12, label: "Home page — Photo: meeting with a manager", type: image }
+      - { name: index_13, label: "Home page — Photo: measuring equipment", type: image }
+      - { name: index_14, label: "Home page — Photo: report document", type: image }
+      - { name: index_15, label: "Home page — Photo: team installing", type: image }
+      - { name: index_16, label: "Home page — Photo: service visit", type: image }
+      - { name: lighting_1, label: "Lighting page — Photo: church hall lighting – after", type: image }
+      - { name: lighting_2, label: "Lighting page — Photo: hall before", type: image }
+      - { name: lighting_3, label: "Lighting page — Photo: lighting plan", type: image }
+      - { name: lighting_4, label: "Lighting page — Photo: installing lights", type: image }
+      - { name: lighting_5, label: "Lighting page — Photo: stage lit for worship", type: image }
