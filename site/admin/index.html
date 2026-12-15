@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Inbox · Blown Away admin</title>
+<link rel="icon" href="/img/ac-buddy.jpg">
+<style>
+:root{--navy:#0e2a7a;--orange:#ff8a1f;--ink:#14171f;--muted:#5d6472;--line:#e3e5ea;--bg:#f6f7f9;--green:#1f8a4c;--red:#b42318}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{margin:0;font:16px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--ink);background:var(--bg)}
+header{background:var(--navy);color:#fff;padding:14px 18px;display:flex;align-items:center;gap:12px;position:sticky;top:0;z-index:2}
+header b{font-size:18px}header span{opacity:.75;font-size:14px}
+header #refresh{margin-left:auto}
+main{max-width:980px;margin:0 auto;padding:18px}
+button,select,input,textarea{font:inherit}
+button{border:0;border-radius:10px;padding:9px 14px;cursor:pointer;background:#e9ebf0;color:var(--ink);font-weight:600}
+button.primary{background:var(--orange);color:#111}
+header button{background:rgba(255,255,255,.15);color:#fff}
+.login{max-width:360px;margin:12vh auto;background:#fff;border:1px solid var(--line);border-radius:16px;padding:24px;display:grid;gap:12px}
+.login input{padding:12px;border:1px solid var(--line);border-radius:10px}
+.err{color:var(--red);min-height:1.2em;margin:0}
+.bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:14px}
+.bar button[aria-pressed=true]{background:var(--navy);color:#fff}
+.bar input{flex:1 1 200px;padding:9px 12px;border:1px solid var(--line);border-radius:10px}
+.count{color:var(--muted);font-size:14px;margin-bottom:10px}
+.card{background:#fff;border:1px solid var(--line);border-left:5px solid var(--orange);border-radius:14px;padding:14px 16px;margin-bottom:12px;display:grid;gap:8px}
+.card.called{border-left-color:#3b6fe0}.card.done{border-left-color:var(--green);opacity:.8}
+.top{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.tag{font-size:12px;font-weight:800;letter-spacing:.06em;padding:3px 8px;border-radius:99px;background:#fff1e3;color:#9a4a00;text-transform:uppercase}
+.tag.question{background:#e8efff;color:#1b3fa0}.tag.newsletter{background:#e6f6ec;color:#17683a}
+.when{color:var(--muted);font-size:14px;margin-left:auto}
+.who{font-weight:700;font-size:17px}
+.facts{display:flex;flex-wrap:wrap;gap:4px 16px;color:var(--muted);font-size:14px}
+.msg{white-space:pre-wrap;background:var(--bg);border-radius:10px;padding:10px}
+.actions{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.actions a{text-decoration:none;font-weight:600;font-size:14px;padding:8px 12px;border-radius:10px;background:#e6f6ec;color:#17683a}
+.actions a.call{background:#e8efff;color:#1b3fa0}
+.actions select{padding:8px;border-radius:10px;border:1px solid var(--line)}
+.actions .del{margin-left:auto;background:none;color:var(--red);font-size:14px}
+textarea{width:100%;min-height:44px;padding:8px 10px;border:1px solid var(--line);border-radius:10px;resize:vertical}
+.empty{text-align:center;color:var(--muted);padding:40px 0}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.saved{color:var(--green);font-size:13px}
+</style>
+</head>
+<body>
+<div id="login" class="login" hidden>
+  <b style="font-size:20px">Blown Away · Inbox</b>
+  <span style="color:var(--muted)">Bookings, questions and newsletter sign-ups from the website.</span>
+  <form id="login-form" style="display:grid;gap:10px">
+    <label for="pw">Admin password</label>
+    <input id="pw" type="password" autocomplete="current-password" required>
+    <button class="primary" type="submit">Open inbox</button>
+  </form>
+  <p class="err" id="login-err" aria-live="polite"></p>
+</div>
+
+<div id="app" hidden>
+  <header><b>Inbox</b><span id="sub"></span><button type="button" id="refresh">Refresh</button><button type="button" id="logout">Log out</button></header>
+  <main>
+    <div class="bar" role="group" aria-label="Filter">
+      <button type="button" data-f="open" aria-pressed="true">To do</button>
+      <button type="button" data-f="all" aria-pressed="false">All</button>
+      <button type="button" data-f="booking" aria-pressed="false">Bookings</button>
+      <button type="button" data-f="question" aria-pressed="false">Questions</button>
+      <button type="button" data-f="newsletter" aria-pressed="false">Newsletter</button>
+      <button type="button" data-f="done" aria-pressed="false">Done</button>
+      <input id="search" type="search" placeholder="Search name, phone, area…">
+    </div>
+    <p class="err" id="app-err" aria-live="polite"></p>
+    <div class="count" id="count"></div>
+    <div id="list"></div>
+  </main>
+</div>
+
+<script>
+(function(){
+  var $=function(id){return document.getElementById(id)};
+  var KEY='ba-admin', pw='', entries=[], filter='open';
+  try{pw=sessionStorage.getItem(KEY)||''}catch(e){}
+  var LABEL={booking:'Booking',question:'Question',newsletter:'Newsletter'};
+
+  function api(method,body){
+    return fetch('/api/admin/entries',{method:method,headers:{'authorization':'Bearer '+pw,'content-type':'application/json'},body:body?JSON.stringify(body):undefined})
+      .then(function(r){return r.json().catch(function(){return {}}).then(function(d){if(!r.ok){var e=new Error(d.error||('Error '+r.status));e.status=r.status;throw e;}return d;});});
+  }
+  function showLogin(msg){$('app').hidden=true;$('login').hidden=false;$('login-err').textContent=msg||'';$('pw').focus();}
+  function load(){
+    $('app-err').textContent='';
+    return api('GET').then(function(d){entries=d.entries||[];$('login').hidden=true;$('app').hidden=false;render();})
+      .catch(function(e){if(e.status===401){pw='';try{sessionStorage.removeItem(KEY)}catch(x){}showLogin('Wrong password.');}else if(!$('app').hidden){$('app-err').textContent=e.message;}else showLogin(e.message);});
+  }
+  function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]});}
+  function digits(p){p=String(p||'').replace(/\D/g,'');if(p.indexOf('0')===0)p='250'+p.slice(1);return p;}
+  function when(s){var d=new Date(String(s).replace(' ','T')+'Z');return isNaN(d)?s:d.toLocaleString(undefined,{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'});}
+  function visible(){
+    var q=$('search').value.trim().toLowerCase();
+    return entries.filter(function(e){
+      if(filter==='open'&&e.status==='done')return false;
+      if(filter==='done'&&e.status!=='done')return false;
+      if(LABEL[filter]&&e.type!==filter)return false;
+      if(q){var t=[e.name,e.phone,e.area,e.service,e.building,e.message,e.note].join(' ').toLowerCase();if(t.indexOf(q)<0)return false;}
+      return true;
+    });
+  }
+  function render(){
+    var open=entries.filter(function(e){return e.status==='new'}).length;
+    $('sub').textContent=open+' new';
+    var list=visible();
+    $('count').textContent=list.length+' shown of '+entries.length;
+    if(!list.length){$('list').innerHTML='<p class="empty">Nothing here yet. New entries from the website appear here.</p>';return;}
+    $('list').innerHTML=list.map(function(e){
+      var facts=[];
+      if(e.service)facts.push('<span>Service: <b>'+esc(e.service)+'</b></span>');
+      if(e.building)facts.push('<span>Building: '+esc(e.building)+'</span>');
+      if(e.area)facts.push('<span>Area: '+esc(e.area)+'</span>');
+      if(e.day)facts.push('<span>Preferred day: '+esc(e.day)+'</span>');
+      if(e.lang)facts.push('<span>'+(e.lang==='rw'?'Kinyarwanda':'English')+' page</span>');
+      var ph=digits(e.phone);
+      return '<article class="card '+esc(e.status)+'" data-id="'+e.id+'">'
+        +'<div class="top"><span class="tag '+esc(e.type)+'">'+(LABEL[e.type]||esc(e.type))+'</span><span class="who">'+(esc(e.name)||'(no name)')+'</span>'+(e.phone?'<span>'+esc(e.phone)+'</span>':'')+'<span class="when">'+esc(when(e.created_at))+'</span></div>'
+        +(facts.length?'<div class="facts">'+facts.join('')+'</div>':'')
+        +(e.message?'<div class="msg">'+esc(e.message)+'</div>':'')
+        +'<div class="actions">'
+        +(ph?'<a href="https://wa.me/'+ph+'" target="_blank" rel="noopener">WhatsApp</a><a class="call" href="tel:+'+ph+'">Call</a>':'')
+        +'<label class="sr" for="st'+e.id+'">Status</label><select id="st'+e.id+'" data-k="status"><option value="new"'+(e.status==='new'?' selected':'')+'>New</option><option value="called"'+(e.status==='called'?' selected':'')+'>Contacted</option><option value="done"'+(e.status==='done'?' selected':'')+'>Done</option></select>'
+        +'<span class="saved" aria-live="polite"></span>'
+        +'<button type="button" class="del">Delete</button></div>'
+        +'<textarea data-k="note" placeholder="Your note (price quoted, visit date…)">'+esc(e.note)+'</textarea>'
+        +'</article>';
+    }).join('');
+  }
+  function find(id){for(var i=0;i<entries.length;i++)if(entries[i].id==id)return entries[i];}
+  function update(card){
+    var e=find(card.getAttribute('data-id'));if(!e)return;
+    e.status=card.querySelector('[data-k=status]').value;e.note=card.querySelector('[data-k=note]').value;
+    card.className='card '+e.status;
+    var s=card.querySelector('.saved');s.textContent='Saving…';
+    api('POST',{id:e.id,status:e.status,note:e.note}).then(function(){s.textContent='Saved';$('sub').textContent=entries.filter(function(x){return x.status==='new'}).length+' new';}).catch(function(err){s.textContent='';$('app-err').textContent=err.message;});
+  }
+  $('list').addEventListener('change',function(ev){var c=ev.target.closest('.card');if(c)update(c);});
+  $('list').addEventListener('click',function(ev){
+    if(!ev.target.classList.contains('del'))return;
+    var c=ev.target.closest('.card'),id=c.getAttribute('data-id');
+    if(!window.confirm('Delete this entry for good?'))return;
+    api('POST',{id:+id,delete:true}).then(function(){entries=entries.filter(function(x){return x.id!=id});render();}).catch(function(err){$('app-err').textContent=err.message;});
+  });
+  document.querySelectorAll('.bar button').forEach(function(b){b.addEventListener('click',function(){
+    filter=b.getAttribute('data-f');document.querySelectorAll('.bar button').forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false')});render();
+  });});
+  $('search').addEventListener('input',render);
+  $('refresh').addEventListener('click',load);
+  $('logout').addEventListener('click',function(){pw='';try{sessionStorage.removeItem(KEY)}catch(e){}showLogin('');});
+  $('login-form').addEventListener('submit',function(ev){ev.preventDefault();pw=$('pw').value;try{sessionStorage.setItem(KEY,pw)}catch(e){}$('pw').value='';load();});
+  if(pw)load();else showLogin('');
+})();
+</script>
+</body>
+</html>

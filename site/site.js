@@ -16,6 +16,13 @@
     ask:'Hello Blown Away! ', hello:'Hello Blown Away!'
   };
   function wa(text){return 'https://wa.me/'+WA+'?text='+encodeURIComponent(text);}
+  // also keep a copy in the website's own database (seen on /admin)
+  function save(data){
+    data.lang=RW?'rw':'en'; data.page=location.pathname;
+    var body=JSON.stringify(data);
+    try{ if(navigator.sendBeacon&&navigator.sendBeacon('/api/submit',new Blob([body],{type:'text/plain'})))return; }catch(e){}
+    try{ fetch('/api/submit',{method:'POST',body:body,keepalive:true}); }catch(e){}
+  }
 
   // header turns solid after scrolling
   var hdr=document.querySelector('header.site');
@@ -44,7 +51,7 @@
   if(panel){
     askBtn.addEventListener('click',function(){openAsk(panel.hidden);if(!panel.hidden)$('ask-q').focus();});
     $('ask-close').addEventListener('click',function(){openAsk(false);askBtn.focus();});
-    $('ask-form').addEventListener('submit',function(ev){ev.preventDefault();var q=$('ask-q').value.trim();window.open(wa(q?T.ask+q:T.hello),'_blank');$('ask-q').value='';});
+    $('ask-form').addEventListener('submit',function(ev){ev.preventDefault();var q=$('ask-q').value.trim();if(q)save({type:'question',message:q});window.open(wa(q?T.ask+q:T.hello),'_blank');$('ask-q').value='';});
     // greet once per visit on larger screens, like a live chat
     var seen=false;try{seen=sessionStorage.getItem('ba-ask')==='1'}catch(e){}
     if(!seen&&window.matchMedia('(min-width:1021px)').matches){setTimeout(function(){if(panel.hidden)openAsk(true);},7000);}
@@ -72,6 +79,7 @@
       if(!name||!phone){msgEl.style.color='#b42318';msgEl.textContent=T.need;(name?form.phone:form.name).focus();return;}
       var msg=T.book+form.service.value+'\n'+T.name+name+'\n'+T.phone+phone+'\n'+T.area+(form.area.value||'-')+'\n'+T.bld+form.type.value+'\n'+T.day+(form.day.value||T.any);
       var url=wa(msg);
+      save({type:'booking',name:name,phone:phone,area:form.area.value,building:form.type.value,service:form.service.value,day:form.day.value,message:form.description?form.description.value:''});
       msgEl.style.color='';msgEl.textContent='';
       var a=document.createElement('a');a.href=url;a.target='_blank';a.rel='noopener';a.textContent=T.open;
       msgEl.appendChild(a);
@@ -80,7 +88,7 @@
   }
 
   // tips signup -> WhatsApp
-  if($('news-form'))$('news-form').addEventListener('submit',function(ev){ev.preventDefault();$('news-msg').textContent=T.tipsMsg;window.open(wa(T.tips),'_blank');});
+  if($('news-form'))$('news-form').addEventListener('submit',function(ev){ev.preventDefault();var np=$('news-phone');save({type:'newsletter',phone:np?np.value.trim():''});$('news-msg').textContent=T.tipsMsg;window.open(wa(T.tips),'_blank');});
 
   // project filters
   var fl=document.querySelectorAll('.filters button');
