@@ -1,6 +1,6 @@
 {
-  "announce_en": "FREE energy walk-through for homes and buildings. Book yours today.",
-  "announce_rw": "Igenzura rya energie rya mbere ni ubuntu ku ngo n'inyubako. Saba iryawe uyu munsi.",
+  "announce_en": "Free online energy check and advice. Site visits across Rwanda: book yours today.",
+  "announce_rw": "Igenzura rya energie kuri internet n'inama ni ubuntu. Uruzinduko mu Rwanda hose: saba urwawe uyu munsi.",
   "tag_en": "AC · Cold rooms · Electrical · Lighting · Energy",
   "tag_rw": "AC · Ibyumba bikonje · Amashanyarazi · Amatara · Energie",
   "title_en": "Cooler buildings. Safer power. Lower bills. Across Rwanda and beyond.",
@@ -18,8 +18,8 @@
     },
     {
       "value": "Free",
-      "label_en": "first energy walk-through",
-      "label_rw": "igenzura rya energie rya mbere"
+      "label_en": "online energy check and advice",
+      "label_rw": "igenzura kuri internet n'inama"
     },
     {
       "value": "RWF",
@@ -31,5 +31,6 @@
       "label_en": "we speak your language",
       "label_rw": "tuvuga ururimi rwawe"
     }
-  ]
+  ],
+  "check_tariff": ""
 }

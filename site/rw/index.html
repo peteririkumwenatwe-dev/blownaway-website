@@ -40,11 +40,11 @@
           <a href="cold-rooms.html"><b>Ibyumba bikonje</b><span>Ibyumba bikonje n'ibyumba bikonjesha cyane</span></a>
           <a href="electrical-installation.html"><b>Gushyiraho amashanyarazi</b><span>Insinga, za tableau n'imiyoboro itekanye</span></a>
           <a href="lighting.html"><b>Amatara n'amatara ya stage</b><span>LED, inzu z'inama na stage z'insengero</span></a>
-          <a href="energy-audit.html"><b>Igenzura rya energie</b><span>Uruzinduko rwa mbere ku buntu i Kigali</span></a>
+          <a href="energy-audit.html"><b>Igenzura rya energie</b><span>Igenzura kuri internet ku buntu · uruzinduko rwishyurwa</span></a>
           <a href="maintenance-plans.html"><b>Gahunda zo kubungabunga</b><span>Gusura inyubako ku gihe cyateganyijwe</span></a>
         </div>
       </details>
-      <a href="contact.html">Igenzura ry'ibanze ku buntu <span class="new">UBUNTU</span></a>
+      <a href="#check">Igenzura rya energie kuri internet <span class="new">UBUNTU</span></a>
       <details><summary>Abo dukorera <svg width="16" height="16" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 4l4 4 4-4" stroke="currentColor" stroke-width="2" fill="none"/></svg></summary>
         <div class="sub">
           <a href="index.html#serve"><b>Ingo</b><span>Kuguwa neza na fagitire nto</span></a><a href="index.html#serve"><b>Amahoteli</b><span>Ibyumba by'abashyitsi, igikoni</span></a>
@@ -58,7 +58,7 @@
       <a href="about.html">Abo turi bo</a>
       <a href="contact.html">Twandikire</a>
       <p style="margin:28px 0 8px;font-family:var(--cond);letter-spacing:.14em;color:#aab0bd;font-size:15px">URURIMI</p><div class="lang ov-lang" role="group" aria-label="Language"><a href="../">English</a><a href="index.html" aria-current="true">Kinyarwanda</a></div>
-      <div class="ov-cta"><a class="btn btn-orange" href="contact.html">Saba igenzura ry'ubuntu</a><a class="btn btn-wa" href="https://wa.me/{{s.whatsapp}}" target="_blank" rel="noopener">WhatsApp {{s.phone}}</a></div>
+      <div class="ov-cta"><a class="btn btn-orange" href="contact.html">Saba uruzinduko</a><a class="btn btn-wa" href="https://wa.me/{{s.whatsapp}}" target="_blank" rel="noopener">WhatsApp {{s.phone}}</a></div>
     </nav>
   </div>
 </div>
@@ -73,8 +73,8 @@
       <h1 id="hero-h">{{home.title_rw|home.title_en}}</h1>
       <p class="lead">{{home.lead_rw|home.lead_en}}</p>
       <div class="ctas">
-        <a class="btn btn-orange" href="#book">Saba igenzura ry'ubuntu <span aria-hidden="true">→</span></a>
-        <a class="btn btn-outline" href="https://wa.me/{{s.whatsapp}}" target="_blank" rel="noopener">Twandikire kuri WhatsApp</a>
+        <a class="btn btn-orange" href="#book">Saba uruzinduko <span aria-hidden="true">→</span></a>
+        <a class="btn btn-outline" href="https://wa.me/{{s.whatsapp}}" target="_blank" rel="noopener">Inama z'ubuntu kuri WhatsApp</a>
       </div>
       <p class="hero-meta">{{s.area}} · Kigali · Dukorera u Rwanda rwose</p>
     </div>
@@ -93,18 +93,17 @@
   </div>
 </section>
 
-<section class="sec" id="services" aria-labelledby="svc-h">
+<section class="sec svc-sec on-dark" id="services" aria-labelledby="svc-h">
   <div class="wrap">
-    <div class="sec-head">
+    <div class="sec-head center">
       <p class="eyebrow">Ibyo dukora</p>
       <h2 id="svc-h">Gushyiraho no kubungabunga, bikozwe neza</h2>
+      <p class="sub-y">Itsinda rimwe, kuva ku butumwa bwa mbere kugeza ku isuzuma rya buri mwaka.</p>
       <p>Kuva kuri AC imwe yo mu ruganiriro kugera ku byumba bikonje by'ihoteli n'amatara ya stage y'urusengero, itsinda rimwe rikora byose kuva ku ruzinduko rwa mbere kugeza ku isuku ya buri mwaka.</p>
     </div>
-    <div class="chips">
-      <a class="chip" href="ac-installation-maintenance.html">AC</a><a class="chip" href="cold-rooms.html">Ibyumba bikonje</a><a class="chip" href="electrical-installation.html">Amashanyarazi</a><a class="chip" href="lighting.html">Amatara</a><a class="chip" href="energy-audit.html">Igenzura rya energie</a><a class="chip" href="maintenance-plans.html">Gahunda zo kubungabunga</a>
-    </div>
 
-    <article class="svc" id="svc-ac">
+    <div class="svc-panel"><div class="svc-tabs" role="tablist" aria-label="Serivisi zacu"><button type="button" role="tab" id="tab-svc-ac" aria-controls="svc-ac" aria-selected="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7h18v7H3z"/><path d="M6 11h12M7 17l-1 3M12 17v3M17 17l1 3"/></svg><span>AC</span></button><button type="button" role="tab" id="tab-svc-cold" aria-controls="svc-cold" aria-selected="false"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v18M4.2 7.5l15.6 9M4.2 16.5l15.6-9"/><path d="M9.5 4.5 12 7l2.5-2.5M9.5 19.5 12 17l2.5 2.5"/></svg><span>Ibyumba bikonje</span></button><button type="button" role="tab" id="tab-svc-elec" aria-controls="svc-elec" aria-selected="false"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg><span>Amashanyarazi</span></button><button type="button" role="tab" id="tab-svc-light" aria-controls="svc-light" aria-selected="false"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6M10 21h4"/><path d="M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0 0 12 3z"/></svg><span>Amatara</span></button><button type="button" role="tab" id="tab-svc-energy" aria-controls="svc-energy" aria-selected="false"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 18a8 8 0 1 1 16 0"/><path d="M12 18l4-6"/><path d="M4 18h16"/></svg><span>Igenzura rya energie</span></button><button type="button" role="tab" id="tab-svc-check" aria-controls="svc-check" aria-selected="false"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="1"/><path d="M9 8h6M9 12h6M9 16l1.5 1.5L13 15"/></svg><span>Igenzura kuri internet</span><em>GISHYA</em></button></div>
+<article class="svc" id="svc-ac" role="tabpanel" aria-labelledby="tab-svc-ac">
       <div class="svc-text">
         <p class="eyebrow">AC</p>
         <h3>Gushyiraho no kubungabunga AC</h3>
@@ -117,7 +116,7 @@
       <div class="svc-media"><div class="slot" data-photo="index_2">Ifoto: AC yo mu nzu ishyizwe ku rukuta</div></div>
     </article>
 
-    <article class="svc" id="svc-cold">
+    <article class="svc" id="svc-cold" role="tabpanel" aria-labelledby="tab-svc-cold" data-hide>
       <div class="svc-text">
         <p class="eyebrow">Gukonjesha</p>
         <h3>Ibyumba bikonje</h3>
@@ -130,7 +129,7 @@
       <div class="svc-media"><div class="slot" data-photo="index_3">Ifoto: urugi rw'icyumba gikonje cyangwa imbere muri cyo</div></div>
     </article>
 
-    <article class="svc" id="svc-elec">
+    <article class="svc" id="svc-elec" role="tabpanel" aria-labelledby="tab-svc-elec" data-hide>
       <div class="svc-text">
         <p class="eyebrow">Amashanyarazi</p>
         <h3>Gushyiraho amashanyarazi</h3>
@@ -143,7 +142,7 @@
       <div class="svc-media"><div class="slot" data-photo="index_4">Ifoto: tableau itunganyije neza</div></div>
     </article>
 
-    <article class="svc" id="svc-light">
+    <article class="svc" id="svc-light" role="tabpanel" aria-labelledby="tab-svc-light" data-hide>
       <div class="svc-text">
         <p class="eyebrow">Amatara</p>
         <h3>Amatara n'amatara ya stage</h3>
@@ -156,18 +155,32 @@
       <div class="svc-media"><div class="slot" data-photo="index_5">Ifoto: amatara y'inzu y'urusengero – nyuma</div></div>
     </article>
 
-    <article class="svc" id="svc-energy">
+    <article class="svc" id="svc-energy" role="tabpanel" aria-labelledby="tab-svc-energy" data-hide>
       <div class="svc-text">
         <p class="eyebrow">Energie</p>
         <h3>Igenzura rya energie</h3>
-        <p>Tangira n'igenzura ry'ibanze ku buntu: tureba AC, firigo, amatara n'insinga zawe tukakwereka aho amafaranga apfira. Ku nyubako nini, igenzura ryuzuye ripima buri gikoresho rigatanga gahunda yo kuzigama ifite ibiciro.</p>
-        <ul><li>Igenzura ry'ibanze ku buntu i Kigali</li><li>Igenzura ryuzuye rifite raporo yanditse</li><li>Ibizigamwa n'igihe amafaranga agaruka kuri buri gikosorwa, mu RWF</li></ul>
+        <p>Tangira n'inama z'ubuntu kuri internet, hanyuma uruzinduko: tureba AC, firigo, amatara n'insinga zawe tukakwereka aho amafaranga apfira. Ku nyubako nini, igenzura ryuzuye ripima buri gikoresho rigatanga gahunda yo kuzigama ifite ibiciro.</p>
+        <ul><li>Inama z'ubuntu kuri WhatsApp no kuri internet</li><li>Igenzura ryuzuye rifite raporo yanditse</li><li>Ibizigamwa n'igihe amafaranga agaruka kuri buri gikosorwa, mu RWF</li></ul>
         <div class="benefit">Banza umenye aho amashanyarazi apfira, hanyuma ukosore ibigaruka vuba.</div>
-        <a class="link-arrow" href="#book">Saba igenzura ry'ubuntu →</a>
+        <a class="link-arrow" href="#book">Saba uruzinduko →</a>
       <a class="link-arrow" href="energy-audit.html">Menya byinshi →</a>
       </div>
       <div class="svc-media"><div class="slot" data-photo="index_6">Ifoto: injeniyeri agenzura igikoresho akoresheje icyuma gipima</div></div>
-    </article>
+    </article><article class="svc" id="svc-check" role="tabpanel" aria-labelledby="tab-svc-check" data-hide><div class="svc-text"><p class="eyebrow">Ubuntu · kuri internet</p><h3>Igenzura rya energie kuri internet ku buntu</h3><p>Subiza ibibazo bike byoroshye ku bijyanye na AC, amatara na firigo zawe. Uhita ubona inama z'aho amashanyarazi apfira, kandi injeniyeri wacu ashobora kugukurikirana akakugira inama ku buntu.</p><ul><li>Nta ruzinduko, nta kiguzi</li><li>Inama uhita ubona ku nyubako yawe</li><li>Ohereza ibisubizo byawe uhabwe inama ku buntu kuri WhatsApp</li></ul><div class="benefit">Intambwe nziza ya mbere mbere y'uruzinduko rwishyurwa.</div><a class="btn btn-orange" href="#check" style="align-self:flex-start">Tangira igenzura ry'ubuntu →</a></div><div class="svc-media"><div class="check-art" aria-hidden="true"><b>2 min</b><span>Ibibazo 7 · inama ako kanya</span></div></div></article></div>
+    <p class="svc-more"><a class="link-arrow" href="maintenance-plans.html">Reba gahunda zo kubungabunga →</a></p>
+  </div>
+</section>
+
+<section class="sec check-sec" id="check" aria-labelledby="check-h">
+  <div class="wrap check-grid">
+    <div class="check-intro">
+      <span class="hero-tag">GISHYA · UBUNTU · IMINOTA 2</span>
+      <h2 id="check-h">Igenzura rya energie kuri internet ku buntu</h2>
+      <p>Ntuzi aho amafaranga y'amashanyarazi ajya? Subiza ibibazo birindwi byihuse ku bijyanye na AC, amatara na firigo zawe. Uhita ubona inama, kandi ubishatse, injeniyeri wacu areba ibisubizo byawe akakugira inama kuri WhatsApp, ku buntu.</p>
+      <ul class="ticks"><li>Nta ruzinduko, nta kiguzi, nta kwiyandikisha</li><li>Inama ako kanya ku ngo n'inyubako</li><li>Inama z'ubuntu za injeniyeri nyuma</li></ul>
+      <p class="form-note">Akazi ko ku butaka (uruzinduko, igenzura ryuzuye, gushyiraho) karishyurwa kandi gahabwa igiciro mu RWF mbere yo gutangira.</p>
+    </div>
+    <div class="echeck" id="echeck" data-tariff="{{home.check_tariff}}"><noscript><p>Iri genzura rikenera JavaScript. Ushobora no kutubaza kuri WhatsApp. <a href="https://wa.me/{{s.whatsapp}}">WhatsApp</a></p></noscript></div>
   </div>
 </section>
 
@@ -186,9 +199,9 @@
   </div>
 </section>
 
-<section class="sec" id="how" aria-labelledby="how-h">
+<section class="sec how-sec" id="how" aria-labelledby="how-h">
   <div class="wrap">
-    <div class="sec-head">
+    <div class="sec-head center">
       <p class="eyebrow">Uko bikorwa</p>
       <h2 id="how-h">Intambwe eshanu zoroshye</h2>
     </div>
@@ -199,7 +212,7 @@
     <ol class="steps" id="steps-home">
       <li><div class="slot" data-photo="index_7">Ifoto: telefoni iriho ikiganiro cya WhatsApp</div><span class="num">Andika cyangwa uhamagare</span><p>Tubwire ikibazo cyangwa utwoherereze ifoto kuri WhatsApp.</p></li>
       <li><div class="slot" data-photo="index_8">Ifoto: umutekinisiye ageze</div><span class="num">Tuza aho uri</span><p>Tuza ku isaha ikunogeye.</p></li>
-      <li><div class="slot" data-photo="index_9">Ifoto: umutekinisiye agenzura AC</div><span class="num">Igenzura ry'ubuntu</span><p>Turareba tukagusobanurira ibyo tubonye mu buryo bworoshye.</p></li>
+      <li><div class="slot" data-photo="index_9">Ifoto: umutekinisiye agenzura AC</div><span class="num">Igenzura aho uri</span><p>Turareba tukagusobanurira ibyo tubonye mu buryo bworoshye.</p></li>
       <li><div class="slot" data-photo="index_10">Ifoto: igiciro ku rupapuro cyangwa kuri telefoni</div><span class="num">Igiciro gisobanutse</span><p>Ubona igiciro mu RWF mbere y'akazi kose.</p></li>
       <li><div class="slot" data-photo="index_11">Ifoto: akazi karangiye, umukiriya yishimye</div><span class="num">Byarangiye kandi bikitabwaho</span><p>Dukora akazi kandi tukakwibutsa igihe cy'isuku kigeze.</p></li>
     </ol>
@@ -213,11 +226,11 @@
   </div>
 </section>
 
-<section class="sec" id="serve" aria-labelledby="serve-h">
+<section class="sec serve-sec" id="serve" aria-labelledby="serve-h">
   <div class="wrap">
-    <div class="sec-head">
+    <div class="sec-head center">
       <p class="eyebrow">Abo dukorera</p>
-      <h2 id="serve-h">Twagenewe aho abanya-Kigali batuye n'aho bakorera</h2>
+      <h2 id="serve-h">Twagenewe aho Abanyarwanda batuye n'aho bakorera</h2>
     </div>
     <div class="tiles">
       <a class="tile" href="contact.html"><svg width="34" height="34" viewBox="0 0 48 48" fill="none" stroke="#0e2a7a" stroke-width="3" stroke-linejoin="round" aria-hidden="true"><path d="M6 22 24 7l18 15v19H6z"/><path d="M19 41V29h10v12"/></svg><b>Ingo</b><span>Kuguwa neza na fagitire nto</span></a>
@@ -230,17 +243,17 @@
 
     <div class="offer" id="book">
       <div style="display:flex;flex-direction:column;gap:14px">
-        <span class="tag" style="align-self:flex-start">UBUNTU</span>
-        <h2>Saba igenzura rya energie ry'ubuntu</h2>
-        <p style="color:var(--body);font-size:18px">Tugenzura AC, firigo, amatara n'insinga zawe tukakwereka aho amafaranga apfira. Niba ushaka igenzura ryuzuye cyangwa ko dukora akazi, ubanza guhabwa igiciro gisobanutse.</p>
-        <p style="color:var(--muted)">I Kigali gusa · imyanya mike buri cyumweru</p>
+        <span class="tag" style="align-self:flex-start">URUZINDUKO</span>
+        <h2>Saba uruzinduko</h2>
+        <p style="color:var(--body);font-size:18px">Injeniyeri agenzura AC, firigo, amatara n'insinga zawe akakwereka aho amafaranga apfira. Uruzinduko rurishyurwa kandi igiciro cyarwo kikumvikanwaho mbere y'uko tuza. Inama kuri WhatsApp zikomeza kuba ubuntu.</p>
+        <p style="color:var(--muted)">Kigali n'u Rwanda rwose · imyanya mike buri cyumweru</p>
       </div>
       <form class="book" id="book-form" novalidate>
         <label for="f-name">Amazina yawe<input id="f-name" name="name" type="text" autocomplete="name" required></label>
         <label for="f-phone">Telefoni<input id="f-phone" name="phone" type="tel" placeholder="07…" autocomplete="tel" required></label>
-        <label for="f-area">Aho uri i Kigali<input id="f-area" name="area" type="text" placeholder="urugero: Kicukiro"></label>
+        <label for="f-area">Aho uri / akarere<input id="f-area" name="area" type="text" placeholder="urugero: Kicukiro"></label>
         <label for="f-type">Inyubako<select id="f-type" name="type"><option>Inzu yo guturamo</option><option>Ihoteli</option><option>Inyubako yo guturamo</option><option>Urusengero / inzu y'inama</option><option>Ibiro / iduka</option><option>Ububiko bukonje</option></select></label>
-        <label for="f-svc">Serivisi<select id="f-svc" name="service"><option>Igenzura rya energie ry'ubuntu</option><option>Gushyiraho / gusukura AC</option><option>Icyumba gikonje</option><option>Amashanyarazi</option><option>Amatara</option><option>Gahunda yo kubungabunga</option></select></label>
+        <label for="f-svc">Serivisi<select id="f-svc" name="service"><option>Uruzinduko / igenzura rya energie</option><option>Gushyiraho / gusukura AC</option><option>Icyumba gikonje</option><option>Amashanyarazi</option><option>Amatara</option><option>Gahunda yo kubungabunga</option></select></label>
         <label for="f-day">Umunsi ushaka<input id="f-day" name="day" type="date"></label>
         <button class="btn btn-orange full" type="submit" style="justify-content:center">Ohereza kuri WhatsApp</button>
         <p class="form-note full">Icyifuzo cyawe gifunguka kuri WhatsApp, cyiteguye koherezwa kuri {{s.phone}}.</p>
@@ -288,7 +301,7 @@
       <div style="display:flex;flex-wrap:wrap;gap:10px"><a class="btn btn-wa" href="https://wa.me/{{s.whatsapp}}" target="_blank" rel="noopener">Baza kuri WhatsApp</a><a class="btn btn-navy" href="faq.html">Ibibazo byose</a></div>
     </div>
     <div>
-      <details open><summary>Igenzura rya energie ry'ibanze ni ubuntu koko?</summary><p>Yego, i Kigali. Turareba, tukagusobanurira ibyo tubonye kandi tukakugira inama. Igenzura ryuzuye rifite raporo yanditse, cyangwa gushyiraho no gusana ibikoresho, bihabwa igiciro mu RWF mbere yo gutangira.</p></details>
+      <details open><summary>Ni iki cy'ubuntu, ni iki cyishyurwa?</summary><p>Inama ni ubuntu: tubaze kuri WhatsApp cyangwa ukoreshe igenzura rya energie kuri internet riri ku rubuga rwacu. Uruzinduko aho uri, igenzura ryuzuye rifite raporo yanditse, no gushyiraho cyangwa gusana ibikoresho birishyurwa, kandi bihabwa igiciro mu RWF mbere yo gutangira.</p></details>
       <details><summary>AC ikwiye gusukurwa kangahe?</summary><p>{{#if a.ac_service_rw}}{{a.ac_service_rw}}{{else}}Twandikire kuri WhatsApp tugusubize.{{/if}}</p></details>
       <details><summary>Mukorera no hanze ya Kigali?</summary><p>Ibiro byacu biri i {{s.area}}. Dukorera Kigali yose, no hanze ya Kigali ku busabe ku mirimo minini.</p></details>
       <details><summary>Mutanga garanti ku kazi kanyu?</summary><p>{{#if a.guarantee_rw}}{{a.guarantee_rw}}{{else}}Twandikire kuri WhatsApp tugusubize.{{/if}}</p></details>
@@ -300,9 +313,9 @@
 
 <section class="closing" aria-label="Tangira">
   <div class="wrap">
-    <div><h2>Harashyushye, birahenze, cyangwa ntibikora? Reka tubirebere hamwe.</h2><p>Igenzura ry'ibanze ku buntu i Kigali</p></div>
+    <div><h2>Harashyushye, birahenze, cyangwa ntibikora? Reka tubirebere hamwe.</h2><p>Inama z'ubuntu kuri WhatsApp · uruzinduko mu Rwanda hose</p></div>
     <div style="display:flex;flex-wrap:wrap;gap:12px">
-      <a class="btn btn-navy" href="#book">Saba igenzura</a>
+      <a class="btn btn-navy" href="#book">Saba uruzinduko</a>
       <a class="btn" href="tel:+{{s.whatsapp}}" style="background:#fff;color:var(--ink)">{{s.phone}}</a>
     </div>
   </div>
@@ -327,12 +340,12 @@
 <div class="ask" id="ask">
   <div class="ask-panel" id="ask-panel" hidden role="dialog" aria-labelledby="ask-title">
     <div class="ask-head">
-      <span class="av"><img src="../img/ac-buddy.jpg" alt=""></span>
+      <span class="av av-logo"><svg width="30" height="23" viewBox="0 0 74 56" fill="none" stroke-linecap="round" aria-hidden="true"><path d="M4 16h40a10 10 0 1 0-10-10" stroke="#ffffff" stroke-width="7"/><path d="M4 30h56a9 9 0 1 1-9 9" stroke="#9fc0ff" stroke-width="7"/><path d="M14 44h22" stroke="#FFC600" stroke-width="7"/></svg></span>
       <div><b id="ask-title">Itsinda rya Blown Away</b><span>Risubiza kuri WhatsApp</span></div>
       <button type="button" class="ask-x" id="ask-close" aria-label="Funga ikiganiro">×</button>
     </div>
-    <p class="ask-msg">Muraho! AC yawe, icyumba gikonje, amatara cyangwa amashanyarazi bifite ikibazo? Tubwire icyo ukeneye tugufashe.</p>
-    <a class="ask-book" href="contact.html">Saba igenzura ry'ubuntu</a>
+    <p class="ask-msg">Muraho! AC yawe, icyumba gikonje, amatara cyangwa amashanyarazi bifite ikibazo? Tubaze icyo ushaka: inama ni ubuntu.</p>
+    <a class="ask-book" href="contact.html">Saba uruzinduko</a>
     <form class="ask-form" id="ask-form">
       <label for="ask-q" class="sr">Ikibazo cyawe</label>
       <input id="ask-q" type="text" placeholder="Tubaze ikibazo" autocomplete="off">
@@ -340,7 +353,7 @@
     </form>
     <p class="ask-note">Ikibazo cyawe gifunguka kuri WhatsApp, aho itsinda ryacu rigusubiza.</p>
   </div>
-  <button class="ask-btn" type="button" id="ask-btn" aria-expanded="false" aria-controls="ask-panel"><span class="av"><img src="../img/ac-buddy.jpg" alt=""></span>Tubaze</button>
+  <button class="ask-btn" type="button" id="ask-btn" aria-expanded="false" aria-controls="ask-panel" aria-label="Tuvugishe"><svg class="i-chat" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20.5l1.4-4.6A8 8 0 1 1 21 12z"/><path d="M8.5 12h.01M12 12h.01M15.5 12h.01" stroke-width="3"/></svg><svg class="i-x" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
 </div>
 
 <div class="mbar"><a class="btn btn-navy" href="tel:+{{s.whatsapp}}">Hamagara</a><a class="btn btn-wa" href="https://wa.me/{{s.whatsapp}}" target="_blank" rel="noopener">WhatsApp</a></div>

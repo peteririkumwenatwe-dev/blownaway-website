@@ -19,6 +19,7 @@ content:
       - { name: lead_en, label: "Sentence under the headline — English", type: text }
       - { name: lead_rw, label: "Sentence under the headline — Kinyarwanda", type: text }
       - { name: video, label: "Background video (MP4, under 20 MB, 10–20 s, no sound)", type: file, description: "Empty = moving air animation (and the Home hero photo, if set)" }
+      - { name: check_tariff, label: "Online check: electricity price, RWF per kWh (optional)", type: string, description: "If filled, the online check also shows a rough RWF cost. Use your current tariff." }
       - { name: stats_title_en, label: "Blue band title — English", type: string }
       - { name: stats_title_rw, label: "Blue band title — Kinyarwanda", type: string }
       - name: stats

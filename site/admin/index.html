@@ -30,7 +30,7 @@ header button{background:rgba(255,255,255,.15);color:#fff}
 .card.called{border-left-color:#3b6fe0}.card.done{border-left-color:var(--green);opacity:.8}
 .top{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
 .tag{font-size:12px;font-weight:800;letter-spacing:.06em;padding:3px 8px;border-radius:99px;background:#fff1e3;color:#9a4a00;text-transform:uppercase}
-.tag.question{background:#e8efff;color:#1b3fa0}.tag.newsletter{background:#e6f6ec;color:#17683a}
+.tag.question{background:#e8efff;color:#1b3fa0}.tag.newsletter{background:#e6f6ec;color:#17683a}.tag.check{background:#fff6cc;color:#6b5200}
 .when{color:var(--muted);font-size:14px;margin-left:auto}
 .who{font-weight:700;font-size:17px}
 .facts{display:flex;flex-wrap:wrap;gap:4px 16px;color:var(--muted);font-size:14px}
@@ -67,6 +67,7 @@ textarea{width:100%;min-height:44px;padding:8px 10px;border:1px solid var(--line
       <button type="button" data-f="booking" aria-pressed="false">Bookings</button>
       <button type="button" data-f="question" aria-pressed="false">Questions</button>
       <button type="button" data-f="newsletter" aria-pressed="false">Newsletter</button>
+      <button type="button" data-f="check" aria-pressed="false">Online checks</button>
       <button type="button" data-f="done" aria-pressed="false">Done</button>
       <input id="search" type="search" placeholder="Search name, phone, area…">
     </div>
@@ -81,7 +82,7 @@ textarea{width:100%;min-height:44px;padding:8px 10px;border:1px solid var(--line
   var $=function(id){return document.getElementById(id)};
   var KEY='ba-admin', pw='', entries=[], filter='open';
   try{pw=sessionStorage.getItem(KEY)||''}catch(e){}
-  var LABEL={booking:'Booking',question:'Question',newsletter:'Newsletter'};
+  var LABEL={booking:'Booking',question:'Question',newsletter:'Newsletter',check:'Online check'};
 
   function api(method,body){
     return fetch('/api/admin/entries',{method:method,headers:{'authorization':'Bearer '+pw,'content-type':'application/json'},body:body?JSON.stringify(body):undefined})

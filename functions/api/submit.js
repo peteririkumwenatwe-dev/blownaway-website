@@ -1,7 +1,7 @@
 // POST /api/submit — saves a booking, question or newsletter signup from the website forms.
 import { ready, json } from '../../lib/db.js';
 
-const TYPES = ['booking', 'question', 'newsletter'];
+const TYPES = ['booking', 'question', 'newsletter', 'check'];
 const FIELDS = ['name', 'phone', 'area', 'building', 'service', 'day', 'message', 'lang', 'page'];
 const clip = (v, n) => (typeof v === 'string' ? v.trim().slice(0, n) : '');
 
