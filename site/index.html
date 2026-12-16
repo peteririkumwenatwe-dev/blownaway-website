@@ -10,14 +10,15 @@
 <meta property="og:image" content="img/ac-buddy.jpg">
 <link rel="icon" href="img/ac-buddy.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@700;800;900&family=Oswald:wght@500;600&family=Figtree:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800;900&family=Oswald:wght@500;600&family=Figtree:wght@400;500;600;700;800&display=swap">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <header class="site" id="top">
+  {{#if home.announce_en}}<div class="announce-top"><div class="wrap"><p>{{home.announce_en}}</p><a href="contact.html">Book now →</a></div></div>{{/if}}
   <div class="wrap bar">
     <a class="brand" href="./" aria-label="Blown Away AC and Heating, home">
-      <svg width="40" height="30" viewBox="0 0 74 56" fill="none" stroke-linecap="round" aria-hidden="true"><path d="M4 16h40a10 10 0 1 0-10-10" stroke="#ffffff" stroke-width="6"/><path d="M4 30h56a9 9 0 1 1-9 9" stroke="#9fc0ff" stroke-width="6"/><path d="M14 44h22" stroke="#ff8a1f" stroke-width="6"/></svg>
+      <svg width="40" height="30" viewBox="0 0 74 56" fill="none" stroke-linecap="round" aria-hidden="true"><path d="M4 16h40a10 10 0 1 0-10-10" stroke="#ffffff" stroke-width="6"/><path d="M4 30h56a9 9 0 1 1-9 9" stroke="#9fc0ff" stroke-width="6"/><path d="M14 44h22" stroke="#FFC600" stroke-width="6"/></svg>
       <span><b>Blown Away</b><small>AC &amp; HEATING LTD</small></span>
     </a>
     <div class="head-right">
@@ -29,7 +30,7 @@
 <div class="overlay" id="menu" hidden role="dialog" aria-modal="true" aria-label="Menu">
   <div class="wrap">
     <div class="bar">
-      <span class="brand"><svg width="40" height="30" viewBox="0 0 74 56" fill="none" stroke-linecap="round" aria-hidden="true"><path d="M4 16h40a10 10 0 1 0-10-10" stroke="#ffffff" stroke-width="6"/><path d="M4 30h56a9 9 0 1 1-9 9" stroke="#9fc0ff" stroke-width="6"/><path d="M14 44h22" stroke="#ff8a1f" stroke-width="6"/></svg><span><b>Blown Away</b><small>AC &amp; HEATING LTD</small></span></span>
+      <span class="brand"><svg width="40" height="30" viewBox="0 0 74 56" fill="none" stroke-linecap="round" aria-hidden="true"><path d="M4 16h40a10 10 0 1 0-10-10" stroke="#ffffff" stroke-width="6"/><path d="M4 30h56a9 9 0 1 1-9 9" stroke="#9fc0ff" stroke-width="6"/><path d="M14 44h22" stroke="#FFC600" stroke-width="6"/></svg><span><b>Blown Away</b><small>AC &amp; HEATING LTD</small></span></span>
       <div class="head-right"><button class="menu-btn" type="button" id="menu-close" aria-label="Close menu"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M8 8l16 16M24 8 8 24"/></svg></button></div>
     </div>
     <nav aria-label="Main">
@@ -65,34 +66,29 @@
 
 <main>
 <section class="hero on-dark" aria-labelledby="hero-h">
+  <div class="hero-bg" aria-hidden="true">{{#if home.video}}<video class="hero-video" autoplay muted loop playsinline preload="metadata"{{#if photos.index_1}} poster="{{photos.index_1}}"{{/if}}><source src="{{home.video}}" type="video/mp4"></video>{{else}}{{#if photos.index_1}}<img class="hero-img" src="{{photos.index_1}}" alt="">{{/if}}{{/if}}<div class="hero-shade"></div><canvas class="airflow"></canvas></div>
   <div class="wrap">
-    <div class="hero-grid">
-      <div class="hero-text">
-        <p class="eyebrow">Home / Kigali / <b>AC &amp; Energy services</b></p>
-        <h1 id="hero-h" style="margin-top:16px">Cool rooms, safe power, <em>lower bills.</em></h1>
-        <div class="tags"><span class="meta">{{s.area}} · Kigali</span><span class="t">AC</span><span class="t">Cold rooms</span><span class="t">Electrical</span><span class="t">Lighting</span><span class="t">Energy</span></div>
-        <p class="lead">We install and maintain air conditioning, cold rooms, wiring and lighting for homes, hotels, churches and businesses in Kigali. You call, we come to you.</p>
-                <div class="ctas">
-          <a class="btn btn-orange" href="#book">Book a free walk-through</a>
-          <a class="btn btn-wa" href="https://wa.me/{{s.whatsapp}}?text=Hello%20Blown%20Away%2C%20I%20need%20help%20with%20" target="_blank" rel="noopener">WhatsApp us</a>
-          <a class="ghost" href="#how">See how it works →</a>
-        </div>
+    <div class="hero-text">
+      <p class="hero-tag">{{home.tag_en|home.tag_en}}</p>
+      <h1 id="hero-h">{{home.title_en|home.title_en}}</h1>
+      <p class="lead">{{home.lead_en|home.lead_en}}</p>
+      <div class="ctas">
+        <a class="btn btn-orange" href="#book">Book a free walk-through <span aria-hidden="true">→</span></a>
+        <a class="btn btn-outline" href="https://wa.me/{{s.whatsapp}}" target="_blank" rel="noopener">WhatsApp us</a>
       </div>
-      <div class="hero-media">
-        <div class="slot" data-photo="index_1">Hero photo: our technician installing an AC unit<br>(landscape, daylight)</div>
-        <div class="buddy-badge"><img src="img/ac-buddy.jpg" alt="Blown Away AC buddy, our mascot"></div>
-      </div>
+      <p class="hero-meta">{{s.area}} · Kigali · Serving all of Rwanda</p>
     </div>
   </div>
+  <a class="scroll-cue" href="#services" aria-label="Scroll to our services"><span></span></a>
 </section>
 
 <section class="promise" aria-label="Our promises">
   <div class="wrap">
     <div class="promise-grid">
-      <div><svg width="40" height="40" viewBox="0 0 48 48" fill="none" stroke="#b54708" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M24 44s14-12 14-24a14 14 0 0 0-28 0c0 12 14 24 14 24z"/><circle cx="24" cy="20" r="5"/></svg><p><b>We come to you</b><span>By van, moto or on foot, anywhere in Kigali.</span></p></div>
-      <div><svg width="40" height="40" viewBox="0 0 48 48" fill="none" stroke="#b54708" stroke-width="3" stroke-linecap="round" aria-hidden="true"><rect x="8" y="6" width="32" height="38" rx="4"/><path d="M16 16h16M16 24h16M16 32h9"/></svg><p><b>Price before work</b><span>A clear quote in RWF. No surprise bill.</span></p></div>
-      <div><svg width="40" height="40" viewBox="0 0 48 48" fill="none" stroke="#b54708" stroke-width="3" stroke-linecap="round" aria-hidden="true"><path d="M10 26l9 9 19-21"/></svg><p><b>Report after every visit</b><span>What we checked, fixed and what to watch.</span></p></div>
-      <div><svg width="40" height="40" viewBox="0 0 48 48" fill="none" stroke="#b54708" stroke-width="3" stroke-linecap="round" aria-hidden="true"><path d="M24 4l16 6v12c0 11-7 18-16 22C15 40 8 33 8 22V10z"/></svg><p><b>Registered company</b><span>Registered with RDB. HVAC-trained engineer.</span></p></div>
+      <div><svg width="40" height="40" viewBox="0 0 48 48" fill="none" stroke="#002F87" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M24 44s14-12 14-24a14 14 0 0 0-28 0c0 12 14 24 14 24z"/><circle cx="24" cy="20" r="5"/></svg><p><b>We come to you</b><span>By van, moto or on foot, anywhere in Kigali.</span></p></div>
+      <div><svg width="40" height="40" viewBox="0 0 48 48" fill="none" stroke="#002F87" stroke-width="3" stroke-linecap="round" aria-hidden="true"><rect x="8" y="6" width="32" height="38" rx="4"/><path d="M16 16h16M16 24h16M16 32h9"/></svg><p><b>Price before work</b><span>A clear quote in RWF. No surprise bill.</span></p></div>
+      <div><svg width="40" height="40" viewBox="0 0 48 48" fill="none" stroke="#002F87" stroke-width="3" stroke-linecap="round" aria-hidden="true"><path d="M10 26l9 9 19-21"/></svg><p><b>Report after every visit</b><span>What we checked, fixed and what to watch.</span></p></div>
+      <div><svg width="40" height="40" viewBox="0 0 48 48" fill="none" stroke="#002F87" stroke-width="3" stroke-linecap="round" aria-hidden="true"><path d="M24 4l16 6v12c0 11-7 18-16 22C15 40 8 33 8 22V10z"/></svg><p><b>Registered company</b><span>Registered with RDB. HVAC-trained engineer.</span></p></div>
     </div>
   </div>
 </section>
@@ -183,9 +179,9 @@
       <p>Planned visits cost less than breakdowns. Choose what we look after and how often.</p>
     </div>
     <div class="cards3">
-      <div class="card-d"><svg width="40" height="40" viewBox="0 0 48 48" fill="none" stroke="#ff8a1f" stroke-width="3" stroke-linecap="round" aria-hidden="true"><path d="M24 4v40M6.7 14l34.6 20M6.7 34l34.6-20"/></svg><h3>Essential</h3><p>AC cleaning and checks {{#if p.every_months}}every {{p.every_months}} months{{else}}on a set schedule{{/if}}, with a report after each visit.</p><p style="color:#ffb066;font-weight:800">{{#if p.essential_price}}{{p.essential_price}} RWF / month{{else}}Price on request{{/if}}</p><a class="link-arrow" href="maintenance-plans.html">See what's included →</a></div>
-      <div class="card-d" style="border:2px solid #ff8a1f"><svg width="40" height="40" viewBox="0 0 48 48" fill="none" stroke="#ff8a1f" stroke-width="3" stroke-linecap="round" aria-hidden="true"><rect x="11" y="4" width="26" height="40" rx="4"/><path d="M11 19h26"/></svg><h3>Standard</h3><p>Everything in Essential, plus cold room checks and an electrical board inspection.</p><p style="color:#ffb066;font-weight:800">{{#if p.standard_price}}{{p.standard_price}} RWF / month{{else}}Price on request{{/if}}</p><a class="link-arrow" href="maintenance-plans.html">See what's included →</a></div>
-      <div class="card-d"><svg width="40" height="40" viewBox="0 0 48 48" fill="none" stroke="#ff8a1f" stroke-width="3" stroke-linecap="round" aria-hidden="true"><circle cx="24" cy="26" r="17"/><path d="M24 26l8-8"/></svg><h3>Full care</h3><p>Everything in Standard, plus a yearly energy report and priority response{{#if p.response_hours}} within {{p.response_hours}} hours{{/if}}.</p><p style="color:#ffb066;font-weight:800">{{#if p.full_price}}{{p.full_price}} RWF / month{{else}}Price on request{{/if}}</p><a class="link-arrow" href="maintenance-plans.html">See what's included →</a></div>
+      <div class="card-d"><svg width="40" height="40" viewBox="0 0 48 48" fill="none" stroke="#FFC600" stroke-width="3" stroke-linecap="round" aria-hidden="true"><path d="M24 4v40M6.7 14l34.6 20M6.7 34l34.6-20"/></svg><h3>Essential</h3><p>AC cleaning and checks {{#if p.every_months}}every {{p.every_months}} months{{else}}on a set schedule{{/if}}, with a report after each visit.</p><p style="color:#ffb066;font-weight:800">{{#if p.essential_price}}{{p.essential_price}} RWF / month{{else}}Price on request{{/if}}</p><a class="link-arrow" href="maintenance-plans.html">See what's included →</a></div>
+      <div class="card-d" style="border:2px solid #FFC600"><svg width="40" height="40" viewBox="0 0 48 48" fill="none" stroke="#FFC600" stroke-width="3" stroke-linecap="round" aria-hidden="true"><rect x="11" y="4" width="26" height="40" rx="4"/><path d="M11 19h26"/></svg><h3>Standard</h3><p>Everything in Essential, plus cold room checks and an electrical board inspection.</p><p style="color:#ffb066;font-weight:800">{{#if p.standard_price}}{{p.standard_price}} RWF / month{{else}}Price on request{{/if}}</p><a class="link-arrow" href="maintenance-plans.html">See what's included →</a></div>
+      <div class="card-d"><svg width="40" height="40" viewBox="0 0 48 48" fill="none" stroke="#FFC600" stroke-width="3" stroke-linecap="round" aria-hidden="true"><circle cx="24" cy="26" r="17"/><path d="M24 26l8-8"/></svg><h3>Full care</h3><p>Everything in Standard, plus a yearly energy report and priority response{{#if p.response_hours}} within {{p.response_hours}} hours{{/if}}.</p><p style="color:#ffb066;font-weight:800">{{#if p.full_price}}{{p.full_price}} RWF / month{{else}}Price on request{{/if}}</p><a class="link-arrow" href="maintenance-plans.html">See what's included →</a></div>
     </div>
   </div>
 </section>
@@ -266,6 +262,14 @@
   </div>
 </section>
 
+{{#if home.stats}}<section class="stats-band on-dark" aria-labelledby="stats-h">
+  <div class="wrap">
+    <p class="eyebrow">Blown Away AC &amp; Heating Ltd</p>
+    <h2 id="stats-h">{{home.stats_title_en|home.stats_title_en}}</h2>
+    <div class="stats">{{#each home.stats}}<div class="stat"><b>{{it.value}}</b><span>{{it.label_en|it.label_en}}</span></div>{{/each}}</div>
+  </div>
+</section>{{/if}}
+
 {{#if reviews}}<section class="sec" aria-labelledby="rev-h">
   <div class="wrap">
     <div class="sec-head"><p class="eyebrow">Clients</p><h2 id="rev-h">What clients say</h2></div>
@@ -307,7 +311,7 @@
 <footer>
   <div class="wrap foot-top">
     <div>
-      <span class="brand" style="margin-bottom:14px"><svg width="40" height="30" viewBox="0 0 74 56" fill="none" stroke-linecap="round" aria-hidden="true"><path d="M4 16h40a10 10 0 1 0-10-10" stroke="#ffffff" stroke-width="6"/><path d="M4 30h56a9 9 0 1 1-9 9" stroke="#9fc0ff" stroke-width="6"/><path d="M14 44h22" stroke="#ff8a1f" stroke-width="6"/></svg><span><b>Blown Away</b><small>AC &amp; HEATING LTD</small></span></span>
+      <span class="brand" style="margin-bottom:14px"><svg width="40" height="30" viewBox="0 0 74 56" fill="none" stroke-linecap="round" aria-hidden="true"><path d="M4 16h40a10 10 0 1 0-10-10" stroke="#ffffff" stroke-width="6"/><path d="M4 30h56a9 9 0 1 1-9 9" stroke="#9fc0ff" stroke-width="6"/><path d="M14 44h22" stroke="#FFC600" stroke-width="6"/></svg><span><b>Blown Away</b><small>AC &amp; HEATING LTD</small></span></span>
       <p>Get Blowy's energy tips once a month on WhatsApp.</p>
       <form class="news" id="news-form"><label for="news-phone" class="sr">Your phone</label><input id="news-phone" name="phone" type="tel" placeholder="Your phone (07…)" autocomplete="tel"><button class="btn btn-orange" type="submit" style="padding:12px 16px">Join on WhatsApp</button></form>
       <p class="toast" id="news-msg" aria-live="polite" style="color:#7ee2a8;margin-top:8px"></p>

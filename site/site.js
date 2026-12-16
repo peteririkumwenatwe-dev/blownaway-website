@@ -24,6 +24,56 @@
     try{ fetch('/api/submit',{method:'POST',body:body,keepalive:true}); }catch(e){}
   }
 
+
+  // moving airflow behind the hero (looks like a video, costs almost nothing to load)
+  function airflow(host){
+    var cv=host.querySelector('canvas.airflow');
+    if(!cv){cv=document.createElement('canvas');cv.className='airflow';cv.setAttribute('aria-hidden','true');host.insertBefore(cv,host.firstChild);}
+    var cx=cv.getContext('2d'); if(!cx)return;
+    var W=0,H=0,dpr=Math.min(window.devicePixelRatio||1,1.5),parts=[],t=0,run=true,raf=0;
+    var still=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var COLS=['255,255,255','255,255,255','159,192,255','255,198,0'];
+    function field(x,y){ // gentle wind blowing left to right, with slow swirls
+      return Math.sin(x*0.0021+t*0.00025)*0.55+Math.cos(y*0.0034-t*0.0002)*0.45+Math.sin((x+y)*0.0011+t*0.0003)*0.35;
+    }
+    function spawn(p,fresh){
+      p.x=fresh?Math.random()*W:-40-Math.random()*120; p.y=Math.random()*H;
+      p.s=0.7+Math.random()*1.6; p.trail=[]; p.len=14+Math.floor(Math.random()*26);
+      p.c=COLS[Math.random()<0.08?3:Math.floor(Math.random()*3)]; p.a=0.10+Math.random()*0.32; p.w=0.8+Math.random()*1.6;
+    }
+    function size(){
+      var r=host.getBoundingClientRect(); W=r.width; H=r.height;
+      cv.width=Math.round(W*dpr); cv.height=Math.round(H*dpr); cx.setTransform(dpr,0,0,dpr,0,0);
+      var n=Math.round(Math.min(220,Math.max(70,W*H/9000))); parts=[];
+      for(var i=0;i<n;i++){var p={};spawn(p,true);parts.push(p);}
+    }
+    function step(){
+      cx.clearRect(0,0,W,H); cx.lineCap='round';
+      for(var i=0;i<parts.length;i++){
+        var p=parts[i], ang=field(p.x,p.y)*0.9;
+        p.x+=Math.cos(ang)*p.s*1.6+p.s*1.2; p.y+=Math.sin(ang)*p.s*1.1;
+        p.trail.push(p.x,p.y); if(p.trail.length>p.len*2)p.trail.splice(0,2);
+        if(p.x>W+60||p.y<-60||p.y>H+60){spawn(p,false);continue;}
+        var tr=p.trail; if(tr.length<6)continue;
+        cx.beginPath(); cx.moveTo(tr[0],tr[1]);
+        for(var k=2;k<tr.length;k+=2)cx.lineTo(tr[k],tr[k+1]);
+        cx.strokeStyle='rgba('+p.c+','+p.a+')'; cx.lineWidth=p.w; cx.stroke();
+      }
+      t+=16;
+    }
+    function loop(){ if(!run){raf=0;return;} step(); raf=requestAnimationFrame(loop); }
+    size();
+    if(still){ for(var i=0;i<60;i++)step(); return; }
+    var resizeT; window.addEventListener('resize',function(){clearTimeout(resizeT);resizeT=setTimeout(size,200);});
+    if('IntersectionObserver' in window){
+      new IntersectionObserver(function(es){run=es[0].isIntersecting&&!document.hidden; if(run&&!raf)loop();}).observe(host);
+    }
+    document.addEventListener('visibilitychange',function(){run=!document.hidden; if(run&&!raf)loop();});
+    loop();
+  }
+  var heroBg=document.querySelector('.hero-bg'); if(heroBg)airflow(heroBg);
+  var ph=document.querySelector('.page-hero'); if(ph)airflow(ph);
+
   // header turns solid after scrolling
   var hdr=document.querySelector('header.site');
   function onScroll(){if(hdr)hdr.classList.toggle('scrolled',window.scrollY>30);}

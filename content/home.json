@@ -1,0 +1,35 @@
+{
+  "announce_en": "FREE energy walk-through for homes and buildings. Book yours today.",
+  "announce_rw": "Igenzura rya energie rya mbere ni ubuntu ku ngo n'inyubako. Saba iryawe uyu munsi.",
+  "tag_en": "AC · Cold rooms · Electrical · Lighting · Energy",
+  "tag_rw": "AC · Ibyumba bikonje · Amashanyarazi · Amatara · Energie",
+  "title_en": "Cooler buildings. Safer power. Lower bills. Across Rwanda and beyond.",
+  "title_rw": "Inyubako zikonje neza. Amashanyarazi atekanye. Fagitire nto. Mu Rwanda no hanze yarwo.",
+  "lead_en": "Blown Away installs and maintains air conditioning, cold rooms, electrical systems and lighting for homes, hotels, churches and businesses. Based in Kigali, serving all of Rwanda, and growing across the region.",
+  "lead_rw": "Blown Away ishyiraho kandi ikabungabunga AC, ibyumba bikonje, amashanyarazi n'amatara mu ngo, amahoteli, insengero n'ibigo. Dukorera i Kigali, tugakorera u Rwanda rwose, kandi tugenda twagukira mu karere.",
+  "video": "",
+  "stats_title_en": "Why buildings choose Blown Away",
+  "stats_title_rw": "Impamvu inyubako zihitamo Blown Away",
+  "stats": [
+    {
+      "value": "5",
+      "label_en": "services under one call",
+      "label_rw": "serivisi mu guhamagara rimwe"
+    },
+    {
+      "value": "Free",
+      "label_en": "first energy walk-through",
+      "label_rw": "igenzura rya energie rya mbere"
+    },
+    {
+      "value": "RWF",
+      "label_en": "clear quote before any work",
+      "label_rw": "igiciro gisobanutse mbere y'akazi"
+    },
+    {
+      "value": "EN · RW",
+      "label_en": "we speak your language",
+      "label_rw": "tuvuga ururimi rwawe"
+    }
+  ]
+}

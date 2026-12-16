@@ -10,11 +10,13 @@ const data = {
   s: settings.contact || {},
   p: settings.plans || {},
   a: read('answers.json'),
+  home: read('home.json'),
   photos: read('photos.json'),
   projects: (read('projects.json').items || []).filter((x) => x && x.title_en),
   reviews: (read('reviews.json').items || []).filter((x) => x && (x.quote_en || x.quote_rw)),
   team: (read('team.json').items || []).filter((x) => x && x.name),
 };
+data.home.stats = (data.home.stats || []).filter((x) => x && x.value);
 
 const KIND = {
   church: ['CHURCH', 'URUSENGERO'], home: ['HOME', 'MU RUGO'], business: ['BUSINESS', 'IKIGO'],

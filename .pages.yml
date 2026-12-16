@@ -4,6 +4,33 @@ media:
   output: /img/uploads
 
 content:
+  - name: home
+    label: "0. Home page top (hero, banner, numbers)"
+    type: file
+    path: content/home.json
+    description: "The big first screen, the white banner at the very top, and the blue numbers band. Kinyarwanda boxes left empty show the English."
+    fields:
+      - { name: announce_en, label: "Top banner — English (empty = hidden)", type: string }
+      - { name: announce_rw, label: "Top banner — Kinyarwanda", type: string }
+      - { name: tag_en, label: "Yellow label — English", type: string }
+      - { name: tag_rw, label: "Yellow label — Kinyarwanda", type: string }
+      - { name: title_en, label: "Big headline — English", type: text, description: "Short and strong; shown in capitals" }
+      - { name: title_rw, label: "Big headline — Kinyarwanda", type: text }
+      - { name: lead_en, label: "Sentence under the headline — English", type: text }
+      - { name: lead_rw, label: "Sentence under the headline — Kinyarwanda", type: text }
+      - { name: video, label: "Background video (MP4, under 20 MB, 10–20 s, no sound)", type: file, description: "Empty = moving air animation (and the Home hero photo, if set)" }
+      - { name: stats_title_en, label: "Blue band title — English", type: string }
+      - { name: stats_title_rw, label: "Blue band title — Kinyarwanda", type: string }
+      - name: stats
+        label: Numbers in the blue band
+        type: object
+        list: true
+        description: "Up to 4 works best. Only real numbers."
+        fields:
+          - { name: value, label: "Big number or word (e.g. 120+, Free, 24 h)", type: string, required: true }
+          - { name: label_en, label: "Small text — English", type: string }
+          - { name: label_rw, label: "Small text — Kinyarwanda", type: string }
+
   - name: business
     label: "1. Business details & prices"
     type: file
@@ -154,7 +181,7 @@ content:
       - { name: energy_audit_3, label: "Energy audit page — Photo: meter reading", type: image }
       - { name: energy_audit_4, label: "Energy audit page — Photo: report", type: image }
       - { name: energy_audit_5, label: "Energy audit page — Photo: follow-up visit", type: image }
-      - { name: index_1, label: "Home page — Hero photo: our technician installing an AC unit (landscape, daylight)", type: image }
+      - { name: index_1, label: "Home page — Hero background photo (behind the moving air; replaced by a video if one is added): our technician installing an AC unit (landscape, daylight)", type: image }
       - { name: index_2, label: "Home page — Photo: AC indoor unit installed on a wall", type: image }
       - { name: index_3, label: "Home page — Photo: cold room door or inside a cold room", type: image }
       - { name: index_4, label: "Home page — Photo: neat distribution board", type: image }
