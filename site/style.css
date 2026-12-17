@@ -579,3 +579,14 @@ body:has(.announce-top) .page-hero .wrap{padding-top:190px}
 .steps.tabbed li.on .num{align-self:end}
 .steps.tabbed li.on p{align-self:start}
 @media (max-width:1020px){.steps.tabbed li.on{grid-template-rows:auto}}
+
+/* on the job: real photos right under the top */
+.onjob{padding:56px 0 8px;background:#fff}
+.onjob .eyebrow{color:#002F87}
+.onjob h2{color:#0A2240;font-size:clamp(26px,4vw,38px);margin:4px 0 6px}
+.onjob-sub{color:#566175;margin:0 0 18px;max-width:620px}
+.onjob-row{list-style:none;margin:0;padding:0 0 6px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.onjob-row .slot{border-radius:18px}
+@media(max-width:820px){.onjob-row{grid-auto-flow:column;grid-template-columns:none;grid-auto-columns:72%;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch}.onjob-row li{scroll-snap-align:start}}
+.onjob + .promise{padding-top:56px}
+.hero-bg .hero-img{object-position:center 18%}

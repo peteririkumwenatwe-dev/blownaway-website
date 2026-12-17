@@ -21,7 +21,7 @@
   "energy_audit_3": "/img/uploads/peter-meter-reading.jpg",
   "energy_audit_4": "",
   "energy_audit_5": "/img/uploads/peter-follow-up-visit.jpg",
-  "index_1": "",
+  "index_1": "/img/uploads/peter-hero.jpg",
   "index_2": "",
   "index_3": "",
   "index_4": "",
@@ -41,5 +41,9 @@
   "lighting_2": "",
   "lighting_3": "",
   "lighting_4": "",
-  "lighting_5": ""
+  "lighting_5": "",
+  "index_17": "/img/uploads/peter-job-checking-meters.jpg",
+  "index_18": "/img/uploads/peter-job-ceiling-access.jpg",
+  "index_19": "/img/uploads/peter-job-meter-reading.jpg",
+  "index_20": "/img/uploads/peter-job-wiring.jpg"
 }

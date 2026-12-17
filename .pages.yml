@@ -183,6 +183,10 @@ content:
       - { name: energy_audit_4, label: "Energy audit page — Photo: report", type: image }
       - { name: energy_audit_5, label: "Energy audit page — Photo: follow-up visit", type: image }
       - { name: index_1, label: "Home page — Hero background photo (behind the moving air; replaced by a video if one is added): our technician installing an AC unit (landscape, daylight)", type: image }
+      - { name: index_17, label: "Home page — On the job row, photo 1 (tall)", type: image }
+      - { name: index_18, label: "Home page — On the job row, photo 2 (tall)", type: image }
+      - { name: index_19, label: "Home page — On the job row, photo 3 (tall)", type: image }
+      - { name: index_20, label: "Home page — On the job row, photo 4 (tall)", type: image }
       - { name: index_2, label: "Home page — Photo: AC indoor unit installed on a wall", type: image }
       - { name: index_3, label: "Home page — Photo: cold room door or inside a cold room", type: image }
       - { name: index_4, label: "Home page — Photo: neat distribution board", type: image }
