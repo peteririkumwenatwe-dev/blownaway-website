@@ -592,4 +592,3 @@ body:has(.announce-top) .page-hero .wrap{padding-top:190px}
 .hero-bg .hero-img{object-position:center 18%}
 
 .hero-bg canvas.scenes{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
-@media(max-width:999px){.hero.has-scenes.on-dark .wrap{padding-top:340px}}
