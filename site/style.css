@@ -609,3 +609,15 @@ body:has(.announce-top) .page-hero .wrap{padding-top:190px}
 .find + .promise{padding-top:56px}
 .steps.visit{grid-template-columns:repeat(auto-fill,minmax(200px,1fr))}
 .steps.visit .slot{aspect-ratio:4/3}
+
+/* empty photo spots: illustration panels */
+.slot.art{background:radial-gradient(120% 90% at 20% 10%,#1d4fae 0,#0A2240 60%,#071a33 100%);border:0;color:#FFC72C;position:relative;overflow:hidden}
+.slot.art::before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.06) 1px,transparent 1px);background-size:28px 28px;mask-image:radial-gradient(circle at 50% 50%,#000 0,transparent 75%)}
+.slot.art svg{position:relative;width:clamp(56px,20%,120px);height:auto;padding:16px;border-radius:50%;background:rgba(255,199,44,.12);box-shadow:0 0 0 10px rgba(255,199,44,.06)}
+.slot.art.art-snow{background:radial-gradient(120% 90% at 20% 10%,#2f7fd0 0,#0b3a6b 60%,#06213f 100%);color:#d6ecff}
+.slot.art.art-snow svg{background:rgba(214,236,255,.14);box-shadow:0 0 0 10px rgba(214,236,255,.07)}
+.slot.art.art-chat{background:radial-gradient(120% 90% at 20% 10%,#25a45a 0,#0f5a33 60%,#0a3d23 100%);color:#fff}
+.slot.art.art-chat svg{background:rgba(255,255,255,.14);box-shadow:0 0 0 10px rgba(255,255,255,.06)}
+.on-dark .slot.art{border:1px solid rgba(255,255,255,.12)}
+.map-box{border-radius:18px;overflow:hidden;aspect-ratio:16/9;background:#e8edf5}
+.map-box iframe{width:100%;height:100%;border:0;display:block}

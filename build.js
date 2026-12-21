@@ -81,6 +81,35 @@ function photos(html) {
   });
 }
 
+
+// empty photo spots: a clean illustration panel (icon by topic) instead of a dashed box.
+// When a real photo is added in content/photos.json, the photo replaces the panel.
+const ICONS = {
+  chat: '<path d="M10 38l3-8a15 15 0 1 1 6 5z"/><path d="M19 21c1 4 4 7 8 8l2-2 4 2-1 4c-8 0-15-7-15-15l4-1 2 4z"/>',
+  doc: '<rect x="12" y="6" width="24" height="36" rx="3"/><path d="M18 16h12M18 23h12M18 30h7"/>',
+  snow: '<path d="M24 4v40M7 14l34 20M41 14L7 34"/><path d="M19 7l5 4 5-4M19 41l5-4 5 4"/>',
+  bulb: '<path d="M18 34h12M19 40h10"/><path d="M24 6a12 12 0 0 0-7 22c1 1 2 3 2 5h10c0-2 1-4 2-5A12 12 0 0 0 24 6z"/>',
+  bolt: '<path d="M27 4L11 27h12l-3 17 17-24H25z"/>',
+  people: '<circle cx="17" cy="16" r="6"/><circle cx="33" cy="18" r="5"/><path d="M6 40c1-8 6-12 11-12s10 4 11 12M29 30c5 0 11 3 12 10"/>',
+  tool: '<path d="M30 6a10 10 0 0 0-9 14L7 34a4 4 0 0 0 6 6l14-14a10 10 0 0 0 13-12l-6 6-6-1-1-6z"/>',
+};
+function artIcon(label, html) {
+  const t = label.toLowerCase();
+  if (/whatsapp|chat|ubutumwa|message/.test(t)) return 'chat';
+  if (/quote|report|plan|drawing|igiciro|raporo|igishushanyo|inyandiko|gahunda/.test(t)) return 'doc';
+  if (/cold|freez|chill|ubukonje|gikonje|firigo/.test(t)) return 'snow';
+  if (/light|lit |stage|lamp|amatara|urumuri|ijwi/.test(t)) return 'bulb';
+  if (/board|circuit|electric|wiring|amashanyarazi|insinga/.test(t)) return 'bolt';
+  if (/client|manager|meeting|team|umukiriya|umuyobozi|inama|itsinda|abakozi/.test(t)) return 'people';
+  return 'tool';
+}
+function art(html) {
+  return html.replace(/<div class="slot"((?: style="[^"]*")?)>([\s\S]*?)<\/div>/g, (all, style, label) => {
+    const ic = artIcon(label);
+    return `<div class="slot art art-${ic}"${style} role="img" aria-label="${esc(label.replace(/<[^>]+>/g, ' ').replace(/^(Photo|Ifoto|Map|Ikarita)[^:]*:\s*/i, '').trim())}"><svg viewBox="0 0 48 48" width="56" height="56" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ICONS[ic]}</svg></div>`;
+  });
+}
+
 // ---------- build ----------
 const SRC = path.join(__dirname, 'site');
 const OUT = path.join(__dirname, 'dist');
@@ -94,7 +123,7 @@ let pages = 0;
     if (e.isDirectory()) { fs.mkdirSync(to, { recursive: true }); walk(from); continue; }
     if (/\.(html|js)$/.test(e.name)) {
       let html = render(parse(fs.readFileSync(from, 'utf8')), data);
-      if (e.name.endsWith('.html')) { html = photos(html); pages++; }
+      if (e.name.endsWith('.html')) { html = art(photos(html)); pages++; }
       fs.writeFileSync(to, html);
     } else fs.copyFileSync(from, to);
   }
