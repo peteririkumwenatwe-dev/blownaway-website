@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "kind": "ac",
+      "photo": "/img/uploads/ac-split-coil-dusty.jpg",
+      "title_en": "Split and cassette AC service",
+      "title_rw": "Gusukura no kugenzura AC (split na cassette)",
+      "subtitle_en": "AC maintenance · Kigali",
+      "subtitle_rw": "Kwita kuri AC · Kigali",
+      "story_en": "A service visit at a business in Kigali: wall split units and ceiling cassettes opened, filters and coils checked, wiring tested, and the outdoor units inspected.",
+      "story_rw": "Gusura ikigo i Kigali: AC zo ku rukuta n'izo muri plafo zarafunguwe, filtres na coil biragenzurwa, insinga zirapimwa, n'ibice byo hanze biragenzurwa."
+    },
+    {
       "kind": "lighting",
       "photo": "",
       "title_en": "EARR church hall lighting",
