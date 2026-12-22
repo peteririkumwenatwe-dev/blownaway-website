@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Free online energy check | Blown Away AC &amp; Heating</title>
+<meta name="description" content="Answer a few questions and see where your building may be wasting power. Free.">
+<meta property="og:title" content="Free online energy check | Blown Away AC &amp; Heating">
+<meta property="og:description" content="Answer a few questions and see where your building may be wasting power. Free.">
+<meta property="og:image" content="img/ac-buddy.jpg">
+<link rel="icon" href="img/ac-buddy.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800;900&family=Oswald:wght@500;600&family=Figtree:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site" id="top">
+  {{#if home.announce_en}}<div class="announce-top"><div class="wrap"><p>{{home.announce_en}}</p><a href="contact.html">Book now →</a></div></div>{{/if}}
+  <div class="wrap bar">
+    <a class="brand" href="./" aria-label="Blown Away AC and Heating, home">
+      <svg width="40" height="30" viewBox="0 0 74 56" fill="none" stroke-linecap="round" aria-hidden="true"><path d="M4 16h40a10 10 0 1 0-10-10" stroke="#ffffff" stroke-width="6"/><path d="M4 30h56a9 9 0 1 1-9 9" stroke="#9fc0ff" stroke-width="6"/><path d="M14 44h22" stroke="#FFC600" stroke-width="6"/></svg>
+      <span><b>Blown Away</b><small>AC &amp; HEATING LTD</small></span>
+    </a>
+    <div class="head-right">
+      <button class="menu-btn" type="button" id="menu-btn" aria-expanded="false" aria-controls="menu" aria-label="Open menu"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M5 9h22M5 16h22M5 23h22"/></svg></button>
+    </div>
+  </div>
+</header>
+
+<div class="overlay" id="menu" hidden role="dialog" aria-modal="true" aria-label="Menu">
+  <div class="wrap">
+    <div class="bar">
+      <span class="brand"><svg width="40" height="30" viewBox="0 0 74 56" fill="none" stroke-linecap="round" aria-hidden="true"><path d="M4 16h40a10 10 0 1 0-10-10" stroke="#ffffff" stroke-width="6"/><path d="M4 30h56a9 9 0 1 1-9 9" stroke="#9fc0ff" stroke-width="6"/><path d="M14 44h22" stroke="#FFC600" stroke-width="6"/></svg><span><b>Blown Away</b><small>AC &amp; HEATING LTD</small></span></span>
+      <div class="head-right"><button class="menu-btn" type="button" id="menu-close" aria-label="Close menu"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M8 8l16 16M24 8 8 24"/></svg></button></div>
+    </div>
+    <nav aria-label="Main">
+      <details><summary>What we do <svg width="16" height="16" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 4l4 4 4-4" stroke="currentColor" stroke-width="2" fill="none"/></svg></summary>
+        <div class="sub">
+          <a href="ac-installation-maintenance.html"><b>AC installation &amp; maintenance</b><span>Split, cassette and multi-room</span></a>
+          <a href="cold-rooms.html"><b>Cold rooms &amp; cooling</b><span>Chiller and freezer rooms</span></a>
+          <a href="electrical-installation.html"><b>Electrical installation</b><span>Wiring, boards, safe circuits</span></a>
+          <a href="lighting.html"><b>Lighting &amp; stage lighting</b><span>LED, halls and church stages</span></a>
+          <a href="energy-audit.html"><b>Energy walk-through &amp; audit</b><span>Free online check · paid site visits</span></a>
+          <a href="maintenance-plans.html"><b>Maintenance plans</b><span>Scheduled visits for buildings</span></a>
+        </div>
+      </details>
+      <a href="energy-check.html">Free online energy check <span class="new">FREE</span></a>
+      <details><summary>Who we serve <svg width="16" height="16" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 4l4 4 4-4" stroke="currentColor" stroke-width="2" fill="none"/></svg></summary>
+        <div class="sub">
+          <a href="who-we-serve.html"><b>Homes</b><span>Comfort and lower bills</span></a><a href="who-we-serve.html"><b>Hotels</b><span>Guest rooms, kitchens</span></a>
+          <a href="who-we-serve.html"><b>Apartment blocks</b><span>Shared and unit systems</span></a><a href="who-we-serve.html"><b>Churches &amp; halls</b><span>Halls and stage lighting</span></a>
+          <a href="who-we-serve.html"><b>Offices &amp; shops</b><span>Cooling and safe power</span></a><a href="who-we-serve.html"><b>Food &amp; farm storage</b><span>Chiller and freezer rooms</span></a>
+        </div>
+      </details>
+      <a href="how-it-works.html">How it works</a>
+      <a href="our-work.html">Our work</a>
+      <a href="faq.html">FAQ</a>
+      <a href="about.html">About us</a>
+      <a href="contact.html">Contact</a>
+      <p style="margin:28px 0 8px;font-family:var(--cond);letter-spacing:.14em;color:#aab0bd;font-size:15px">LANGUAGE</p><div class="lang ov-lang" role="group" aria-label="Language"><a href="energy-check.html" aria-current="true">English</a><a href="rw/energy-check.html">Kinyarwanda</a></div>
+      <div class="ov-cta"><a class="btn btn-orange" href="contact.html">Book a site visit</a><a class="btn btn-wa" href="https://wa.me/{{s.whatsapp}}" target="_blank" rel="noopener">WhatsApp {{s.phone}}</a></div>
+    </nav>
+  </div>
+</div>
+
+
+<main>
+<section class="page-hero on-dark" aria-labelledby="ph">
+  <div class="wrap">
+    <p class="eyebrow crumbs"><a href="./">Home</a> / <b>Free online energy check</b></p>
+    <h1 id="ph">Free online energy check</h1>
+    <p class="lead">Answer a few questions and see where you may be wasting power. Free, in a minute.</p>
+  </div>
+</section>
+<section class="sec check-sec" id="check" aria-labelledby="check-h">
+  <div class="wrap check-grid">
+    <div class="check-intro">
+      <span class="hero-tag">NEW · FREE · 2 MINUTES</span>
+      <h2 id="check-h">Free online energy check</h2>
+      <p>Not sure where your electricity money goes? Answer seven quick questions about your ACs, lights and fridges. You get instant tips, and if you want, our engineer looks at your answers and advises you on WhatsApp, free.</p>
+      <ul class="ticks"><li>No visit, no cost, no sign-up</li><li>Instant tips for homes and buildings</li><li>Free follow-up advice from an engineer</li></ul>
+      <p class="form-note">Field work (site visits, audits, installations) is paid and quoted in RWF before we start.</p>
+    </div>
+    <div class="echeck" id="echeck" data-tariff="{{home.check_tariff}}"><noscript><p>This check needs JavaScript. You can also ask us directly on WhatsApp. <a href="https://wa.me/{{s.whatsapp}}">WhatsApp</a></p></noscript></div>
+  </div>
+</section>
+</main>
+<section class="closing" aria-label="Get started">
+  <div class="wrap">
+    <div><h2>Too hot, too costly, or not working? Let's look at it together.</h2><p>Free advice on WhatsApp · site visits across Rwanda</p></div>
+    <div style="display:flex;flex-wrap:wrap;gap:12px">
+      <a class="btn btn-navy" href="contact.html">Book a site visit</a>
+      <a class="btn" href="tel:+{{s.whatsapp}}" style="background:#fff;color:var(--ink)">{{s.phone}}</a>
+    </div>
+  </div>
+</section>
+<footer>
+  <div class="wrap foot-top">
+    <div>
+      <span class="brand" style="margin-bottom:14px"><svg width="40" height="30" viewBox="0 0 74 56" fill="none" stroke-linecap="round" aria-hidden="true"><path d="M4 16h40a10 10 0 1 0-10-10" stroke="#ffffff" stroke-width="6"/><path d="M4 30h56a9 9 0 1 1-9 9" stroke="#9fc0ff" stroke-width="6"/><path d="M14 44h22" stroke="#FFC600" stroke-width="6"/></svg><span><b>Blown Away</b><small>AC &amp; HEATING LTD</small></span></span>
+      <p>Get Blowy's energy tips once a month on WhatsApp.</p>
+      <form class="news" id="news-form"><label for="news-phone" class="sr">Your phone</label><input id="news-phone" name="phone" type="tel" placeholder="Your phone (07…)" autocomplete="tel"><button class="btn btn-orange" type="submit" style="padding:12px 16px">Join on WhatsApp</button></form>
+      <p class="toast" id="news-msg" aria-live="polite" style="color:#7ee2a8;margin-top:8px"></p>
+    </div>
+    <div><h4>Services</h4><ul><li><a href="ac-installation-maintenance.html">AC</a></li><li><a href="cold-rooms.html">Cold rooms</a></li><li><a href="electrical-installation.html">Electrical</a></li><li><a href="lighting.html">Lighting</a></li><li><a href="energy-audit.html">Energy audit</a></li></ul></div>
+    <div><h4>Who we serve</h4><ul><li><a href="who-we-serve.html">Homes</a></li><li><a href="who-we-serve.html">Hotels</a></li><li><a href="who-we-serve.html">Churches &amp; halls</a></li><li><a href="who-we-serve.html">Offices &amp; shops</a></li></ul></div>
+    <div><h4>Learn</h4><ul><li><a href="faq.html">FAQ</a></li><li><a href="how-it-works.html">How it works</a></li><li><a href="our-work.html">Our work</a></li><li><a href="about.html">About us</a></li><li>Learn from Blowy (soon)</li></ul></div>
+    <div><h4>Contact</h4><ul><li><a href="tel:+{{s.whatsapp}}">{{s.phone}}</a></li><li><a href="https://wa.me/{{s.whatsapp}}" target="_blank" rel="noopener">WhatsApp</a></li><li style="word-break:break-all">{{s.email}}</li><li>{{s.area}}, Kigali</li></ul></div>
+  </div>
+  <div class="wrap foot-bottom"><span>© 2026 Blown Away AC &amp; Heating Ltd · Registered with RDB</span><span>Kigali, Rwanda</span></div>
+</footer>
+
+<div class="ask" id="ask">
+  <div class="ask-panel" id="ask-panel" hidden role="dialog" aria-labelledby="ask-title">
+    <div class="ask-head">
+      <span class="av av-logo"><svg width="30" height="23" viewBox="0 0 74 56" fill="none" stroke-linecap="round" aria-hidden="true"><path d="M4 16h40a10 10 0 1 0-10-10" stroke="#ffffff" stroke-width="7"/><path d="M4 30h56a9 9 0 1 1-9 9" stroke="#9fc0ff" stroke-width="7"/><path d="M14 44h22" stroke="#FFC600" stroke-width="7"/></svg></span>
+      <div><b id="ask-title">Blown Away team</b><span>Replies on WhatsApp</span></div>
+      <button type="button" class="ask-x" id="ask-close" aria-label="Close chat">×</button>
+    </div>
+    <p class="ask-msg">Hi! Is your AC, cold room, lighting or electricity giving you trouble? Ask us anything: advice is free.</p>
+    <a class="ask-book" href="contact.html">Book a site visit</a>
+    <form class="ask-form" id="ask-form">
+      <label for="ask-q" class="sr">Your question</label>
+      <input id="ask-q" type="text" placeholder="Ask us a question" autocomplete="off">
+      <button type="submit" aria-label="Send question"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+    </form>
+    <p class="ask-note">Your question opens in WhatsApp, where our team answers you.</p>
+  </div>
+  <button class="ask-btn" type="button" id="ask-btn" aria-expanded="false" aria-controls="ask-panel" aria-label="Chat with us"><svg class="i-chat" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20.5l1.4-4.6A8 8 0 1 1 21 12z"/><path d="M8.5 12h.01M12 12h.01M15.5 12h.01" stroke-width="3"/></svg><svg class="i-x" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+</div>
+
+<div class="mbar"><a class="btn btn-navy" href="tel:+{{s.whatsapp}}">Call</a><a class="btn btn-wa" href="https://wa.me/{{s.whatsapp}}" target="_blank" rel="noopener">WhatsApp</a></div>
+
+
+<script src="site.js"></script>
+</body>
+</html>
