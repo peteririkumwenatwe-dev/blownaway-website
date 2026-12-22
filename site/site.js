@@ -339,3 +339,9 @@
     document.querySelectorAll('.proj[data-kind]').forEach(function(p){p.hidden=!(k==='all'||p.getAttribute('data-kind')===k);});
   });});
 })();
+
+// Why maintenance: arrow buttons move the card row sideways
+(function(){ document.querySelectorAll('.find').forEach(function(sec){ var row=sec.querySelector('.find-row'); if(!row) return; var bs=sec.querySelectorAll('.fnav');
+  function upd(){ var m=row.scrollWidth-row.clientWidth-4; bs.forEach(function(b){ b.disabled=(+b.dataset.dir<0)?row.scrollLeft<=4:row.scrollLeft>=m; }); }
+  bs.forEach(function(b){ b.addEventListener('click',function(){ var c=row.querySelector('.fc'); var w=c?c.getBoundingClientRect().width+16:300; row.scrollBy({left:(+b.dataset.dir)*w*(window.innerWidth>900?2:1),behavior:'smooth'}); }); });
+  row.addEventListener('scroll',upd,{passive:true}); window.addEventListener('resize',upd); upd(); }); })();

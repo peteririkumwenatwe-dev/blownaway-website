@@ -191,6 +191,14 @@ content:
       - { name: find_2, label: "Home page — What we find, photo 2", type: image }
       - { name: find_3, label: "Home page — What we find, photo 3", type: image }
       - { name: find_4, label: "Home page — What we find, photo 4", type: image }
+      - { name: find_5, label: "Home page — Why maintenance, card 5", type: image }
+      - { name: find_6, label: "Home page — Why maintenance, card 6", type: image }
+      - { name: find_7, label: "Home page — Why maintenance, card 7", type: image }
+      - { name: find_8, label: "Home page — Why maintenance, card 8", type: image }
+      - { name: find_9, label: "Home page — Why maintenance, card 9", type: image }
+      - { name: find_10, label: "Home page — Why maintenance, card 10", type: image }
+      - { name: find_11, label: "Home page — Why maintenance, card 11", type: image }
+      - { name: find_12, label: "Home page — Why maintenance, card 12", type: image }
       - { name: ac_visit_1, label: "AC page — Service visit step 1", type: image }
       - { name: ac_visit_2, label: "AC page — Service visit step 2", type: image }
       - { name: ac_visit_3, label: "AC page — Service visit step 3", type: image }

@@ -621,3 +621,18 @@ body:has(.announce-top) .page-hero .wrap{padding-top:190px}
 .on-dark .slot.art{border:1px solid rgba(255,255,255,.12)}
 .map-box{border-radius:18px;overflow:hidden;aspect-ratio:16/9;background:#e8edf5}
 .map-box iframe{width:100%;height:100%;border:0;display:block}
+
+/* Why maintenance: cards scroll sideways */
+.find-head{display:flex;align-items:flex-end;justify-content:space-between;gap:16px}
+.find-alert{display:inline-block;background:#FFE9E3;color:#C2410C!important;border-radius:999px;padding:5px 12px;font-weight:800;letter-spacing:.06em}
+.find-nav{display:flex;gap:8px;flex:none}
+.fnav{width:46px;height:46px;border-radius:50%;border:1.5px solid #c9d5e8;background:#fff;color:#0A2240;font-size:26px;line-height:1;cursor:pointer}
+.fnav:hover{background:#0A2240;color:#fff}.fnav:disabled{opacity:.35;cursor:default;background:#fff;color:#0A2240}
+.find-row{list-style:none;margin:0;padding:4px 2px 16px;display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;-webkit-overflow-scrolling:touch;overscroll-behavior-x:contain;scrollbar-width:thin}
+.find-row:focus-visible{outline:2px solid #002F87;outline-offset:4px;border-radius:12px}
+.find-row .fc{flex:0 0 clamp(250px,26vw,310px);scroll-snap-align:start;background:#F5F8FC;border-radius:18px;overflow:hidden;padding-bottom:14px}
+.find-row .slot{border-radius:18px 18px 0 0;margin:0}
+.find-row .ftag{display:inline-block;margin:12px 14px 0;font-size:12px;font-weight:800;letter-spacing:.05em;text-transform:uppercase;color:#002F87;background:#E3ECFB;border-radius:999px;padding:3px 10px}
+.find-row b{display:block;color:#0A2240;font-size:17px;margin:8px 14px 4px}
+.find-row p{margin:0 14px;color:#4b5565;font-size:15px;line-height:1.45}
+@media(max-width:640px){.find-nav{display:none}.find-row .fc{flex-basis:82%}}
