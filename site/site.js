@@ -372,5 +372,8 @@
     later(type,350); }
   function start(){ stop(); run++; card(0,run); }
   var r=document.getElementById('wel-replay'); r&&r.addEventListener('click',start);
-  var seen=false; try{ seen=sessionStorage.getItem('ba-wel')==='1'; sessionStorage.setItem('ba-wel','1'); }catch(e){}
-  if(!seen&&!location.hash) setTimeout(start,1500); })();
+  // opens every time the home page is opened or reloaded; not when you come back to Home from another page of the site
+  var inside=false; try{ inside=!!document.referrer&&new URL(document.referrer).origin===location.origin; }catch(e){}
+  var nav=(performance.getEntriesByType&&performance.getEntriesByType('navigation')[0]||{}).type;
+  if(nav==='reload') inside=false;
+  if(!inside&&!location.hash) setTimeout(start,1500); })();

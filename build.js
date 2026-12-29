@@ -110,6 +110,7 @@ function art(html) {
   });
 }
 
+const VER = Date.now().toString(36);
 // ---------- build ----------
 const SRC = path.join(__dirname, 'site');
 const OUT = path.join(__dirname, 'dist');
@@ -123,7 +124,7 @@ let pages = 0;
     if (e.isDirectory()) { fs.mkdirSync(to, { recursive: true }); walk(from); continue; }
     if (/\.(html|js)$/.test(e.name)) {
       let html = render(parse(fs.readFileSync(from, 'utf8')), data);
-      if (e.name.endsWith('.html')) { html = art(photos(html)); pages++; }
+      if (e.name.endsWith('.html')) { html = art(photos(html)).replace(/(src|href)="((?:\.\.\/)?(?:site\.js|style\.css))"/g, (m, k, f) => `${k}="${f}?v=${VER}"`); pages++; }
       fs.writeFileSync(to, html);
     } else fs.copyFileSync(from, to);
   }
