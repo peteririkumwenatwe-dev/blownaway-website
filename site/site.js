@@ -382,3 +382,8 @@
 // card landing pages: Blowy types the greeting
 (function(){ var el=document.getElementById('lp-type'); if(!el) return; var t=el.getAttribute('data-text'); if(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches) return; el.textContent=''; var n=0;
   (function step(){ n++; el.textContent=t.slice(0,n); if(n<t.length) setTimeout(step,/[.,:!?]/.test(t[n-1])?240:45); })(); })();
+
+// share briefs: a personal link like hotels.html?to=Serena%20Hotel greets the reader by name
+(function(){ var el=document.getElementById('brief-for'); if(!el) return; var to=''; try{ to=(new URLSearchParams(location.search).get('to')||'').trim().slice(0,60); }catch(e){}
+  if(!to) return; el.textContent='Prepared for '+to; el.hidden=false;
+  document.querySelectorAll('[data-brief-wa]').forEach(function(a){ a.href=a.href.replace('text=','text='+encodeURIComponent('['+to+'] ')); }); })();
