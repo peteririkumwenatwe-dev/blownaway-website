@@ -295,7 +295,7 @@
     $('ask-form').addEventListener('submit',function(ev){ev.preventDefault();var q=$('ask-q').value.trim();if(q)save({type:'question',message:q});window.open(wa(q?T.ask+q:T.hello),'_blank');$('ask-q').value='';});
     // greet once per visit on larger screens, like a live chat
     var seen=false;try{seen=sessionStorage.getItem('ba-ask')==='1'}catch(e){}
-    if(!seen&&window.matchMedia('(min-width:1021px)').matches){setTimeout(function(){if(panel.hidden)openAsk(true);},7000);}
+    if(!seen&&!document.getElementById('tip')&&window.matchMedia('(min-width:1021px)').matches){setTimeout(function(){if(panel.hidden)openAsk(true);},7000);}
   }
 
   // homes / buildings toggle
