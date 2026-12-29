@@ -352,16 +352,25 @@
   if(!isHome||location.hash) return; try{ history.scrollRestoration='manual'; }catch(e){}
   window.scrollTo(0,0); window.addEventListener('pageshow',function(e){ if(e.persisted) window.scrollTo(0,0); }); })();
 
-// Welcome story on the home page: opens by itself on each new visit (once per browser session), 5 slides, tap to move, X to close
-(function(){ var w=document.getElementById('wel'); if(!w) return; var sl=[].slice.call(w.querySelectorAll('.wel-slide')), bars=[].slice.call(w.querySelectorAll('.wel-bars i')), i=0, t=null, T=[6000,7000,7000,10000,0], last=null;
-  function show(n){ i=Math.max(0,Math.min(sl.length-1,n)); sl.forEach(function(s,k){ s.classList.toggle('on',k===i); }); bars.forEach(function(b,k){ b.classList.remove('on'); b.classList.toggle('done',k<i); void b.offsetWidth; if(k===i){ b.style.setProperty('--wel-t',(T[i]||1)+'ms'); b.classList.add('on'); if(!T[i]) b.classList.add('done'); } }); clearTimeout(t); if(T[i]) t=setTimeout(function(){ show(i+1); },T[i]); }
-  function open(){ last=document.activeElement; w.hidden=false; document.body.style.overflow='hidden'; show(0); var x=w.querySelector('.wel-x'); x&&x.focus(); }
-  function close(){ clearTimeout(t); w.hidden=true; document.body.style.overflow=''; try{ sessionStorage.setItem('ba-wel','1'); }catch(e){} if(last&&last.focus) last.focus(); }
-  w.querySelector('.wel-x').addEventListener('click',close); w.querySelector('.wel-look').addEventListener('click',close);
-  w.querySelector('.wel-next').addEventListener('click',function(){ if(i<sl.length-1) show(i+1); });
-  w.querySelector('.wel-prev').addEventListener('click',function(){ show(i-1); });
-  w.querySelectorAll('a').forEach(function(a){ a.addEventListener('click',function(){ try{ sessionStorage.setItem('ba-wel','1'); }catch(e){} }); });
-  document.addEventListener('keydown',function(e){ if(w.hidden) return; if(e.key==='Escape') close(); if(e.key==='ArrowRight') show(i+1); if(e.key==='ArrowLeft') show(i-1); });
-  var r=document.getElementById('wel-replay'); r&&r.addEventListener('click',open);
-  var seen=false; try{ seen=sessionStorage.getItem('ba-wel')==='1'; }catch(e){}
-  if(!seen&&!location.hash) setTimeout(open,1800); })();
+// Welcome cards on the home page: small cards, one at a time, typed live, each goes by itself
+(function(){ var box=document.getElementById('tip'); if(!box) return;
+  var cards=[].slice.call(box.querySelectorAll('template')).map(function(t){ return {img:t.getAttribute('data-img'), txt:t.innerHTML.replace(/&amp;/g,'&').replace(/&lt;/g,'<').replace(/&gt;/g,'>')}; });
+  var run=0, timers=[], reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function later(f,ms){ timers.push(setTimeout(f,ms)); }
+  function stop(){ timers.forEach(clearTimeout); timers=[]; box.innerHTML=''; }
+  function card(k,id){ if(id!==run||k>=cards.length){ return; } var c=cards[k];
+    var el=document.createElement('div'); el.className='tipc';
+    el.innerHTML='<img class="tipb" alt="" src="'+box.getAttribute('data-blowy')+'"><div class="tipt"><p><span></span><i class="tipcur"></i></p></div>';
+    if(c.img&&c.img!=='wa'){ var im=document.createElement('img'); im.className='tipph'; im.alt=''; im.src=c.img; el.querySelector('.tipt').prepend(im); }
+    box.innerHTML=''; box.appendChild(el); requestAnimationFrame(function(){ el.classList.add('in'); });
+    var sp=el.querySelector('span'), n=0, txt=c.txt;
+    function type(){ if(id!==run) return; n++; sp.textContent=txt.slice(0,n); if(n<txt.length) later(type, reduce?0:26); else done(); }
+    function done(){ var cur=el.querySelector('.tipcur'); if(cur) cur.remove();
+      var hold=2000;
+      if(c.img==='wa'){ var a=document.createElement('a'); a.className='btn btn-wa tipwa'; a.href=box.getAttribute('data-wa'); a.target='_blank'; a.rel='noopener'; a.textContent=box.getAttribute('data-walabel'); el.querySelector('.tipt').appendChild(a); hold=6000; }
+      later(function(){ el.classList.remove('in'); el.classList.add('out'); later(function(){ card(k+1,id); },450); },hold); }
+    later(type,350); }
+  function start(){ stop(); run++; card(0,run); }
+  var r=document.getElementById('wel-replay'); r&&r.addEventListener('click',start);
+  var seen=false; try{ seen=sessionStorage.getItem('ba-wel')==='1'; sessionStorage.setItem('ba-wel','1'); }catch(e){}
+  if(!seen&&!location.hash) setTimeout(start,1500); })();

@@ -672,42 +672,17 @@ body:has(.announce-top) .page-hero .wrap{padding-top:190px}
 @media(max-width:560px){.jt-grid{grid-template-columns:1fr}}
 .find[hidden],.jobs-head[hidden]{display:none!important}
 
-/* welcome story (home) */
-.wel{position:fixed;inset:0;z-index:200;display:flex;align-items:center;justify-content:center;padding:16px;background:rgba(7,20,40,.78);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);animation:welf .3s ease-out}
-.wel[hidden]{display:none}
-@keyframes welf{from{opacity:0}to{opacity:1}}
-.wel-box{position:relative;width:min(420px,100%);height:min(680px,calc(100vh - 32px));background:radial-gradient(120% 80% at 20% 0,#1d4fae 0,#0A2240 55%,#06152b 100%);color:#fff;border-radius:24px;overflow:hidden;box-shadow:0 20px 60px rgba(0,0,0,.45)}
-.wel-bars{position:absolute;top:12px;left:14px;right:56px;display:flex;gap:5px;z-index:3}
-.wel-bars i{flex:1;height:4px;border-radius:4px;background:rgba(255,255,255,.28);overflow:hidden;position:relative}
-.wel-bars i::after{content:"";position:absolute;inset:0;width:0;background:#FFC72C}
-.wel-bars i.done::after{width:100%}
-.wel-bars i.on::after{animation:welbar var(--wel-t,6s) linear forwards}
-.wel.paused .wel-bars i.on::after{animation-play-state:paused}
-@keyframes welbar{to{width:100%}}
-.wel-x{position:absolute;top:4px;right:6px;z-index:4;width:48px;height:48px;border:0;background:none;color:#fff;font-size:26px;cursor:pointer}
-.wel-slide{position:absolute;inset:0;padding:64px 26px 28px;display:none;flex-direction:column;justify-content:center;text-align:center;gap:10px}
-.wel-slide.on{display:flex;animation:welin .4s ease-out}
-@keyframes welin{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
-.wel-slide h2{font-size:clamp(28px,7vw,36px);line-height:1.1;margin:6px 0 2px;color:#fff;text-transform:uppercase}
-.wel-slide p{font-size:18px;line-height:1.45;margin:0;color:#dfe8f7}
-.wel-blowy{width:180px;height:auto;margin:0 auto 6px;border-radius:50%;background:#fff;padding:8px;box-shadow:0 0 0 8px rgba(255,199,44,.25)}
-.wel-blowy.sm{width:110px}
-.wel-photo{width:100%;max-height:44%;object-fit:cover;border-radius:16px;margin-bottom:4px}
-.wel-alert{display:inline-block;margin:0 auto!important;background:#FFE9E3;color:#C2410C!important;border-radius:999px;padding:4px 14px;font-weight:900}
-.wel-svcs{list-style:none;margin:12px 0 0;padding:0;display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
-.wel-svcs li{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);border-radius:14px;padding:12px 8px;display:flex;flex-direction:column;align-items:center;gap:6px;color:#FFC72C;font-weight:700}
-.wel-svcs li span{color:#fff;font-size:15px}
-.wel-steps{background:rgba(255,255,255,.08);border-radius:14px;padding:12px}
-.wel-steps b{display:inline-block;width:24px;height:24px;line-height:24px;border-radius:50%;background:#FFC72C;color:#0A2240;font-size:14px}
-.wel-price{background:#FFC72C;color:#0A2240!important;border-radius:14px;padding:12px;font-size:16px!important;text-align:left}
-.wel-small{font-size:15px!important;color:#b9c7de!important}
-.wel-wa{position:relative;z-index:3;display:block;font-size:18px;padding:16px;margin-top:10px}
-.wel-alt{position:relative;z-index:3;display:flex;justify-content:center;gap:16px;flex-wrap:wrap;margin-top:6px}
-.wel-alt a,.wel-alt button{color:#fff;background:none;border:0;font:inherit;font-weight:700;text-decoration:underline;cursor:pointer;padding:8px}
-.wel-tap{position:absolute;top:56px;bottom:0;z-index:2;border:0;background:none;cursor:pointer}
-.wel-prev{left:0;width:30%}.wel-next{right:0;width:70%}
-.wel-slide[data-s="5"].on ~ .wel-tap{bottom:auto;height:30%}
-.wel-replay{position:fixed;left:16px;bottom:calc(84px + env(safe-area-inset-bottom));z-index:60;border:0;border-radius:999px;background:#0A2240;color:#fff;font:inherit;font-weight:800;padding:10px 16px;box-shadow:0 6px 18px rgba(0,0,0,.25);cursor:pointer}
-@media(min-width:900px){.wel-replay{bottom:24px}}
-@media (prefers-reduced-motion:reduce){.wel,.wel-slide.on{animation:none}.wel-bars i.on::after{animation-duration:.01s}}
-.wel-steps{text-align:left;line-height:2!important}.wel-steps b{margin-right:8px;text-align:center}
+/* welcome cards (home): small, one at a time, typed live */
+.tip{position:fixed;left:16px;bottom:calc(88px + env(safe-area-inset-bottom));z-index:70;width:min(360px,calc(100vw - 108px));pointer-events:none}
+.tipc{display:flex;gap:10px;align-items:flex-start;background:#fff;color:#0A2240;border-radius:18px;padding:12px 14px;box-shadow:0 10px 30px rgba(10,34,64,.25);border:1.5px solid #cfe0f6;opacity:0;transform:translateY(16px) scale(.97);transition:opacity .35s,transform .35s;pointer-events:auto}
+.tipc.in{opacity:1;transform:none}.tipc.out{opacity:0;transform:translateY(-8px)}
+.tipb{width:44px;height:44px;flex:none;border-radius:50%;background:#EEF5FD;object-fit:contain;padding:2px}
+.tipt{flex:1;min-width:0}
+.tipt p{margin:0;font-size:16px;line-height:1.4;font-weight:600}
+.tipph{display:block;width:100%;height:84px;object-fit:cover;border-radius:10px;margin-bottom:8px}
+.tipcur{display:inline-block;width:2px;height:1em;background:#002F87;margin-left:2px;vertical-align:-2px;animation:tipblink 1s steps(2) infinite}
+@keyframes tipblink{50%{opacity:0}}
+.tipwa{display:inline-block;margin-top:8px;padding:10px 14px;font-size:15px}
+.wel-replay{position:fixed;left:16px;bottom:calc(84px + env(safe-area-inset-bottom));z-index:60;border:0;border-radius:999px;background:#0A2240;color:#fff;font:inherit;font-weight:800;font-size:14px;padding:9px 14px;box-shadow:0 6px 18px rgba(0,0,0,.25);cursor:pointer}
+.tip:not(:empty) ~ .wel-replay{opacity:0;pointer-events:none}
+@media(min-width:900px){.tip{bottom:24px}.wel-replay{bottom:24px}}
