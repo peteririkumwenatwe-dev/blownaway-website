@@ -745,3 +745,9 @@ body.tip-run .wel-replay{opacity:0;pointer-events:none}
 mark.hl{background:#FFC600;color:#0A2240;border-radius:4px;padding:0 4px;font-weight:800;box-decoration-break:clone;-webkit-box-decoration-break:clone}
 .svc-text .hook{font-size:19px;font-weight:700;color:#fff;line-height:1.45}
 .svc-text .hook .q{display:block;font-family:var(--cond);letter-spacing:.12em;text-transform:uppercase;font-size:15px;color:var(--accent);margin-bottom:4px}
+/* welcome cards: dark navy with a yellow edge (option F) */
+.tipc{background:#0A2240;color:#fff;border:2px solid #FFC600;box-shadow:0 12px 32px rgba(0,0,0,.45)}
+.tip.point .tipc::after{background:#0A2240;border-right:2px solid #FFC600;border-bottom:2px solid #FFC600}
+.tipt .hl{background:none;color:#FFC600;padding:0;font-weight:800}
+.tiplogo{background:#16335f!important}
+.tipcur{background:#FFC600}
