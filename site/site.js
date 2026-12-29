@@ -367,10 +367,14 @@
     if(c.img&&c.img!=='ask'){ var im=document.createElement('img'); im.className='tipph'; im.alt=''; im.src=c.img; el.querySelector('.tipt').prepend(im); }
     if(last){ el.style.cursor='pointer'; el.addEventListener('click',function(){ var b=document.getElementById('ask-btn'); if(b) b.click(); stop(); }); }
     box.innerHTML=''; box.appendChild(el); requestAnimationFrame(function(){ el.classList.add('in'); });
-    var sp=el.querySelector('span'), n=0, txt=c.txt;
-    function type(){ if(id!==run) return; n++; sp.textContent=txt.slice(0,n); if(n<txt.length) later(type, reduce?0:(/[.,:!?]/.test(txt[n-1])?240:50)); else done(); }
+    // *WORDS* between stars are highlighted (typed like the rest)
+    var sp=el.querySelector('span'), n=0, raw=c.txt, txt='', hl=[], on=false;
+    for(var q=0;q<raw.length;q++){ if(raw[q]==='*'){ on=!on; continue; } txt+=raw[q]; hl.push(on); }
+    function esc(x){ return x.replace(/&/g,'&amp;').replace(/</g,'&lt;'); }
+    function paint(m){ var h='', o=false; for(var q=0;q<m;q++){ if(hl[q]&&!o){ h+='<b class="hl">'; o=true; } if(!hl[q]&&o){ h+='</b>'; o=false; } h+=esc(txt[q]); } if(o) h+='</b>'; sp.innerHTML=h; }
+    function type(){ if(id!==run) return; n++; paint(n); if(n<txt.length) later(type, reduce?0:(/[.,:!?]/.test(txt[n-1])?220:40)); else done(); }
     function done(){ var cur=el.querySelector('.tipcur'); if(cur) cur.remove();
-      var hold=last?9000:Math.max(3500, txt.length*30);
+      var hold=last?9000:Math.max(3200, txt.length*28);
       later(function(){ el.classList.remove('in'); el.classList.add('out'); later(function(){ card(k+1,id); },600); },hold); }
     later(type,400); }
   function start(){ stop(); run++; document.body.classList.add('tip-run'); card(0,run); }

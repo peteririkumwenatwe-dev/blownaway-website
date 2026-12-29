@@ -739,3 +739,9 @@ body.tip-run .wel-replay{opacity:0;pointer-events:none}
 .sh-btns{display:grid;gap:16px}.sh-b{display:block;border-radius:18px;overflow:hidden;background:#0A2240;color:#fff;text-decoration:none;box-shadow:0 6px 20px rgba(10,34,64,.15)}
 .sh-b img{display:block;width:100%;height:auto}.sh-b span{display:block;padding:16px 18px;font-weight:900;font-size:19px;background:#25D366}
 .sh-note{color:#566175;margin-top:16px}
+
+/* highlighted words: welcome cards and service hooks */
+.tipt .hl{background:#FFC600;color:#0A2240;border-radius:4px;padding:0 3px;font-weight:800;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+mark.hl{background:#FFC600;color:#0A2240;border-radius:4px;padding:0 4px;font-weight:800;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.svc-text .hook{font-size:19px;font-weight:700;color:#fff;line-height:1.45}
+.svc-text .hook .q{display:block;font-family:var(--cond);letter-spacing:.12em;text-transform:uppercase;font-size:15px;color:var(--accent);margin-bottom:4px}

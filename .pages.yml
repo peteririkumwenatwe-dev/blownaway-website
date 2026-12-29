@@ -228,8 +228,8 @@ content:
       - { name: ac_visit_4, label: "AC page — Service visit step 4", type: image }
       - { name: ac_visit_5, label: "AC page — Service visit step 5", type: image }
       - { name: index_2, label: "Home page — Photo: AC indoor unit installed on a wall", type: image }
-      - { name: index_3, label: "Home page — Photo: cold room door or inside a cold room", type: image }
-      - { name: index_4, label: "Home page — Photo: neat distribution board", type: image }
+      - { name: index_3, label: "Home page — Photo: protection (board with SPD and main RCD)", type: image }
+      - { name: index_4, label: "Home page — Photo: electrical wiring work", type: image }
       - { name: index_5, label: "Home page — Photo: church hall lighting – after", type: image }
       - { name: index_6, label: "Home page — Photo: engineer checking equipment with a meter", type: image }
       - { name: index_7, label: "Home page — Photo: phone with WhatsApp chat", type: image }
