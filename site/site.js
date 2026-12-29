@@ -387,7 +387,6 @@
       later(function(){ el.classList.remove('in'); el.classList.add('out'); later(function(){ card(k+1,id); },600); },hold); }
     later(type,400); }
   function start(){ stop(); run++; document.body.classList.add('tip-run'); card(0,run); }
-  var r=document.getElementById('wel-replay'); r&&r.addEventListener('click',start);
   var inside=false; try{ inside=!!document.referrer&&new URL(document.referrer).origin===location.origin; }catch(e){}
   var nav=(performance.getEntriesByType&&performance.getEntriesByType('navigation')[0]||{}).type; if(nav==='reload') inside=false;
   var again=false; try{ again=sessionStorage.getItem('bw-wel')==='1'; sessionStorage.removeItem('bw-wel'); }catch(e){}
