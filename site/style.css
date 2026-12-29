@@ -665,3 +665,9 @@ body:has(.announce-top) .page-hero .wrap{padding-top:190px}
 @media(max-width:800px){.jt-grid{grid-template-columns:1fr}}
 .nav-home{font-weight:800}
 .jobs-teaser + .promise{padding-top:56px}
+
+.job-method{max-width:760px;margin:14px 0 0;background:#FFF6DB;border-left:4px solid #FFC72C;border-radius:0 12px 12px 0;padding:12px 16px;color:#3d2f00;font-size:16px;line-height:1.5}
+.jt-grid{grid-template-columns:repeat(4,minmax(0,1fr))}
+@media(max-width:1000px){.jt-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.jt-grid{grid-template-columns:1fr}}
+.find[hidden],.jobs-head[hidden]{display:none!important}

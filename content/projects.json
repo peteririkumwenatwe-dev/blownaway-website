@@ -2,13 +2,13 @@
   "items": [
     {
       "kind": "electrical",
-      "photo": "/img/uploads/earthing-2-earth-rod.jpg",
+      "photo": "/img/uploads/earthing-5-connect-rods.jpg",
       "title_en": "Earthing for a client's building",
       "title_rw": "Gushyira earth ku nyubako y'umukiriya",
       "subtitle_en": "Electrical · Kigali",
       "subtitle_rw": "Amashanyarazi · Kigali",
-      "story_en": "Pit dug, copper earth rod driven, cable fixed, filled with charcoal and salt in layers, watered in and tested.",
-      "story_rw": "Icyobo cyacukuwe, earth rod y'umuringa irashingwa, insinga irafatishwa, cyuzuzwa amakara n'umunyu mu byiciro, gisukwamo amazi, earth irapimwa."
+      "story_en": "Pit dug, copper rods driven, charcoal and salt in layers, rods connected, cable run to the board, and tested.",
+      "story_rw": "Icyobo cyacukuwe, rods z'umuringa zirashingwa, amakara n'umunyu mu byiciro, rods zirahuzwa, insinga ijyanwa ku kibaho, earth irapimwa."
     },
     {
       "kind": "electrical",
@@ -32,13 +32,13 @@
     },
     {
       "kind": "lighting",
-      "photo": "",
+      "photo": "/img/uploads/lighting-hall-after.jpg",
       "title_en": "EARR church hall lighting",
       "title_rw": "Amatara y'inzu y'urusengero rwa EARR",
       "subtitle_en": "Lighting installation · Kigali",
       "subtitle_rw": "Gushyiraho amatara · Kigali",
-      "story_en": "",
-      "story_rw": ""
+      "story_en": "Ceiling lights across the whole hall and light on the stage area: bright and even for services and events.",
+      "story_rw": "Amatara ya plafo mu nzu yose n'urumuri ku ruhimbi: urumuri rwinshi kandi ruringaniye mu materaniro n'ibirori."
     },
     {
       "kind": "cold",

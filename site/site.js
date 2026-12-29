@@ -337,6 +337,7 @@
     var k=b.getAttribute('data-filter');
     fl.forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false')});
     document.querySelectorAll('.proj[data-kind]').forEach(function(p){p.hidden=!(k==='all'||p.getAttribute('data-kind')===k);});
+    var any=false; document.querySelectorAll('.find[data-kind]').forEach(function(p){var on=(k==='all'||p.getAttribute('data-kind')===k); p.hidden=!on; if(on) any=true;}); var jh=document.querySelector('.jobs-head'); if(jh) jh.hidden=!any;
   });});
 })();
 

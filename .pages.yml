@@ -206,6 +206,10 @@ content:
       - { name: earth_5, label: "Earthing job story, photo 5", type: image }
       - { name: earth_6, label: "Earthing job story, photo 6", type: image }
       - { name: earth_7, label: "Earthing job story, photo 7", type: image }
+      - { name: light_1, label: "Church lighting job story, photo 1", type: image }
+      - { name: light_2, label: "Church lighting job story, photo 2", type: image }
+      - { name: light_3, label: "Church lighting job story, photo 3", type: image }
+      - { name: light_4, label: "Church lighting job story, photo 4", type: image }
       - { name: job_board, label: "Board job (SPD + RCD), photo", type: image }
       - { name: acjob_1, label: "AC service job story, photo 1", type: image }
       - { name: acjob_2, label: "AC service job story, photo 2", type: image }

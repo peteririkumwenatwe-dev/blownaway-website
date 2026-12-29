@@ -83,7 +83,7 @@
   <div class="gallery">{{#each projects}}<article class="proj" data-kind="{{it.kind}}">{{#if it.photo}}<div class="slot has-photo"><img src="{{it.photo}}" alt="{{it.title_en|it.title_en}}" loading="lazy"></div>{{else}}<div class="slot">{{it.title_en|it.title_en}}</div>{{/if}}<b>{{it.title_en|it.title_en}}</b><span>{{it.subtitle_en|it.subtitle_en}}</span>{{#if it.story_en}}<p>{{it.story_en|it.story_en}}</p>{{/if}}</article>{{/each}}</div>
 </section>
 <section class="wrap jobs-head"><h2>Job stories</h2><p>Real jobs told step by step: the problem, what we did, and the result.</p></section>
-<section class="find story" id="earthing" aria-labelledby="earthing-h">
+<section class="find story" id="earthing" data-kind="electrical" aria-labelledby="earthing-h">
   <div class="wrap">
     <div class="find-head">
       <div><p class="eyebrow">Job story</p><h2 id="earthing-h">Earthing for a client’s building, Kigali</h2></div>
@@ -91,18 +91,18 @@
     </div>
     <div class="job-pr"><p><b>The problem:</b> The building had no proper earth. A fault on any appliance could leave live metal parts, and surges had nowhere safe to go.</p></div>
     <p class="find-sub">Swipe through the job →</p>
-    <ul class="find-row" tabindex="0" aria-label="Earthing for a client’s building, Kigali"><li class="fc"><div class="slot" data-photo="earth_1" style="aspect-ratio:3/4">Photo: Dig the pit</div><span class="ftag">1</span><b>Dig the pit</b><p>We mark the spot and dig a deep pit away from the walls.</p></li><li class="fc"><div class="slot" data-photo="earth_2" style="aspect-ratio:3/4">Photo: Drive the earth rod</div><span class="ftag">2</span><b>Drive the earth rod</b><p>The copper earth rod goes deep into the ground at the bottom of the pit.</p></li><li class="fc"><div class="slot" data-photo="earth_3" style="aspect-ratio:3/4">Photo: Fix the earth cable</div><span class="ftag">3</span><b>Fix the earth cable</b><p>The earth cable is clamped to the rod and run back to the main board.</p></li><li class="fc"><div class="slot" data-photo="earth_4" style="aspect-ratio:3/4">Photo: Charcoal and salt</div><span class="ftag">4</span><b>Charcoal and salt</b><p>We fill the pit in layers of charcoal and salt so the ground carries current well.</p></li><li class="fc"><div class="slot" data-photo="earth_5" style="aspect-ratio:3/4">Photo: Layer by layer</div><span class="ftag">5</span><b>Layer by layer</b><p>Each layer is packed around the rod before the next one goes in.</p></li><li class="fc"><div class="slot" data-photo="earth_6" style="aspect-ratio:3/4">Photo: Water it in</div><span class="ftag">6</span><b>Water it in</b><p>Water soaks the layers so the earth makes good contact from day one.</p></li><li class="fc"><div class="slot" data-photo="earth_7" style="aspect-ratio:3/4">Photo: Test before we leave test report</div><span class="ftag">7</span><b>Test before we leave</b><p>We tested the earth before closing the job. No guessing.</p></li></ul>
-    <div class="job-res"><b>The result:</b> The building now has a working earth, and we tested it before we left.</div>
+    <ul class="find-row" tabindex="0" aria-label="Earthing for a client’s building, Kigali"><li class="fc"><div class="slot" data-photo="earth_1" style="aspect-ratio:3/4">Photo: Dig the pit, set the rods</div><span class="ftag">1</span><b>Dig the pit, set the rods</b><p>A deep pit away from the walls, with the copper earth rods driven into its floor.</p></li><li class="fc"><div class="slot" data-photo="earth_2" style="aspect-ratio:3/4">Photo: Charcoal around the rods</div><span class="ftag">2</span><b>Charcoal around the rods</b><p>The first layer of charcoal goes in around the rods.</p></li><li class="fc"><div class="slot" data-photo="earth_3" style="aspect-ratio:3/4">Photo: Salt over the charcoal</div><span class="ftag">3</span><b>Salt over the charcoal</b><p>Salt goes over each charcoal layer. Together they keep the ground moist so it carries current.</p></li><li class="fc"><div class="slot" data-photo="earth_4" style="aspect-ratio:3/4">Photo: Layer by layer</div><span class="ftag">4</span><b>Layer by layer</b><p>Charcoal and salt, layer after layer, packed tight around the rods.</p></li><li class="fc"><div class="slot" data-photo="earth_5" style="aspect-ratio:3/4">Photo: Connect the rods</div><span class="ftag">5</span><b>Connect the rods</b><p>The earth cable is clamped to every rod so they work as one.</p></li><li class="fc"><div class="slot" data-photo="earth_6" style="aspect-ratio:3/4">Photo: Run the cable to the board</div><span class="ftag">6</span><b>Run the cable to the board</b><p>The earth cable is laid back to the main board and connected.</p></li><li class="fc"><div class="slot" data-photo="earth_7" style="aspect-ratio:3/4">Photo: Test before we leave — test report</div><span class="ftag">7</span><b>Test before we leave</b><p>We test the earth before closing the job. No guessing.</p></li></ul>
+    <p class="job-method"><b>Two ways to earth, your choice:</b> charcoal and salt in layers (the method in this job, low cost), or a ready-made earthing compound (chemical earthing) that holds moisture longer and needs less upkeep. We explain the cost and lifetime of each, and you choose.</p><div class="job-res"><b>The result:</b> The building now has a working earth, and we tested it before we left.</div>
   </div>
 </section>
-<section class="find job-one" aria-labelledby="board-h">
+<section class="find job-one" id="board" data-kind="electrical" aria-labelledby="board-h">
   <div class="wrap job-one-grid">
     <div class="slot" data-photo="job_board" style="aspect-ratio:3/4">Photo: Distribution board where we added an SPD and a main RCD</div>
     <div><p class="eyebrow">Job story</p><h2 id="board-h">Protecting an old distribution board</h2>
       <p><b>The problem:</b> An old board with no surge protection and no main earth-leakage protection. One surge or one leak could damage equipment or hurt someone.</p><p><b>What we did:</b> We added a surge protection device (SPD) and a main RCD to the board.</p><div class="job-res"><b>The result:</b> Surges are now sent safely to earth, and an earth leak trips the RCD in a fraction of a second.</div></div>
   </div>
 </section>
-<section class="find story" id="ac-service" aria-labelledby="ac-service-h">
+<section class="find story" id="ac-service" data-kind="ac" aria-labelledby="ac-service-h">
   <div class="wrap">
     <div class="find-head">
       <div><p class="eyebrow">Job story</p><h2 id="ac-service-h">AC service visit, Kigali</h2></div>
@@ -112,6 +112,18 @@
     <p class="find-sub">Swipe through the job →</p>
     <ul class="find-row" tabindex="0" aria-label="AC service visit, Kigali"><li class="fc"><div class="slot" data-photo="acjob_1" style="aspect-ratio:3/4">Photo: Open and look</div><span class="ftag">1</span><b>Open and look</b><p>Each unit is opened and looked at before anything is touched.</p></li><li class="fc"><div class="slot" data-photo="acjob_2" style="aspect-ratio:3/4">Photo: Filters out</div><span class="ftag">2</span><b>Filters out</b><p>The clogged filters come out to be washed.</p></li><li class="fc"><div class="slot" data-photo="acjob_3" style="aspect-ratio:3/4">Photo: The coil</div><span class="ftag">3</span><b>The coil</b><p>Dust packed on the coil: this is what blocks the air.</p></li><li class="fc"><div class="slot" data-photo="acjob_4" style="aspect-ratio:3/4">Photo: Wiring</div><span class="ftag">4</span><b>Wiring</b><p>We test the terminals and connections.</p></li><li class="fc"><div class="slot" data-photo="acjob_5" style="aspect-ratio:3/4">Photo: Outdoor units</div><span class="ftag">5</span><b>Outdoor units</b><p>We check the outdoor units, their fins and frames.</p></li></ul>
     <div class="job-res"><b>The result:</b> Filters, coils and wiring checked and cleaned, the outdoor units inspected, and the findings written down for the client.</div>
+  </div>
+</section>
+<section class="find story" id="church-lighting" data-kind="lighting" aria-labelledby="church-lighting-h">
+  <div class="wrap">
+    <div class="find-head">
+      <div><p class="eyebrow">Job story</p><h2 id="church-lighting-h">Lighting for the EARR church hall, Kigali</h2></div>
+      <div class="find-nav"><button type="button" class="fnav" data-dir="-1" aria-label="Previous">‹</button><button type="button" class="fnav" data-dir="1" aria-label="Next">›</button></div>
+    </div>
+    <div class="job-pr"><p><b>The problem:</b> The hall needed bright, even light for services and events, and light on the stage.</p></div>
+    <p class="find-sub">Swipe through the job →</p>
+    <ul class="find-row" tabindex="0" aria-label="Lighting for the EARR church hall, Kigali"><li class="fc"><div class="slot" data-photo="light_1" style="aspect-ratio:4/3">Photo: Before: ceiling lights off</div><span class="ftag">1</span><b>Before: ceiling lights off</b><p>Only the front wall lights on.</p></li><li class="fc"><div class="slot" data-photo="light_2" style="aspect-ratio:4/3">Photo: After: the hall lit</div><span class="ftag">2</span><b>After: the hall lit</b><p>Ceiling lights across the whole hall.</p></li><li class="fc"><div class="slot" data-photo="light_3" style="aspect-ratio:4/3">Photo: Even light over the seats</div><span class="ftag">3</span><b>Even light over the seats</b><p>No dark corners where people sit.</p></li><li class="fc"><div class="slot" data-photo="light_4" style="aspect-ratio:4/3">Photo: The stage area</div><span class="ftag">4</span><b>The stage area</b><p>Stage and sound area, lit for services.</p></li></ul>
+    <div class="job-res"><b>The result:</b> The hall is now bright and even from the front to the back, and the stage area is lit.</div>
   </div>
 </section>
 </main>
