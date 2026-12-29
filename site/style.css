@@ -672,17 +672,24 @@ body:has(.announce-top) .page-hero .wrap{padding-top:190px}
 @media(max-width:560px){.jt-grid{grid-template-columns:1fr}}
 .find[hidden],.jobs-head[hidden]{display:none!important}
 
-/* welcome cards (home): small, one at a time, typed live */
-.tip{position:fixed;left:16px;bottom:calc(88px + env(safe-area-inset-bottom));z-index:70;width:min(360px,calc(100vw - 108px));pointer-events:none}
-.tipc{display:flex;gap:10px;align-items:flex-start;background:#fff;color:#0A2240;border-radius:18px;padding:12px 14px;box-shadow:0 10px 30px rgba(10,34,64,.25);border:1.5px solid #cfe0f6;opacity:0;transform:translateY(16px) scale(.97);transition:opacity .35s,transform .35s;pointer-events:auto}
+/* welcome cards (home): right side, one at a time, typed slowly */
+.tip{position:fixed;right:max(20px,env(safe-area-inset-right,0px));bottom:calc(20px + env(safe-area-inset-bottom,0px));z-index:70;width:min(360px,calc(100vw - 40px));pointer-events:none}
+.tip.point{bottom:calc(96px + env(safe-area-inset-bottom,0px))}
+@media (max-width:1020px){.tip{bottom:calc(84px + env(safe-area-inset-bottom,0px))}.tip.point{bottom:calc(156px + env(safe-area-inset-bottom,0px))}}
+.tipc{position:relative;display:flex;gap:10px;align-items:flex-start;background:#fff;color:#0A2240;border-radius:18px;padding:12px 14px;box-shadow:0 10px 30px rgba(10,34,64,.28);border:1.5px solid #cfe0f6;opacity:0;transform:translateY(16px) scale(.97);transition:opacity .45s,transform .45s;pointer-events:auto}
 .tipc.in{opacity:1;transform:none}.tipc.out{opacity:0;transform:translateY(-8px)}
+.tip.point .tipc::after{content:"";position:absolute;right:20px;bottom:-10px;width:18px;height:18px;background:#fff;border-right:1.5px solid #cfe0f6;border-bottom:1.5px solid #cfe0f6;transform:rotate(45deg)}
 .tipb{width:44px;height:44px;flex:none;border-radius:50%;background:#EEF5FD;object-fit:contain;padding:2px}
 .tipt{flex:1;min-width:0}
-.tipt p{margin:0;font-size:16px;line-height:1.4;font-weight:600}
-.tipph{display:block;width:100%;height:84px;object-fit:cover;border-radius:10px;margin-bottom:8px}
+.tipt p{margin:0;font-size:16px;line-height:1.45;font-weight:600}
+.tipph{display:block;width:100%;height:96px;object-fit:cover;border-radius:10px;margin-bottom:8px}
 .tipcur{display:inline-block;width:2px;height:1em;background:#002F87;margin-left:2px;vertical-align:-2px;animation:tipblink 1s steps(2) infinite}
 @keyframes tipblink{50%{opacity:0}}
-.tipwa{display:inline-block;margin-top:8px;padding:10px 14px;font-size:15px}
+body.tip-on .ask{opacity:0;pointer-events:none;transform:scale(.6);transition:opacity .3s,transform .3s}
+.ask{transition:opacity .3s,transform .3s}
+.ask-pulse .ask-btn{animation:askpulse 1.4s ease-out infinite}
+@keyframes askpulse{0%{box-shadow:0 0 0 0 rgba(255,199,44,.9),0 10px 28px rgba(0,47,135,.4)}100%{box-shadow:0 0 0 22px rgba(255,199,44,0),0 10px 28px rgba(0,47,135,.4)}}
 .wel-replay{position:fixed;left:16px;bottom:calc(84px + env(safe-area-inset-bottom));z-index:60;border:0;border-radius:999px;background:#0A2240;color:#fff;font:inherit;font-weight:800;font-size:14px;padding:9px 14px;box-shadow:0 6px 18px rgba(0,0,0,.25);cursor:pointer}
-.tip:not(:empty) ~ .wel-replay{opacity:0;pointer-events:none}
-@media(min-width:900px){.tip{bottom:24px}.wel-replay{bottom:24px}}
+@media(min-width:1021px){.wel-replay{bottom:24px}}
+body.tip-on .wel-replay{opacity:0;pointer-events:none}
+body.tip-run .wel-replay{opacity:0;pointer-events:none}

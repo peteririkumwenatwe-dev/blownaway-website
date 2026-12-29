@@ -352,28 +352,29 @@
   if(!isHome||location.hash) return; try{ history.scrollRestoration='manual'; }catch(e){}
   window.scrollTo(0,0); window.addEventListener('pageshow',function(e){ if(e.persisted) window.scrollTo(0,0); }); })();
 
-// Welcome cards on the home page: small cards, one at a time, typed live, each goes by itself
-(function(){ var box=document.getElementById('tip'); if(!box) return;
-  var cards=[].slice.call(box.querySelectorAll('template')).map(function(t){ return {img:t.getAttribute('data-img'), txt:t.innerHTML.replace(/&amp;/g,'&').replace(/&lt;/g,'<').replace(/&gt;/g,'>')}; });
+// Welcome cards on the home page: one at a time on the right, typed slowly; the chat button hides while they play, then comes back and the last card points to it
+(function(){ var box=document.getElementById('tip'); if(!box) return; var ask=document.querySelector('.ask');
+  var cards=[].slice.call(box.querySelectorAll('template')).map(function(t){ var d=document.createElement('textarea'); d.innerHTML=t.innerHTML; return {img:t.getAttribute('data-img'), txt:d.value}; });
   var run=0, timers=[], reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
   function later(f,ms){ timers.push(setTimeout(f,ms)); }
-  function stop(){ timers.forEach(clearTimeout); timers=[]; box.innerHTML=''; }
-  function card(k,id){ if(id!==run||k>=cards.length){ return; } var c=cards[k];
+  function end(){ box.innerHTML=''; box.classList.remove('point'); document.body.classList.remove('tip-on','tip-run'); }
+  function stop(){ timers.forEach(clearTimeout); timers=[]; end(); }
+  function card(k,id){ if(id!==run) return; if(k>=cards.length){ end(); return; } var c=cards[k], last=c.img==='ask';
+    document.body.classList.toggle('tip-on',!last); box.classList.toggle('point',last);
+    if(last&&ask){ ask.classList.add('ask-pulse'); later(function(){ ask.classList.remove('ask-pulse'); },9000); }
     var el=document.createElement('div'); el.className='tipc';
     el.innerHTML='<img class="tipb" alt="" src="'+box.getAttribute('data-blowy')+'"><div class="tipt"><p><span></span><i class="tipcur"></i></p></div>';
-    if(c.img&&c.img!=='wa'){ var im=document.createElement('img'); im.className='tipph'; im.alt=''; im.src=c.img; el.querySelector('.tipt').prepend(im); }
+    if(c.img&&c.img!=='ask'){ var im=document.createElement('img'); im.className='tipph'; im.alt=''; im.src=c.img; el.querySelector('.tipt').prepend(im); }
+    if(last){ el.style.cursor='pointer'; el.addEventListener('click',function(){ var b=document.getElementById('ask-btn'); if(b) b.click(); stop(); }); }
     box.innerHTML=''; box.appendChild(el); requestAnimationFrame(function(){ el.classList.add('in'); });
     var sp=el.querySelector('span'), n=0, txt=c.txt;
-    function type(){ if(id!==run) return; n++; sp.textContent=txt.slice(0,n); if(n<txt.length) later(type, reduce?0:26); else done(); }
+    function type(){ if(id!==run) return; n++; sp.textContent=txt.slice(0,n); if(n<txt.length) later(type, reduce?0:(/[.,:!?]/.test(txt[n-1])?240:50)); else done(); }
     function done(){ var cur=el.querySelector('.tipcur'); if(cur) cur.remove();
-      var hold=2000;
-      if(c.img==='wa'){ var a=document.createElement('a'); a.className='btn btn-wa tipwa'; a.href=box.getAttribute('data-wa'); a.target='_blank'; a.rel='noopener'; a.textContent=box.getAttribute('data-walabel'); el.querySelector('.tipt').appendChild(a); hold=6000; }
-      later(function(){ el.classList.remove('in'); el.classList.add('out'); later(function(){ card(k+1,id); },450); },hold); }
-    later(type,350); }
-  function start(){ stop(); run++; card(0,run); }
+      var hold=last?9000:Math.max(3500, txt.length*30);
+      later(function(){ el.classList.remove('in'); el.classList.add('out'); later(function(){ card(k+1,id); },600); },hold); }
+    later(type,400); }
+  function start(){ stop(); run++; document.body.classList.add('tip-run'); card(0,run); }
   var r=document.getElementById('wel-replay'); r&&r.addEventListener('click',start);
-  // opens every time the home page is opened or reloaded; not when you come back to Home from another page of the site
   var inside=false; try{ inside=!!document.referrer&&new URL(document.referrer).origin===location.origin; }catch(e){}
-  var nav=(performance.getEntriesByType&&performance.getEntriesByType('navigation')[0]||{}).type;
-  if(nav==='reload') inside=false;
+  var nav=(performance.getEntriesByType&&performance.getEntriesByType('navigation')[0]||{}).type; if(nav==='reload') inside=false;
   if(!inside&&!location.hash) setTimeout(start,1500); })();
