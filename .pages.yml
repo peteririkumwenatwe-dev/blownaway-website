@@ -50,10 +50,11 @@ content:
         type: object
         description: "Leave a price empty to show 'Price on request'."
         fields:
-          - { name: essential_price, label: "Essential plan price (RWF per month)", type: string, description: "Just the number, e.g. 25,000" }
-          - { name: standard_price, label: "Standard plan price (RWF per month)", type: string }
-          - { name: full_price, label: "Full care plan price (RWF per month)", type: string }
-          - { name: every_months, label: "AC service every how many months?", type: string, description: "e.g. 3" }
+          - { name: full_price, label: "Full care: homes, apartments & small companies (RWF per month)", type: string, description: "Just the number, e.g. 150,000" }
+          - { name: hotel_price, label: "Full care: hotels & heavy equipment (RWF per month, from)", type: string }
+          - { name: visit_price, label: "One-off visit and check in Kigali (RWF)", type: string }
+          - { name: service_months, label: "Full service every how many months?", type: string, description: "e.g. 3" }
+          - { name: visits_month, label: "Scheduled visits per month", type: string, description: "e.g. 4" }
           - { name: response_hours, label: "Full care: priority response within how many hours?", type: string, description: "e.g. 24" }
 
   - name: answers

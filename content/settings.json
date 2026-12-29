@@ -6,9 +6,10 @@
     "area": "Kicukiro, Gatenga"
   },
   "plans": {
-    "essential_price": "30,000",
-    "standard_price": "60,000",
     "full_price": "150,000",
-    "every_months": "3-6"
+    "hotel_price": "500,000",
+    "visit_price": "30,000",
+    "service_months": "3",
+    "visits_month": "4"
   }
 }

@@ -751,3 +751,7 @@ mark.hl{background:#FFC600;color:#0A2240;border-radius:4px;padding:0 4px;font-we
 .tipt .hl{background:none;color:#FFC600;padding:0;font-weight:800}
 .tiplogo{background:#16335f!important}
 .tipcur{background:#FFC600}
+/* plan cards on light pages (maintenance plans) need their own dark background */
+.article .card-d{background:#0A2240;border:1px solid #0A2240}
+.article .card-d p{color:#d9e1ef}
+.plan-oneoff{font-size:18px}

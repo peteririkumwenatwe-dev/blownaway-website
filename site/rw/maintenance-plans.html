@@ -45,6 +45,7 @@
           <a href="ac-installation-maintenance.html"><b>Gushyiraho no kubungabunga AC</b><span>Split, cassette n'izikonjesha ibyumba byinshi</span></a>
           <a href="cold-rooms.html"><b>Ibyumba bikonje</b><span>Ibyumba bikonje n'ibyumba bikonjesha cyane</span></a>
           <a href="electrical-installation.html"><b>Gushyiraho amashanyarazi</b><span>Insinga, za tableau n'imiyoboro itekanye</span></a>
+          <a href="electrical-installation.html#earthing"><b>Terre no kurinda</b><span>Terre, SPD, RCD</span></a>
           <a href="lighting.html"><b>Amatara n'amatara ya stage</b><span>LED, inzu z'inama na stage z'insengero</span></a>
           <a href="energy-audit.html"><b>Igenzura rya energie</b><span>Igenzura kuri internet ku buntu · uruzinduko rwishyurwa</span></a>
           <a href="maintenance-plans.html"><b>Gahunda zo kubungabunga</b><span>Gusura inyubako ku gihe cyateganyijwe</span></a>
@@ -76,25 +77,26 @@
     <p class="eyebrow crumbs"><a href="index.html">Ahabanza</a> / <a href="index.html#services">Serivisi</a> / <b>Gahunda zo kubungabunga</b></p>
     <h1 id="ph">Gahunda zo kubungabunga</h1>
     <div class="tags"><span class="meta">Amahoteli · Insengero · Ibiro · Inyubako zo guturamo</span></div>
-    <p class="lead">Gusurwa ku gihe bihendutse kuruta gupfa kw'ibikoresho. Hitamo ibyo twitaho n'inshuro. Ibiciro ni iby'ahantu hato i Kigali hafite AC zigera kuri 5; ahari hanze ya Kigali n'inyubako nini bihabwa igiciro cyanditse nyuma yo kuhasura.</p>
+    <p class="lead">Buri gikoresho gikorerwa isuku n’igenzura byuzuye buri mezi {{p.service_months}}, gusurwa {{p.visits_month}} ku kwezi biteganyijwe, kandi ikibazo cyose kivutse hagati aho turagikemura. Ibiciro ni ibya Kigali; hanze ya Kigali tuza ku mirimo minini, ingendo zikabarwa ukwazo.</p>
   </div>
 </section>
 <div class="wrap article">
   <div class="body">
     <div class="cards3" style="margin-top:0">
-      <div class="card-d"><h3 style="color:#fff">By'ibanze</h3><p>Gusukura no kugenzura AC {{#if p.every_months}}buri mezi {{p.every_months}}{{else}}ku gihe cyagenwe{{/if}}, hamwe na raporo nyuma ya buri ruzinduko.</p><p style="color:#ffb066;font-weight:800">{{#if p.essential_price}}Guhera kuri {{p.essential_price}} RWF / ukwezi{{else}}Igiciro tukiganiraho{{/if}}</p></div>
-      <div class="card-d" style="border:2px solid #FFC600"><h3 style="color:#fff">Bisanzwe</h3><p>Ibiri muri By'ibanze byose, hiyongereyeho kugenzura ibyumba bikonje na tableau y'amashanyarazi.</p><p style="color:#ffb066;font-weight:800">{{#if p.standard_price}}Guhera kuri {{p.standard_price}} RWF / ukwezi{{else}}Igiciro tukiganiraho{{/if}}</p></div>
-      <div class="card-d"><h3 style="color:#fff">Kwitabwaho byuzuye</h3><p>Ibiri muri Bisanzwe byose, hiyongereyeho gusurwa buri cyumweru: isuzuma ry'ingufu, raporo yanditse no gusana, no kwitabwaho mbere{{#if p.response_hours}} mu masaha {{p.response_hours}}{{/if}}.</p><p style="color:#ffb066;font-weight:800">{{#if p.full_price}}Guhera kuri {{p.full_price}} RWF / ukwezi{{else}}Igiciro tukiganiraho{{/if}}</p></div>
+      <div class="card-d"><h3 style="color:#fff">Ingo, inyubako zo guturamo n’ibigo bito</h3><p>Kwitabwaho byuzuye ku rugo, inyubako zo guturamo cyangwa ikigo gito.</p><p style="color:#ffb066;font-weight:800">Guhera kuri {{p.full_price}} RWF / ukwezi</p></div>
+      <div class="card-d" style="border:2px solid #FFC600"><h3 style="color:#fff">Amahoteli n’ibikoresho biremereye</h3><p>Ku ihoteli ifite AC nka 5, hiyongereyeho igikoni, ibyumba bikonje n’ibindi bikoresho biremereye.</p><p style="color:#ffb066;font-weight:800">Guhera kuri {{p.hotel_price}} RWF / ukwezi</p></div>
+      <div class="card-d"><h3 style="color:#fff">Inyubako nini</h3><p>Inyubako nyinshi cyangwa ahantu hanini: turaza, tukareba byose, tukumvikana ku giciro.</p><p style="color:#ffb066;font-weight:800">Tuganire</p></div>
     </div>
-    <h2>Buri gahunda ikubiyemo</h2>
-    <ul class="ticks"><li>Gusurwa ku gihe cyagenwe, twumvikanye nawe</li><li>Raporo ngufi nyuma ya buri ruzinduko</li><li>Urutonde rw'ibikoresho twitaho</li><li>Ibiciro bisobanutse ku gusana kose mbere yo kugukora</li><li>Umuntu umwe wo kuvugana na we n'umurongo wa WhatsApp</li></ul>
+    <p class="plan-oneoff" style="margin-top:18px"><b>Ukeneye gukosorerwa ikintu kimwe gusa?</b> Turaza tukagenzura ku {{p.visit_price}} RWF i Kigali, tukaguha igiciro cy’akazi. Wishyura akazi nyuma y’uko karangiye.</p>
+    <h2>Kwitabwaho byuzuye bikubiyemo</h2>
+    <ul class="ticks"><li>Isuku n’igenzura byuzuye bya buri gikoresho buri mezi {{p.service_months}}: AC, firigo n’ibyumba bikonje, amashanyarazi, kurinda n’amatara</li><li>Gusurwa {{p.visits_month}} ku kwezi biteganyijwe, ku minsi twumvikanye</li><li>Gusana bitateganyijwe: iyo hari igipfuye hagati aho, turagikora</li><li>Raporo ngufi nyuma ya buri ruzinduko</li><li>Umuntu umwe wo kuvugana na we n’umurongo wa WhatsApp</li><li>Kwishyura binyuze kuri banki; ibisobanuro biri mu masezerano yanditse yoroheje</li></ul>
     <h2>Ibibazo</h2>
     <div class="faq" style="display:block"><details><summary>Twatangirira ku nyubako imwe?</summary><p>Yego. Abakiriya benshi batangirira ku hantu hamwe nyuma bakongeraho.</p></details><details><summary>Musinya amasezerano?</summary><p>Yego, amasezerano yanditse yoroshye agaragaza ibikubiyemo na gahunda y'ingendo.</p></details><details><summary>Mwakwita ku bikoresho dusanganywe?</summary><p>Yego. Tubanza kubigenzura tukumvikana ku bikubiyemo.</p></details></div>
   </div>
   <aside class="side">
   <div class="side-cta">
     <h3>Uruzinduko</h3>
-    <p>Injeniyeri araza, akareba, akakubwira mu buryo bworoshye icyo wakora. Uruzinduko rurishyurwa, igiciro kikumvikanwaho mbere. Inama kuri WhatsApp ni ubuntu.</p>
+    <p>Injeniyeri araza, akareba, akakubwira mu buryo bworoshye icyo wakora. Uruzinduko n’igenzura ni {{p.visit_price}} RWF i Kigali; akazi ukakishyura nyuma y’uko karangiye. Inama kuri WhatsApp ni ubuntu.</p>
     <a class="btn btn-navy" href="contact.html?service=Maintenance plans">Saba ko tuza</a>
     <a class="btn btn-wa" href="https://wa.me/{{s.whatsapp}}?text=Hello%20Blown%20Away%21%20I%20have%20a%20question%20about%20Maintenance%20plans" target="_blank" rel="noopener">Twandikire kuri WhatsApp</a>
     <p style="font-weight:700">{{s.phone}}</p>
@@ -105,7 +107,7 @@
 </main>
 <section class="closing" aria-label="Tangira">
   <div class="wrap">
-    <div><h2>Harashyushye, birahenze, cyangwa ntibikora? Reka tubirebere hamwe.</h2><p>Inama z'ubuntu kuri WhatsApp · uruzinduko mu Rwanda hose</p></div>
+    <div><h2>Harashyushye, birahenze, cyangwa ntibikora? Reka tubirebere hamwe.</h2><p>Inama z'ubuntu kuri WhatsApp · uruzinduko i Kigali hose</p></div>
     <div style="display:flex;flex-wrap:wrap;gap:12px">
       <a class="btn btn-navy" href="contact.html">Saba uruzinduko</a>
       <a class="btn" href="tel:+{{s.whatsapp}}" style="background:#fff;color:var(--ink)">{{s.phone}}</a>

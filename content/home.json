@@ -1,18 +1,18 @@
 {
-  "announce_en": "Free online energy check and advice. Site visits across Rwanda: book yours today.",
-  "announce_rw": "Igenzura rya energie kuri internet n'inama ni ubuntu. Uruzinduko mu Rwanda hose: saba urwawe uyu munsi.",
+  "announce_en": "Free online energy check and advice. Site visits across Kigali: book yours today.",
+  "announce_rw": "Igenzura rya energie kuri internet n'inama ni ubuntu. Uruzinduko i Kigali hose: saba urwawe uyu munsi.",
   "tag_en": "AC · Cold rooms · Electrical · Lighting · Energy",
   "tag_rw": "AC · Ibyumba bikonje · Amashanyarazi · Amatara · Energie",
-  "title_en": "Cooler buildings. Safer power. Lower bills. Across Rwanda and beyond.",
-  "title_rw": "Inyubako zikonje neza. Amashanyarazi atekanye. Fagitire nto. Mu Rwanda no hanze yarwo.",
-  "lead_en": "Blown Away installs and maintains air conditioning, cold rooms, electrical systems and lighting for homes, hotels, churches and businesses. Based in Kigali, serving all of Rwanda, and growing across the region.",
-  "lead_rw": "Blown Away ishyiraho kandi ikabungabunga AC, ibyumba bikonje, amashanyarazi n'amatara mu ngo, amahoteli, insengero n'ibigo. Dukorera i Kigali, tugakorera u Rwanda rwose, kandi tugenda twagukira mu karere.",
+  "title_en": "Cooler buildings. Safer power. Lower bills. All across Kigali.",
+  "title_rw": "Inyubako zikonje neza. Amashanyarazi atekanye. Fagitire nto. I Kigali hose.",
+  "lead_en": "Blown Away installs and maintains air conditioning, fridges and cold rooms, electrical systems, protection and lighting for homes, hotels, churches and businesses. Based in Kigali, serving all of Kigali, and larger jobs across Rwanda.",
+  "lead_rw": "Blown Away ishyiraho kandi ikabungabunga AC, firigo n'ibyumba bikonje, amashanyarazi, ibirinda umuriro n'amatara mu ngo, amahoteli, insengero n'ibigo. Dukorera i Kigali hose, n'imirimo minini mu Rwanda hose.",
   "video": "",
   "stats_title_en": "Why buildings choose Blown Away",
   "stats_title_rw": "Impamvu inyubako zihitamo Blown Away",
   "stats": [
     {
-      "value": "5",
+      "value": "6",
       "label_en": "services under one call",
       "label_rw": "serivisi mu guhamagara rimwe"
     },

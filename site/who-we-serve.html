@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Who we serve | Blown Away AC &amp; Heating</title>
-<meta name="description" content="Homes, hotels, apartment blocks, churches and halls, offices, shops and food storage across Rwanda.">
+<meta name="description" content="Homes, hotels, apartment blocks, churches and halls, offices, shops and food storage in Kigali.">
 <meta property="og:title" content="Who we serve | Blown Away AC &amp; Heating">
-<meta property="og:description" content="Homes, hotels, apartment blocks, churches and halls, offices, shops and food storage across Rwanda.">
+<meta property="og:description" content="Homes, hotels, apartment blocks, churches and halls, offices, shops and food storage in Kigali.">
 <meta property="og:image" content="https://blownaway.pages.dev/img/share-all-v1.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -42,9 +42,10 @@
       <a href="./" class="nav-home"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="vertical-align:-3px;margin-right:8px"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/></svg>Home</a>
       <details><summary>What we do <svg width="16" height="16" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 4l4 4 4-4" stroke="currentColor" stroke-width="2" fill="none"/></svg></summary>
         <div class="sub">
-          <a href="ac-installation-maintenance.html"><b>AC installation &amp; maintenance</b><span>Split, cassette and multi-room</span></a>
+          <a href="ac-installation-maintenance.html"><b>AC &amp; fridges</b><span>AC, fridges, freezers</span></a>
           <a href="cold-rooms.html"><b>Cold rooms &amp; cooling</b><span>Chiller and freezer rooms</span></a>
           <a href="electrical-installation.html"><b>Electrical installation</b><span>Wiring, boards, safe circuits</span></a>
+          <a href="electrical-installation.html#earthing"><b>Earthing &amp; protection</b><span>Earth pits, SPD, RCD</span></a>
           <a href="lighting.html"><b>Lighting &amp; stage lighting</b><span>LED, halls and church stages</span></a>
           <a href="energy-audit.html"><b>Energy walk-through &amp; audit</b><span>Free online check · paid site visits</span></a>
           <a href="maintenance-plans.html"><b>Maintenance plans</b><span>Scheduled visits for buildings</span></a>
@@ -97,15 +98,15 @@
       <div style="display:flex;flex-direction:column;gap:14px">
         <span class="tag" style="align-self:flex-start">SITE VISIT</span>
         <h2>Book a site visit</h2>
-        <p style="color:var(--body);font-size:18px">An engineer checks your AC, fridges, lights and wiring and shows you where money is lost. The visit is paid and its price is agreed before we come. Advice on WhatsApp stays free.</p>
-        <p style="color:var(--muted)">Kigali and all of Rwanda · limited visits each week</p>
+        <p style="color:var(--body);font-size:18px">An engineer checks your AC, fridges, lights and wiring and shows you where money is lost. The visit and check cost {{p.visit_price}} RWF in Kigali; you pay for the job after it is done. Advice on WhatsApp stays free.</p>
+        <p style="color:var(--muted)">All of Kigali · outside Kigali for larger jobs</p>
       </div>
       <form class="book" id="book-form" novalidate>
         <label for="f-name">Your name<input id="f-name" name="name" type="text" autocomplete="name" required></label>
         <label for="f-phone">Phone<input id="f-phone" name="phone" type="tel" placeholder="07…" autocomplete="tel" required></label>
         <label for="f-area">Area / district<input id="f-area" name="area" type="text" placeholder="e.g. Kicukiro, Musanze"></label>
         <label for="f-type">Building<select id="f-type" name="type"><option>House</option><option>Hotel</option><option>Apartment block</option><option>Church / hall</option><option>Office / shop</option><option>Cold storage</option></select></label>
-        <label for="f-svc">Service<select id="f-svc" name="service"><option>Site visit / energy walk-through</option><option>AC installation / service</option><option>Cold room</option><option>Electrical</option><option>Lighting</option><option>Maintenance plan</option></select></label>
+        <label for="f-svc">Service<select id="f-svc" name="service"><option>Site visit / energy walk-through</option><option>AC installation / service</option><option>Fridge / freezer</option><option>Cold room</option><option>Electrical</option><option>Earthing &amp; protection</option><option>Lighting</option><option>Maintenance plan</option></select></label>
         <label for="f-day">Preferred day<input id="f-day" name="day" type="date"></label>
         <button class="btn btn-orange full" type="submit" style="justify-content:center">Send by WhatsApp</button>
         <p class="form-note full">Your request opens in WhatsApp, ready to send to {{s.phone}}.</p>
@@ -117,7 +118,7 @@
 </main>
 <section class="closing" aria-label="Get started">
   <div class="wrap">
-    <div><h2>Too hot, too costly, or not working? Let's look at it together.</h2><p>Free advice on WhatsApp · site visits across Rwanda</p></div>
+    <div><h2>Too hot, too costly, or not working? Let's look at it together.</h2><p>Free advice on WhatsApp · site visits across Kigali</p></div>
     <div style="display:flex;flex-wrap:wrap;gap:12px">
       <a class="btn btn-navy" href="contact.html">Book a site visit</a>
       <a class="btn" href="tel:+{{s.whatsapp}}" style="background:#fff;color:var(--ink)">{{s.phone}}</a>
