@@ -3,20 +3,20 @@
     {
       "kind": "electrical",
       "photo": "/img/uploads/earthing-5-connect-rods.jpg",
-      "title_en": "Earthing for a client's building",
-      "title_rw": "Gushyira earth ku nyubako y'umukiriya",
-      "subtitle_en": "Electrical · Kigali",
-      "subtitle_rw": "Amashanyarazi · Kigali",
+      "title_en": "Earthing for a building in Kacyiru",
+      "title_rw": "Gushyira earth ku nyubako i Kacyiru",
+      "subtitle_en": "Electrical · Kacyiru, Kigali",
+      "subtitle_rw": "Amashanyarazi · Kacyiru, Kigali",
       "story_en": "Pit dug, copper rods driven, charcoal and salt in layers, rods connected, cable run to the board, and tested.",
       "story_rw": "Icyobo cyacukuwe, rods z'umuringa zirashingwa, amakara n'umunyu mu byiciro, rods zirahuzwa, insinga ijyanwa ku kibaho, earth irapimwa."
     },
     {
       "kind": "electrical",
       "photo": "/img/uploads/board-spd-rcd.jpg",
-      "title_en": "SPD and main RCD on an old board",
-      "title_rw": "SPD na RCD nkuru ku kibaho gishaje",
-      "subtitle_en": "Electrical safety · Kigali",
-      "subtitle_rw": "Umutekano w'amashanyarazi · Kigali",
+      "title_en": "SPD and main RCD on an old board, Remera",
+      "title_rw": "SPD na RCD nkuru ku kibaho gishaje, Remera",
+      "subtitle_en": "Electrical safety · Remera, Kigali",
+      "subtitle_rw": "Umutekano w'amashanyarazi · Remera, Kigali",
       "story_en": "Added a surge protection device and a main RCD so surges go to earth and leaks trip safely.",
       "story_rw": "Twongeyeho SPD na RCD nkuru kugira ngo surge zijye muri earth kandi umuriro usohoka uhagarikwe mu mutekano."
     },
@@ -25,18 +25,18 @@
       "photo": "/img/uploads/ac-split-coil-dusty.jpg",
       "title_en": "Split and cassette AC service",
       "title_rw": "Gusukura no kugenzura AC (split na cassette)",
-      "subtitle_en": "AC maintenance · Kigali",
-      "subtitle_rw": "Kwita kuri AC · Kigali",
-      "story_en": "A service visit at a business in Kigali: wall split units and ceiling cassettes opened, filters and coils checked, wiring tested, and the outdoor units inspected.",
-      "story_rw": "Gusura ikigo i Kigali: AC zo ku rukuta n'izo muri plafo zarafunguwe, filtres na coil biragenzurwa, insinga zirapimwa, n'ibice byo hanze biragenzurwa."
+      "subtitle_en": "AC maintenance · Masoro Economic Zone",
+      "subtitle_rw": "Kwita kuri AC · Masoro Economic Zone",
+      "story_en": "A service visit at a company in the Masoro Economic Zone: wall split units and ceiling cassettes opened, filters and coils checked, wiring tested, and the outdoor units inspected.",
+      "story_rw": "Gusura ikigo kiri muri Masoro Economic Zone: AC zo ku rukuta n'izo muri plafo zarafunguwe, filtres na coil biragenzurwa, insinga zirapimwa, n'ibice byo hanze biragenzurwa."
     },
     {
       "kind": "lighting",
       "photo": "/img/uploads/lighting-hall-after.jpg",
       "title_en": "Church hall lighting, Kabeza",
       "title_rw": "Amatara y'inzu y'urusengero, Kabeza",
-      "subtitle_en": "Lighting installation · Kigali",
-      "subtitle_rw": "Gushyiraho amatara · Kigali",
+      "subtitle_en": "Lighting installation · Kabeza, Kigali",
+      "subtitle_rw": "Gushyiraho amatara · Kabeza, Kigali",
       "story_en": "Ceiling lights across the whole hall and light on the stage area: bright and even for services and events.",
       "story_rw": "Amatara ya plafo mu nzu yose n'urumuri ku ruhimbi: urumuri rwinshi kandi ruringaniye mu materaniro n'ibirori."
     },
@@ -45,8 +45,8 @@
       "photo": "",
       "title_en": "Cold room sliding door",
       "title_rw": "Urugi runyerera rw'icyumba gikonje",
-      "subtitle_en": "Cold room upgrade · Kigali",
-      "subtitle_rw": "Kuvugurura icyumba gikonje · Kigali",
+      "subtitle_en": "Cold room upgrade · Masoro, Kigali",
+      "subtitle_rw": "Kuvugurura icyumba gikonje · Masoro, Kigali",
       "story_en": "We converted the cold room door into a sliding door, so it saves space and closes tightly.",
       "story_rw": "Twahinduye urugi rw'icyumba gikonje ruba urugi runyerera, rutwara umwanya muto kandi rufunga neza."
     }
