@@ -1,0 +1,16 @@
+{
+  "name": "Blown Away AC & Heating",
+  "short_name": "Blown Away",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#0A2240",
+  "theme_color": "#0A2240",
+  "icons": [
+    {
+      "src": "/img/ac-buddy.jpg",
+      "sizes": "512x512",
+      "type": "image/jpeg"
+    }
+  ]
+}

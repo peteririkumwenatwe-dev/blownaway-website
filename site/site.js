@@ -345,3 +345,8 @@
   function upd(){ var m=row.scrollWidth-row.clientWidth-4; bs.forEach(function(b){ b.disabled=(+b.dataset.dir<0)?row.scrollLeft<=4:row.scrollLeft>=m; }); }
   bs.forEach(function(b){ b.addEventListener('click',function(){ var c=row.querySelector('.fc'); var w=c?c.getBoundingClientRect().width+16:300; row.scrollBy({left:(+b.dataset.dir)*w*(window.innerWidth>900?2:1),behavior:'smooth'}); }); });
   row.addEventListener('scroll',upd,{passive:true}); window.addEventListener('resize',upd); upd(); }); })();
+
+// The home page always opens at the top (no jumping back to where you were)
+(function(){ var p=location.pathname.replace(/\/+$/,''); var isHome=/(^|\/)(index\.html)?$/.test(p)||/\/rw$/.test(p);
+  if(!isHome||location.hash) return; try{ history.scrollRestoration='manual'; }catch(e){}
+  window.scrollTo(0,0); window.addEventListener('pageshow',function(e){ if(e.persisted) window.scrollTo(0,0); }); })();

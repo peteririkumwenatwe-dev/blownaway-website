@@ -650,3 +650,18 @@ body:has(.announce-top) .page-hero .wrap{padding-top:190px}
 @media(max-width:700px){.job-one-grid{grid-template-columns:1fr}}
 .jobs-head{padding-block:48px 0}.jobs-head h2{color:#0A2240;font-size:clamp(26px,4vw,38px);margin:0 0 4px}.jobs-head p{color:#566175;margin:0}
 .find.tech{background:#F5F8FC}.find.tech .fc b{margin-bottom:0}
+
+/* home: job stories teaser */
+.jobs-teaser{background:#F5F8FC;padding:48px 0}
+.jobs-teaser h2{color:#0A2240;font-size:clamp(26px,4vw,38px);margin:4px 0 6px}
+.jt-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:16px}
+.jt{display:block;background:#fff;border-radius:18px;overflow:hidden;text-decoration:none;color:inherit;box-shadow:0 2px 10px rgba(10,34,64,.06);transition:transform .15s}
+.jt:hover{transform:translateY(-3px)}
+.jt .slot{border-radius:0;margin:0}
+.jt b{display:block;color:#0A2240;font-size:18px;margin:12px 16px 4px}
+.jt p{margin:0 16px;color:#4b5565;font-size:15px;line-height:1.45}
+.jt span{display:block;margin:10px 16px 16px;color:#002F87;font-weight:700}
+.jt-all{display:inline-block;margin-top:18px;color:#002F87;font-weight:800}
+@media(max-width:800px){.jt-grid{grid-template-columns:1fr}}
+.nav-home{font-weight:800}
+.jobs-teaser + .promise{padding-top:56px}

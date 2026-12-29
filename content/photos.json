@@ -48,8 +48,6 @@
   "index_20": "/img/uploads/peter-job-wiring.jpg",
   "find_1": "/img/uploads/ac-split-coil-dusty.jpg",
   "find_2": "/img/uploads/ac-cassette-filter.jpg",
-  "find_3": "/img/uploads/ac-coil-mould.jpg",
-  "find_4": "/img/uploads/ac-outdoor-unit-boxed-in.jpg",
   "ac_visit_1": "/img/uploads/ac-cassette-open.jpg",
   "ac_visit_2": "/img/uploads/peter-cassette-filter.jpg",
   "ac_visit_3": "/img/uploads/ac-coil-close-up.jpg",
@@ -75,8 +73,9 @@
   "acjob_5": "/img/uploads/ac-outdoor-units-pair.jpg",
   "tech_1": "/img/uploads/peter-headlamp-check.jpg",
   "tech_2": "/img/uploads/peter-ceiling-inspection.jpg",
-  "tech_3": "/img/uploads/peter-earthing-work.jpg",
   "tech_4": "/img/uploads/peter-drilling.jpg",
-  "tech_5": "/img/uploads/peter-stage-sound.jpg",
-  "tech_6": "/img/uploads/peter-cassette-filter.jpg"
+  "tech_6": "/img/uploads/peter-cassette-filter.jpg",
+  "home_job_1": "/img/uploads/earthing-2-earth-rod.jpg",
+  "home_job_2": "/img/uploads/board-spd-rcd.jpg",
+  "home_job_3": "/img/uploads/ac-split-coil-dusty.jpg"
 }
