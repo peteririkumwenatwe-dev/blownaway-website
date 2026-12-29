@@ -65,10 +65,6 @@
   "acjob_3": "/img/uploads/ac-split-coil-dusty.jpg",
   "acjob_4": "/img/uploads/ac-terminal-block.jpg",
   "acjob_5": "/img/uploads/ac-outdoor-units-pair.jpg",
-  "tech_1": "/img/uploads/peter-headlamp-check.jpg",
-  "tech_2": "/img/uploads/peter-ceiling-inspection.jpg",
-  "tech_4": "/img/uploads/peter-drilling.jpg",
-  "tech_6": "/img/uploads/peter-cassette-filter.jpg",
   "home_job_1": "/img/uploads/earthing-5-connect-rods.jpg",
   "home_job_2": "/img/uploads/board-spd-rcd.jpg",
   "home_job_3": "/img/uploads/ac-split-coil-dusty.jpg",
@@ -96,5 +92,12 @@
   "brief_hotels_3": "/img/uploads/board-spd-rcd.jpg",
   "brief_homes_1": "/img/uploads/ac-split-coil-dusty.jpg",
   "brief_homes_2": "/img/uploads/peter-meter-close-up.jpg",
-  "brief_homes_3": "/img/uploads/earthing-5-connect-rods.jpg"
+  "brief_homes_3": "/img/uploads/earthing-5-connect-rods.jpg",
+  "tech_1": "/img/uploads/peter-earthing-work.jpg",
+  "tech_2": "/img/uploads/peter-cassette-filter.jpg",
+  "tech_3": "/img/uploads/peter-checking-the-meters.jpg",
+  "tech_4": "/img/uploads/peter-stage-sound.jpg",
+  "tech_5": "/img/uploads/peter-ceiling-inspection.jpg",
+  "tech_6": "/img/uploads/peter-drilling.jpg",
+  "tech_7": "/img/uploads/peter-technical-room.jpg"
 }

@@ -222,6 +222,7 @@ content:
       - { name: tech_4, label: "About — Technician at work, photo 4", type: image }
       - { name: tech_5, label: "About — Technician at work, photo 5", type: image }
       - { name: tech_6, label: "About — Technician at work, photo 6", type: image }
+      - { name: tech_7, label: "About — Technician at work, photo 7", type: image }
       - { name: ac_visit_1, label: "AC page — Service visit step 1", type: image }
       - { name: ac_visit_2, label: "AC page — Service visit step 2", type: image }
       - { name: ac_visit_3, label: "AC page — Service visit step 3", type: image }
