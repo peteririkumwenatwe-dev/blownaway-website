@@ -189,6 +189,7 @@ content:
       - { name: index_18, label: "Home page — On the job row, photo 2 (tall)", type: image }
       - { name: index_19, label: "Home page — On the job row, photo 3 (tall)", type: image }
       - { name: index_20, label: "Home page — On the job row, photo 4 (tall)", type: image }
+      - { name: index_21, label: "Home page — On the job row, photo 5 (tall)", type: image }
       - { name: find_1, label: "Home page — What we find, photo 1", type: image }
       - { name: find_2, label: "Home page — What we find, photo 2", type: image }
       - { name: find_3, label: "Home page — What we find, photo 3", type: image }
