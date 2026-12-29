@@ -378,3 +378,7 @@
   var inside=false; try{ inside=!!document.referrer&&new URL(document.referrer).origin===location.origin; }catch(e){}
   var nav=(performance.getEntriesByType&&performance.getEntriesByType('navigation')[0]||{}).type; if(nav==='reload') inside=false;
   if(!inside&&!location.hash) setTimeout(start,1500); })();
+
+// card landing pages: Blowy types the greeting
+(function(){ var el=document.getElementById('lp-type'); if(!el) return; var t=el.getAttribute('data-text'); if(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches) return; el.textContent=''; var n=0;
+  (function step(){ n++; el.textContent=t.slice(0,n); if(n<t.length) setTimeout(step,/[.,:!?]/.test(t[n-1])?240:45); })(); })();
