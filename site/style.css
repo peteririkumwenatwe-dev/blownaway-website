@@ -673,7 +673,7 @@ body:has(.announce-top) .page-hero .wrap{padding-top:190px}
 .find[hidden],.jobs-head[hidden]{display:none!important}
 
 /* welcome cards (home): right side, one at a time, typed slowly */
-.tip{position:fixed;right:max(20px,env(safe-area-inset-right,0px));bottom:calc(20px + env(safe-area-inset-bottom,0px));z-index:70;width:min(360px,calc(100vw - 40px));pointer-events:none}
+.tip{position:fixed;right:max(20px,env(safe-area-inset-right,0px));bottom:calc(20px + env(safe-area-inset-bottom,0px));z-index:70;width:min(390px,calc(100vw - 40px));pointer-events:none}
 .tip.point{bottom:calc(96px + env(safe-area-inset-bottom,0px))}
 @media (max-width:1020px){.tip{bottom:calc(84px + env(safe-area-inset-bottom,0px))}.tip.point{bottom:calc(156px + env(safe-area-inset-bottom,0px))}}
 .tipc{position:relative;display:flex;gap:10px;align-items:flex-start;background:#fff;color:#0A2240;border-radius:18px;padding:12px 14px;box-shadow:0 10px 30px rgba(10,34,64,.28);border:1.5px solid #cfe0f6;opacity:0;transform:translateY(16px) scale(.97);transition:opacity .45s,transform .45s;pointer-events:auto}
@@ -681,7 +681,8 @@ body:has(.announce-top) .page-hero .wrap{padding-top:190px}
 .tip.point .tipc::after{content:"";position:absolute;right:20px;bottom:-10px;width:18px;height:18px;background:#fff;border-right:1.5px solid #cfe0f6;border-bottom:1.5px solid #cfe0f6;transform:rotate(45deg)}
 .tipb{width:44px;height:44px;flex:none;border-radius:50%;background:#EEF5FD;object-fit:contain;padding:2px}
 .tipt{flex:1;min-width:0}
-.tipt p{margin:0;font-size:16px;line-height:1.45;font-weight:600}
+.tipt p{margin:0;font-size:18px;line-height:1.45;font-weight:600}
+@media (max-width:480px){.tipt p{font-size:17px}}
 .tipph{display:block;width:100%;height:96px;object-fit:cover;border-radius:10px;margin-bottom:8px}
 .tipcur{display:inline-block;width:2px;height:1em;background:#002F87;margin-left:2px;vertical-align:-2px;animation:tipblink 1s steps(2) infinite}
 @keyframes tipblink{50%{opacity:0}}
