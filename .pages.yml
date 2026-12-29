@@ -199,6 +199,25 @@ content:
       - { name: find_10, label: "Home page — Why maintenance, card 10", type: image }
       - { name: find_11, label: "Home page — Why maintenance, card 11", type: image }
       - { name: find_12, label: "Home page — Why maintenance, card 12", type: image }
+      - { name: earth_1, label: "Earthing job story, photo 1", type: image }
+      - { name: earth_2, label: "Earthing job story, photo 2", type: image }
+      - { name: earth_3, label: "Earthing job story, photo 3", type: image }
+      - { name: earth_4, label: "Earthing job story, photo 4", type: image }
+      - { name: earth_5, label: "Earthing job story, photo 5", type: image }
+      - { name: earth_6, label: "Earthing job story, photo 6", type: image }
+      - { name: earth_7, label: "Earthing job story, photo 7", type: image }
+      - { name: job_board, label: "Board job (SPD + RCD), photo", type: image }
+      - { name: acjob_1, label: "AC service job story, photo 1", type: image }
+      - { name: acjob_2, label: "AC service job story, photo 2", type: image }
+      - { name: acjob_3, label: "AC service job story, photo 3", type: image }
+      - { name: acjob_4, label: "AC service job story, photo 4", type: image }
+      - { name: acjob_5, label: "AC service job story, photo 5", type: image }
+      - { name: tech_1, label: "About — Technician at work, photo 1", type: image }
+      - { name: tech_2, label: "About — Technician at work, photo 2", type: image }
+      - { name: tech_3, label: "About — Technician at work, photo 3", type: image }
+      - { name: tech_4, label: "About — Technician at work, photo 4", type: image }
+      - { name: tech_5, label: "About — Technician at work, photo 5", type: image }
+      - { name: tech_6, label: "About — Technician at work, photo 6", type: image }
       - { name: ac_visit_1, label: "AC page — Service visit step 1", type: image }
       - { name: ac_visit_2, label: "AC page — Service visit step 2", type: image }
       - { name: ac_visit_3, label: "AC page — Service visit step 3", type: image }

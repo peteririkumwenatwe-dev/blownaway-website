@@ -1,6 +1,26 @@
 {
   "items": [
     {
+      "kind": "electrical",
+      "photo": "/img/uploads/earthing-2-earth-rod.jpg",
+      "title_en": "Earthing for a client's building",
+      "title_rw": "Gushyira earth ku nyubako y'umukiriya",
+      "subtitle_en": "Electrical · Kigali",
+      "subtitle_rw": "Amashanyarazi · Kigali",
+      "story_en": "Pit dug, copper earth rod driven, cable fixed, filled with charcoal and salt in layers, watered in and tested.",
+      "story_rw": "Icyobo cyacukuwe, earth rod y'umuringa irashingwa, insinga irafatishwa, cyuzuzwa amakara n'umunyu mu byiciro, gisukwamo amazi, earth irapimwa."
+    },
+    {
+      "kind": "electrical",
+      "photo": "/img/uploads/board-spd-rcd.jpg",
+      "title_en": "SPD and main RCD on an old board",
+      "title_rw": "SPD na RCD nkuru ku kibaho gishaje",
+      "subtitle_en": "Electrical safety · Kigali",
+      "subtitle_rw": "Umutekano w'amashanyarazi · Kigali",
+      "story_en": "Added a surge protection device and a main RCD so surges go to earth and leaks trip safely.",
+      "story_rw": "Twongeyeho SPD na RCD nkuru kugira ngo surge zijye muri earth kandi umuriro usohoka uhagarikwe mu mutekano."
+    },
+    {
       "kind": "ac",
       "photo": "/img/uploads/ac-split-coil-dusty.jpg",
       "title_en": "Split and cassette AC service",

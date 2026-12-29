@@ -636,3 +636,17 @@ body:has(.announce-top) .page-hero .wrap{padding-top:190px}
 .find-row b{display:block;color:#0A2240;font-size:17px;margin:8px 14px 4px}
 .find-row p{margin:0 14px;color:#4b5565;font-size:15px;line-height:1.45}
 @media(max-width:640px){.find-nav{display:none}.find-row .fc{flex-basis:82%}}
+
+/* job stories */
+.find.story{background:#fff;padding:48px 0 32px}
+.find.story + .find{padding-top:24px}
+.find.story .find-row .fc{flex-basis:clamp(220px,22vw,260px)}
+.job-pr p{max-width:760px;margin:6px 0 4px;color:#33405a;font-size:17px;line-height:1.5}
+.job-res{margin-top:14px;background:#E7F6EC;border-left:4px solid #138a43;border-radius:0 12px 12px 0;padding:12px 16px;color:#0d3b22;max-width:760px;font-size:16px;line-height:1.5}
+.find.job-one{background:#F5F8FC;padding:48px 0}
+.job-one-grid{display:grid;grid-template-columns:minmax(220px,340px) 1fr;gap:28px;align-items:center}
+.job-one-grid p{color:#33405a;font-size:17px;line-height:1.5;max-width:640px}
+.job-one-grid h2{color:#0A2240;font-size:clamp(24px,3.4vw,34px);margin:4px 0 10px}
+@media(max-width:700px){.job-one-grid{grid-template-columns:1fr}}
+.jobs-head{padding-block:48px 0}.jobs-head h2{color:#0A2240;font-size:clamp(26px,4vw,38px);margin:0 0 4px}.jobs-head p{color:#566175;margin:0}
+.find.tech{background:#F5F8FC}.find.tech .fc b{margin-bottom:0}
