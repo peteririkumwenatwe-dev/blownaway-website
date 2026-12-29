@@ -352,8 +352,17 @@
   if(!isHome||location.hash) return; try{ history.scrollRestoration='manual'; }catch(e){}
   window.scrollTo(0,0); window.addEventListener('pageshow',function(e){ if(e.persisted) window.scrollTo(0,0); }); })();
 
+// Language: English is the default; the choice is remembered, and the welcome cards play in the chosen language
+(function(){ var RW=document.documentElement.lang==='rw';
+  function save(l){ try{ localStorage.setItem('bw-lang',l); }catch(e){} }
+  document.querySelectorAll('.lang a').forEach(function(a){ a.addEventListener('click',function(){ var l=/kinyarwanda/i.test(a.textContent)?'rw':'en'; save(l); if(l!==(RW?'rw':'en')){ try{ sessionStorage.setItem('bw-wel','1'); }catch(e){} } }); });
+  var saved=''; try{ saved=localStorage.getItem('bw-lang')||''; }catch(e){}
+  var inside=false; try{ inside=!!document.referrer&&new URL(document.referrer).origin===location.origin; }catch(e){}
+  if(!RW&&saved==='rw'&&!inside&&!/[?&]lang=en/.test(location.search)){ var to=[].slice.call(document.querySelectorAll('.lang a')).find(function(a){ return /kinyarwanda/i.test(a.textContent); }); if(to){ window.__bwGo=true; try{ sessionStorage.setItem('bw-wel','1'); }catch(e){} location.replace(to.href+location.hash); } }
+})();
+
 // Welcome cards on the home page: one at a time on the right, typed slowly; the chat button hides while they play, then comes back and the last card points to it
-(function(){ var box=document.getElementById('tip'); if(!box) return; var ask=document.querySelector('.ask');
+(function(){ var box=document.getElementById('tip'); if(!box||window.__bwGo) return; var ask=document.querySelector('.ask');
   var cards=[].slice.call(box.querySelectorAll('template')).map(function(t){ var d=document.createElement('textarea'); d.innerHTML=t.innerHTML; return {img:t.getAttribute('data-img'), txt:d.value}; });
   var run=0, timers=[], reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
   function later(f,ms){ timers.push(setTimeout(f,ms)); }
@@ -381,7 +390,8 @@
   var r=document.getElementById('wel-replay'); r&&r.addEventListener('click',start);
   var inside=false; try{ inside=!!document.referrer&&new URL(document.referrer).origin===location.origin; }catch(e){}
   var nav=(performance.getEntriesByType&&performance.getEntriesByType('navigation')[0]||{}).type; if(nav==='reload') inside=false;
-  if(!inside&&!location.hash) setTimeout(start,1500); })();
+  var again=false; try{ again=sessionStorage.getItem('bw-wel')==='1'; sessionStorage.removeItem('bw-wel'); }catch(e){}
+  if((!inside||again)&&!location.hash) setTimeout(start,1500); })();
 
 // card landing pages: Blowy types the greeting
 (function(){ var el=document.getElementById('lp-type'); if(!el) return; var t=el.getAttribute('data-text'); if(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches) return; el.textContent=''; var n=0;
