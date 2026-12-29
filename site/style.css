@@ -731,3 +731,10 @@ body.tip-run .wel-replay{opacity:0;pointer-events:none}
 .bprice ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:6px 16px;color:#dfe8f7}
 @media(max-width:560px){.bprice ul{grid-template-columns:1fr}}
 .tiplogo{background:#0A2240!important;padding:9px 7px!important;border-radius:12px!important;box-sizing:border-box}
+
+/* share page */
+.share-box{max-width:720px}.sh-l{display:block;font-weight:800;color:#0A2240;margin-bottom:6px}
+.sh-in{width:100%;font:inherit;font-size:18px;padding:14px 16px;border:2px solid #c9d6ec;border-radius:14px;margin-bottom:18px}
+.sh-btns{display:grid;gap:16px}.sh-b{display:block;border-radius:18px;overflow:hidden;background:#0A2240;color:#fff;text-decoration:none;box-shadow:0 6px 20px rgba(10,34,64,.15)}
+.sh-b img{display:block;width:100%;height:auto}.sh-b span{display:block;padding:16px 18px;font-weight:900;font-size:19px;background:#25D366}
+.sh-note{color:#566175;margin-top:16px}

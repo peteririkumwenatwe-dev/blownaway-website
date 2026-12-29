@@ -387,3 +387,11 @@
 (function(){ var el=document.getElementById('brief-for'); if(!el) return; var to=''; try{ to=(new URLSearchParams(location.search).get('to')||'').trim().slice(0,60); }catch(e){}
   if(!to) return; el.textContent='Prepared for '+to; el.hidden=false;
   document.querySelectorAll('[data-brief-wa]').forEach(function(a){ a.href=a.href.replace('text=','text='+encodeURIComponent('['+to+'] ')); }); })();
+
+// share page: opens WhatsApp with the message and the right link already written
+(function(){ var bs=document.querySelectorAll('.sh-b'); if(!bs.length) return; var inp=document.getElementById('sh-name');
+  var MSG={hotels:'Hello! I am Peter from Blown Away AC & Heating. Here is a one-minute brief for your building:',homes:'Hello! I am Peter from Blown Away AC & Heating. Here is a one-minute look at how we keep homes cool and safe:'};
+  bs.forEach(function(b){ b.addEventListener('click',function(e){ e.preventDefault(); var k=b.getAttribute('data-kind'), n=(inp.value||'').trim();
+    var url='https://blownaway.pages.dev/'+k+(n?'?to='+encodeURIComponent(n):'');
+    var text=url+'\n\n'+MSG[k]+' Any question, just reply here. Advice is free.';
+    location.href='https://wa.me/?text='+encodeURIComponent(text); }); }); })();
