@@ -93,8 +93,8 @@
   <div class="wrap">
     <p class="eyebrow">Ku kazi</p>
     <h2 id="onjob-h">Injeniyeri wacu ari mu kazi</h2>
-    <p class="onjob-sub">Gufungura AC, kugenzura ibyuma by’amashanyarazi n’insinga, no gukorera hejuru ya plafo aho ibibazo byihishe.</p>
-    <ul class="onjob-row"><li><div class="slot" data-photo="index_17" style="aspect-ratio:4/5">Photo: gufungura AC yo muri plafo</div></li><li><div class="slot" data-photo="index_18" style="aspect-ratio:4/5">Photo: kuzamuka muri plafo</div></li><li><div class="slot" data-photo="index_19" style="aspect-ratio:4/5">Photo: gupima insinga za AC</div></li><li><div class="slot" data-photo="index_20" style="aspect-ratio:4/5">Photo: gutunganya insinga</div></li></ul>
+    <p class="onjob-sub">Mu byobo bya terre, mu nsengero, ku ngazi no mu byumba bya tekiniki: aho ikibazo kiri hose, turajya tukareba.</p>
+    <ul class="onjob-row"><li><div class="slot" data-photo="index_17" style="aspect-ratio:4/5">Ifoto: gucukura icyobo cya terre</div></li><li><div class="slot" data-photo="index_18" style="aspect-ratio:4/5">Ifoto: gutunganya amajwi ya stage mu rusengero</div></li><li><div class="slot" data-photo="index_19" style="aspect-ratio:4/5">Ifoto: gutobora ngo dushyireho ikintu gishya</div></li><li><div class="slot" data-photo="index_20" style="aspect-ratio:4/5">Ifoto: kugenzura icyumba cya tekiniki</div></li></ul>
   </div>
 </section>
 
@@ -303,25 +303,7 @@
   </div>
 </section>
 
-<section class="sec" id="work" aria-labelledby="work-h">
-  <div class="wrap">
-    <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:16px">
-      <div class="sec-head"><p class="eyebrow">Ibikorwa byacu</p><h2 id="work-h">Ibikorwa biheruka</h2></div>
-      <a class="link-arrow" href="our-work.html">Reba ibikorwa byose →</a>
-    </div>
-    <div class="reviews" style="margin-top:32px">
-      {{#each projects limit=3}}<a class="review" href="our-work.html" style="text-decoration:none;color:inherit;padding:0;border:0">{{#if it.photo}}<div class="slot has-photo" style="aspect-ratio:4/3"><img src="{{it.photo}}" alt="{{it.title_rw|it.title_en}}" loading="lazy"></div>{{else}}<div class="slot" style="aspect-ratio:4/3">{{it.title_rw|it.title_en}}</div>{{/if}}<b style="font-size:19px">{{it.title_rw|it.title_en}}</b><span style="color:var(--muted)">{{it.subtitle_rw|it.subtitle_en}}</span></a>{{/each}}
-    </div>
-  </div>
-</section>
-
-{{#if home.stats}}<section class="stats-band on-dark" aria-labelledby="stats-h">
-  <div class="wrap">
-    <p class="eyebrow">Blown Away AC &amp; Heating Ltd</p>
-    <h2 id="stats-h">{{home.stats_title_rw|home.stats_title_en}}</h2>
-    <div class="stats">{{#each home.stats}}<div class="stat"><b>{{it.value}}</b><span>{{it.label_rw|it.label_en}}</span></div>{{/each}}</div>
-  </div>
-</section>{{/if}}
+{{#if home.stats}}{{/if}}
 
 {{#if reviews}}<section class="sec" aria-labelledby="rev-h">
   <div class="wrap">
@@ -377,7 +359,7 @@
   <div class="wrap foot-bottom"><span>© 2026 Blown Away AC &amp; Heating Ltd · Yanditswe muri RDB</span><span>Kigali, Rwanda</span></div>
 </footer>
 
-<div class="tip" id="tip" aria-live="polite" data-blowy="../img/ac-buddy.jpg"><template data-img="">Muraho! 👋 *WARI UZI KO* inyubako nyinshi zishyura amashanyarazi *KUGEZA KURI 25% BIRENZE* ibyo zikeneye? Urashaka kumenya impamvu?</template><template data-img="/img/uploads/ac-split-coil-dusty.jpg">*IMPAMVU YA 1: UMUKUNGUGU.* Coil ya AC cyangwa ya firigo yuzuye umukungugu ikora *IGIHE KIREKIRE KANDI CYANE* ngo itange ubukonje bumwe. Wishyura buri saha yiyongereye.</template><template data-img="">*IMPAMVU YA 2: IMIPIRA Y’INZUGI YASHAJE.* Urugi rwa firigo cyangwa rw’icyumba gikonje rudafunga neza rureka ubukonje *BUSOHOKA UMUNSI WOSE*.</template><template data-img="/img/uploads/lighting-hall-before.jpg">*IMPAMVU YA 3: AMATARA ASHAJE.* Amatara ya kera akoresha *AMASHANYARAZI MENSHI CYANE* kurusha LED ngo atange urumuri rumwe.</template><template data-img="/img/uploads/electrical-loose-ceiling-cables.jpg">*IMPAMVU YA 4: INSINGA ZIREKUYE.* Aho insinga zirekuye *HARASHYUHA HAGAPFUSHA AMASHANYARAZI*, kandi bishobora gutera inkongi.</template><template data-img="/img/uploads/ac-outdoor-unit-rusty-frame.jpg">*N’IKIRUTA BYOSE: KUDAKORERA IBIKORESHO ISUKU N’IGENZURA.* Ibibazo bito bikura bigatuma ibikoresho bipfa. Gusana *AC IMWE* bishobora gutwara *HAFI 200,000 RWF*, naho kugura nshya *HAFI 1,000,000 RWF*.</template><template data-img="">Iyo ni AC imwe gusa. Ongeraho firigo, icyumba gikonje, insinga n’amatara. 😟 *BITE NKUBWIYE KO* *GUHAMAGARA RIMWE* bishobora kwita kuri *BYOSE*? *SERIVISI 6. ITSINDA 1. NIMERO 1.* 👇</template><template data-img="/img/uploads/ac-split-opened.jpg">❄️ *1 · AC NO GUKONJESHA.* AC, ibyumba bikonje, kandi yego: *NA FIRIGO YAWE!*</template><template data-img="/img/uploads/peter-wiring-work.jpg">🔌 *2 · AMASHANYARAZI.* Insinga na tableau *BITEKANYE, BITUNGANYE, BYANDITSEHO*.</template><template data-img="/img/uploads/board-spd-rcd.jpg">🛡️ *3 · KURINDA.* Umuriro mwinshi *WATWIKA IMASHINI ZAWE?* Terre, SPD na RCD birabikumira.</template><template data-img="/img/uploads/peter-energy-check-at-the-board.jpg">⚡ *4 · IGENZURA RYA ENERGIE.* Tumenya *AHO AMAFARANGA YAWE APFIRA*, n’icyo gukosora mbere.</template><template data-img="/img/uploads/lighting-hall-after.jpg">💡 *5 · AMATARA.* *URUMURI RWINSHI, FAGITIRE NTO*, hamwe na LED n’amatara ya stage.</template><template data-img="">📱 *6 · IGENZURA KURI INTERNET.* Ibibazo 7, iminota 2, *NTA KIGUZI*.</template><template data-img="">*ZOSE ESHESHATU, GUHAMAGARA RIMWE:* kwitabwaho byuzuye ku ngo, inyubako zo guturamo n’ibigo bito i Kigali guhera kuri *{{p.full_price}} RWF KU KWEZI*, no ku mahoteli guhera kuri *{{p.hotel_price}} RWF*: munsi y’igiciro cya *AC NSHYA IMWE*, hamwe no gusurwa {{p.visits_month}} ku kwezi no gusana bikubiyemo.</template><template data-img="ask">Ufite amatsiko? 👀 *BAZA UMUTEKINISIYE UBU*: kanda akamenyetso k’ubutumwa hepfo. 👇</template></div>
+<div class="tip" id="tip" aria-live="polite" data-blowy="../img/ac-buddy.jpg"><template data-img="">Muraho! 👋 *WARI UZI KO* inyubako nyinshi zishyura amashanyarazi *KUGEZA KURI 25% BIRENZE* ibyo zikeneye? Urashaka kumenya impamvu?</template><template data-img="/img/uploads/ac-coil-close-up.jpg">*IMPAMVU YA 1: UMUKUNGUGU.* Coil ya AC cyangwa ya firigo yuzuye umukungugu ikora *IGIHE KIREKIRE KANDI CYANE* ngo itange ubukonje bumwe. Wishyura buri saha yiyongereye.</template><template data-img="">*IMPAMVU YA 2: IMIPIRA Y’INZUGI YASHAJE.* Urugi rwa firigo cyangwa rw’icyumba gikonje rudafunga neza rureka ubukonje *BUSOHOKA UMUNSI WOSE*.</template><template data-img="/img/uploads/lighting-hall-before.jpg">*IMPAMVU YA 3: AMATARA ASHAJE.* Amatara ya kera akoresha *AMASHANYARAZI MENSHI CYANE* kurusha LED ngo atange urumuri rumwe.</template><template data-img="/img/uploads/peter-job-ceiling-access.jpg">*IMPAMVU YA 4: INSINGA ZIREKUYE.* Aho insinga zirekuye *HARASHYUHA HAGAPFUSHA AMASHANYARAZI*, kandi bishobora gutera inkongi.</template><template data-img="/img/uploads/ac-outdoor-unit-weathered.jpg">*N’IKIRUTA BYOSE: KUDAKORERA IBIKORESHO ISUKU N’IGENZURA.* Ibibazo bito bikura bigatuma ibikoresho bipfa. Gusana *AC IMWE* bishobora gutwara *HAFI 200,000 RWF*, naho kugura nshya *HAFI 1,000,000 RWF*.</template><template data-img="">Iyo ni AC imwe gusa. Ongeraho firigo, icyumba gikonje, insinga n’amatara. 😟 *BITE NKUBWIYE KO* *GUHAMAGARA RIMWE* bishobora kwita kuri *BYOSE*? *SERIVISI 6. ITSINDA 1. NIMERO 1.* 👇</template><template data-img="/img/uploads/ac-split-opened.jpg">❄️ *1 · AC NO GUKONJESHA.* AC, ibyumba bikonje, kandi yego: *NA FIRIGO YAWE!*</template><template data-img="/img/uploads/peter-wiring-work.jpg">🔌 *2 · AMASHANYARAZI.* Insinga na tableau *BITEKANYE, BITUNGANYE, BYANDITSEHO*.</template><template data-img="/img/uploads/earthing-4b-pit-filled.jpg">🛡️ *3 · KURINDA.* Umuriro mwinshi *WATWIKA IMASHINI ZAWE?* Terre, SPD na RCD birabikumira.</template><template data-img="/img/uploads/peter-energy-check-at-the-board.jpg">⚡ *4 · IGENZURA RYA ENERGIE.* Tumenya *AHO AMAFARANGA YAWE APFIRA*, n’icyo gukosora mbere.</template><template data-img="/img/uploads/lighting-stage-area.jpg">💡 *5 · AMATARA.* *URUMURI RWINSHI, FAGITIRE NTO*, hamwe na LED n’amatara ya stage.</template><template data-img="">📱 *6 · IGENZURA KURI INTERNET.* Ibibazo 7, iminota 2, *NTA KIGUZI*.</template><template data-img="">*ZOSE ESHESHATU, GUHAMAGARA RIMWE:* kwitabwaho byuzuye ku ngo, inyubako zo guturamo n’ibigo bito i Kigali guhera kuri *{{p.full_price}} RWF KU KWEZI*, no ku mahoteli guhera kuri *{{p.hotel_price}} RWF*: munsi y’igiciro cya *AC NSHYA IMWE*, hamwe no gusurwa {{p.visits_month}} ku kwezi no gusana bikubiyemo.</template><template data-img="ask">Ufite amatsiko? 👀 *BAZA UMUTEKINISIYE UBU*: kanda akamenyetso k’ubutumwa hepfo. 👇</template></div>
 <div class="ask" id="ask">
   <div class="ask-panel" id="ask-panel" hidden role="dialog" aria-labelledby="ask-title">
     <div class="ask-head">

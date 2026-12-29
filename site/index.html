@@ -93,8 +93,8 @@
   <div class="wrap">
     <p class="eyebrow">On the job</p>
     <h2 id="onjob-h">Our engineer at work</h2>
-    <p class="onjob-sub">Opening AC units, checking boards and wiring, and working above the ceiling where problems hide.</p>
-    <ul class="onjob-row"><li><div class="slot" data-photo="index_17" style="aspect-ratio:4/5">Photo: opening a ceiling cassette AC</div></li><li><div class="slot" data-photo="index_18" style="aspect-ratio:4/5">Photo: going up through the ceiling</div></li><li><div class="slot" data-photo="index_19" style="aspect-ratio:4/5">Photo: testing the AC wiring</div></li><li><div class="slot" data-photo="index_20" style="aspect-ratio:4/5">Photo: sorting the wiring</div></li></ul>
+    <p class="onjob-sub">In pits, in church halls, on stairs and in technical rooms: wherever the problem is, we go and look.</p>
+    <ul class="onjob-row"><li><div class="slot" data-photo="index_17" style="aspect-ratio:4/5">Photo: digging an earth pit</div></li><li><div class="slot" data-photo="index_18" style="aspect-ratio:4/5">Photo: setting up stage sound in a church hall</div></li><li><div class="slot" data-photo="index_19" style="aspect-ratio:4/5">Photo: drilling for a new fixing</div></li><li><div class="slot" data-photo="index_20" style="aspect-ratio:4/5">Photo: checking a technical room</div></li></ul>
   </div>
 </section>
 
@@ -303,25 +303,7 @@
   </div>
 </section>
 
-<section class="sec" id="work" aria-labelledby="work-h">
-  <div class="wrap">
-    <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:16px">
-      <div class="sec-head"><p class="eyebrow">Our work</p><h2 id="work-h">Recent projects</h2></div>
-      <a class="link-arrow" href="our-work.html">See all projects →</a>
-    </div>
-    <div class="reviews" style="margin-top:32px">
-      {{#each projects limit=3}}<a class="review" href="our-work.html" style="text-decoration:none;color:inherit;padding:0;border:0">{{#if it.photo}}<div class="slot has-photo" style="aspect-ratio:4/3"><img src="{{it.photo}}" alt="{{it.title_en|it.title_en}}" loading="lazy"></div>{{else}}<div class="slot" style="aspect-ratio:4/3">{{it.title_en|it.title_en}}</div>{{/if}}<b style="font-size:19px">{{it.title_en|it.title_en}}</b><span style="color:var(--muted)">{{it.subtitle_en|it.subtitle_en}}</span></a>{{/each}}
-    </div>
-  </div>
-</section>
-
-{{#if home.stats}}<section class="stats-band on-dark" aria-labelledby="stats-h">
-  <div class="wrap">
-    <p class="eyebrow">Blown Away AC &amp; Heating Ltd</p>
-    <h2 id="stats-h">{{home.stats_title_en|home.stats_title_en}}</h2>
-    <div class="stats">{{#each home.stats}}<div class="stat"><b>{{it.value}}</b><span>{{it.label_en|it.label_en}}</span></div>{{/each}}</div>
-  </div>
-</section>{{/if}}
+{{#if home.stats}}{{/if}}
 
 {{#if reviews}}<section class="sec" aria-labelledby="rev-h">
   <div class="wrap">
@@ -377,7 +359,7 @@
   <div class="wrap foot-bottom"><span>© 2026 Blown Away AC &amp; Heating Ltd · Registered with RDB</span><span>Kigali, Rwanda</span></div>
 </footer>
 
-<div class="tip" id="tip" aria-live="polite" data-blowy="img/ac-buddy.jpg"><template data-img="">Hello! 👋 *DID YOU KNOW?* Many buildings pay *UP TO 25% MORE* for power than they need to. Want to know why?</template><template data-img="/img/uploads/ac-split-coil-dusty.jpg">*REASON 1: DUST.* A dusty AC or fridge coil works *LONGER AND HARDER* for the same cold. You pay for every extra hour.</template><template data-img="">*REASON 2: WORN DOOR SEALS.* A fridge or cold room door that doesn’t close tight lets the cold *LEAK OUT ALL DAY*.</template><template data-img="/img/uploads/lighting-hall-before.jpg">*REASON 3: OLD LIGHTS.* Old bulbs and tubes use *FAR MORE POWER* than LED for the same light.</template><template data-img="/img/uploads/electrical-loose-ceiling-cables.jpg">*REASON 4: LOOSE CABLES.* A loose connection *HEATS UP AND WASTES POWER*, and it can start a fire.</template><template data-img="/img/uploads/ac-outdoor-unit-rusty-frame.jpg">*AND THE BIGGEST ONE: MAINTENANCE NOT DONE.* Small problems grow into breakdowns. Repairing *ONE AC* can cost *ABOUT 200,000 RWF*, and a new one *AROUND 1,000,000 RWF*.</template><template data-img="">That’s just one AC. Now add the fridges, cold room, wiring and lights. 😟 *WHAT IF I TOLD YOU* *ONE CALL* can take care of *ALL OF IT*? *6 SERVICES. 1 TEAM. 1 NUMBER.* 👇</template><template data-img="/img/uploads/ac-split-opened.jpg">❄️ *1 · AC &amp; REFRIGERATION.* ACs, cold rooms, and yes: *YOUR FRIDGE AND FREEZER TOO!*</template><template data-img="/img/uploads/peter-wiring-work.jpg">🔌 *2 · ELECTRICAL INSTALLATION.* Wiring and boards done *SAFE, NEAT AND LABELLED*.</template><template data-img="/img/uploads/board-spd-rcd.jpg">🛡️ *3 · PROTECTION.* Could one surge *BURN YOUR MACHINES?* Earthing, SPD and RCD stop it.</template><template data-img="/img/uploads/peter-energy-check-at-the-board.jpg">⚡ *4 · ENERGY AUDIT.* We find *WHERE YOUR MONEY LEAKS*, and what to fix first.</template><template data-img="/img/uploads/lighting-hall-after.jpg">💡 *5 · LIGHTING.* *BRIGHTER HALLS, SMALLER BILLS*, with LED and stage scenes.</template><template data-img="">📱 *6 · FREE ONLINE CHECK.* 7 questions, 2 minutes, *ZERO COST*.</template><template data-img="">*ALL SIX, ONE CALL:* full care for homes, apartments and small companies in Kigali from *{{p.full_price}} RWF A MONTH*, and for hotels from *{{p.hotel_price}} RWF*: less than *ONE NEW AC*, with {{p.visits_month}} visits a month and repairs included.</template><template data-img="ask">Curious? 👀 *ASK A TECHNICIAN NOW*: tap the chat button below. 👇</template></div>
+<div class="tip" id="tip" aria-live="polite" data-blowy="img/ac-buddy.jpg"><template data-img="">Hello! 👋 *DID YOU KNOW?* Many buildings pay *UP TO 25% MORE* for power than they need to. Want to know why?</template><template data-img="/img/uploads/ac-coil-close-up.jpg">*REASON 1: DUST.* A dusty AC or fridge coil works *LONGER AND HARDER* for the same cold. You pay for every extra hour.</template><template data-img="">*REASON 2: WORN DOOR SEALS.* A fridge or cold room door that doesn’t close tight lets the cold *LEAK OUT ALL DAY*.</template><template data-img="/img/uploads/lighting-hall-before.jpg">*REASON 3: OLD LIGHTS.* Old bulbs and tubes use *FAR MORE POWER* than LED for the same light.</template><template data-img="/img/uploads/peter-job-ceiling-access.jpg">*REASON 4: LOOSE CABLES.* A loose connection *HEATS UP AND WASTES POWER*, and it can start a fire.</template><template data-img="/img/uploads/ac-outdoor-unit-weathered.jpg">*AND THE BIGGEST ONE: MAINTENANCE NOT DONE.* Small problems grow into breakdowns. Repairing *ONE AC* can cost *ABOUT 200,000 RWF*, and a new one *AROUND 1,000,000 RWF*.</template><template data-img="">That’s just one AC. Now add the fridges, cold room, wiring and lights. 😟 *WHAT IF I TOLD YOU* *ONE CALL* can take care of *ALL OF IT*? *6 SERVICES. 1 TEAM. 1 NUMBER.* 👇</template><template data-img="/img/uploads/ac-split-opened.jpg">❄️ *1 · AC &amp; REFRIGERATION.* ACs, cold rooms, and yes: *YOUR FRIDGE AND FREEZER TOO!*</template><template data-img="/img/uploads/peter-wiring-work.jpg">🔌 *2 · ELECTRICAL INSTALLATION.* Wiring and boards done *SAFE, NEAT AND LABELLED*.</template><template data-img="/img/uploads/earthing-4b-pit-filled.jpg">🛡️ *3 · PROTECTION.* Could one surge *BURN YOUR MACHINES?* Earthing, SPD and RCD stop it.</template><template data-img="/img/uploads/peter-energy-check-at-the-board.jpg">⚡ *4 · ENERGY AUDIT.* We find *WHERE YOUR MONEY LEAKS*, and what to fix first.</template><template data-img="/img/uploads/lighting-stage-area.jpg">💡 *5 · LIGHTING.* *BRIGHTER HALLS, SMALLER BILLS*, with LED and stage scenes.</template><template data-img="">📱 *6 · FREE ONLINE CHECK.* 7 questions, 2 minutes, *ZERO COST*.</template><template data-img="">*ALL SIX, ONE CALL:* full care for homes, apartments and small companies in Kigali from *{{p.full_price}} RWF A MONTH*, and for hotels from *{{p.hotel_price}} RWF*: less than *ONE NEW AC*, with {{p.visits_month}} visits a month and repairs included.</template><template data-img="ask">Curious? 👀 *ASK A TECHNICIAN NOW*: tap the chat button below. 👇</template></div>
 <div class="ask" id="ask">
   <div class="ask-panel" id="ask-panel" hidden role="dialog" aria-labelledby="ask-title">
     <div class="ask-head">

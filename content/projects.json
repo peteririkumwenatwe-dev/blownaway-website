@@ -8,7 +8,8 @@
       "subtitle_en": "Electrical · Kacyiru, Kigali",
       "subtitle_rw": "Amashanyarazi · Kacyiru, Kigali",
       "story_en": "Pit dug, copper rods driven, charcoal and salt in layers, rods connected, cable run to the board, and tested.",
-      "story_rw": "Icyobo cyacukuwe, rods z'umuringa zirashingwa, amakara n'umunyu mu byiciro, rods zirahuzwa, insinga ijyanwa ku kibaho, earth irapimwa."
+      "story_rw": "Icyobo cyacukuwe, rods z'umuringa zirashingwa, amakara n'umunyu mu byiciro, rods zirahuzwa, insinga ijyanwa ku kibaho, earth irapimwa.",
+      "story": "earthing"
     },
     {
       "kind": "electrical",
@@ -18,7 +19,8 @@
       "subtitle_en": "Electrical safety · Remera, Kigali",
       "subtitle_rw": "Umutekano w'amashanyarazi · Remera, Kigali",
       "story_en": "Added a surge protection device and a main RCD so surges go to earth and leaks trip safely.",
-      "story_rw": "Twongeyeho SPD na RCD nkuru kugira ngo surge zijye muri earth kandi umuriro usohoka uhagarikwe mu mutekano."
+      "story_rw": "Twongeyeho SPD na RCD nkuru kugira ngo surge zijye muri earth kandi umuriro usohoka uhagarikwe mu mutekano.",
+      "story": "board"
     },
     {
       "kind": "ac",
@@ -28,7 +30,8 @@
       "subtitle_en": "AC maintenance · Masoro Economic Zone",
       "subtitle_rw": "Kwita kuri AC · Masoro Economic Zone",
       "story_en": "A service visit at a company in the Masoro Economic Zone: wall split units and ceiling cassettes opened, filters and coils checked, wiring tested, and the outdoor units inspected.",
-      "story_rw": "Gusura ikigo kiri muri Masoro Economic Zone: AC zo ku rukuta n'izo muri plafo zarafunguwe, filtres na coil biragenzurwa, insinga zirapimwa, n'ibice byo hanze biragenzurwa."
+      "story_rw": "Gusura ikigo kiri muri Masoro Economic Zone: AC zo ku rukuta n'izo muri plafo zarafunguwe, filtres na coil biragenzurwa, insinga zirapimwa, n'ibice byo hanze biragenzurwa.",
+      "story": "ac-service"
     },
     {
       "kind": "lighting",
@@ -38,7 +41,8 @@
       "subtitle_en": "Lighting installation · Kabeza, Kigali",
       "subtitle_rw": "Gushyiraho amatara · Kabeza, Kigali",
       "story_en": "Ceiling lights across the whole hall and light on the stage area: bright and even for services and events.",
-      "story_rw": "Amatara ya plafo mu nzu yose n'urumuri ku ruhimbi: urumuri rwinshi kandi ruringaniye mu materaniro n'ibirori."
+      "story_rw": "Amatara ya plafo mu nzu yose n'urumuri ku ruhimbi: urumuri rwinshi kandi ruringaniye mu materaniro n'ibirori.",
+      "story": "church-lighting"
     },
     {
       "kind": "cold",

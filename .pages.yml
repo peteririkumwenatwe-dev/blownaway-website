@@ -109,6 +109,7 @@ content:
           - { name: title_en, label: "Title — English", type: string, required: true }
           - { name: title_rw, label: "Title — Kinyarwanda", type: string }
           - { name: subtitle_en, label: "Service · Area — English", type: string, description: "e.g. AC installation · Nyarutarama" }
+          - { name: story, label: "Has a step-by-step job story on the page? (earthing, board, ac-service, church-lighting) — leave empty to show it as a card", type: string }
           - { name: subtitle_rw, label: "Service · Area — Kinyarwanda", type: string }
           - { name: story_en, label: "Short story — English", type: text, description: "Need · what we did · result" }
           - { name: story_rw, label: "Short story — Kinyarwanda", type: text }

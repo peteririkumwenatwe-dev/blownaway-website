@@ -83,7 +83,7 @@
   <div class="filters" role="group" aria-label="Shungura ibikorwa">
     <button type="button" data-filter="all" aria-pressed="true">Byose</button><button type="button" data-filter="ac" aria-pressed="false">AC</button><button type="button" data-filter="cold" aria-pressed="false">Ibyumba bikonje</button><button type="button" data-filter="electrical" aria-pressed="false">Amashanyarazi</button><button type="button" data-filter="lighting" aria-pressed="false">Amatara</button>
   </div>
-  <div class="gallery">{{#each projects}}<article class="proj" data-kind="{{it.kind}}">{{#if it.photo}}<div class="slot has-photo"><img src="{{it.photo}}" alt="{{it.title_rw|it.title_en}}" loading="lazy"></div>{{else}}<div class="slot">{{it.title_rw|it.title_en}}</div>{{/if}}<b>{{it.title_rw|it.title_en}}</b><span>{{it.subtitle_rw|it.subtitle_en}}</span>{{#if it.story_en}}<p>{{it.story_rw|it.story_en}}</p>{{/if}}</article>{{/each}}</div>
+  
 </section>
 <section class="wrap jobs-head"><h2>Inkuru z’akazi</h2><p>Urashaka kureba ibyo twasanze? Buri murimo uvugwa intambwe ku yindi: <mark class="hl">IKIBAZO, ICYO TWAKOZE, IGISUBIZO</mark>.</p></section>
 <section class="find story" id="earthing" data-kind="electrical" aria-labelledby="earthing-h">
@@ -129,6 +129,7 @@
     <div class="job-res"><b>Icyavuyemo:</b> Ubu inzu ifite urumuri rwinshi kandi ruringaniye kuva imbere kugeza inyuma, kandi uruhimbi rurabonesheje.</div>
   </div>
 </section>
+<section class="wrap more-jobs" style="padding-block:8px 56px"><h2 style="margin-bottom:20px">Indi mirimo</h2><div class="gallery">{{#each projects}}{{#if it.story}}{{else}}<article class="proj" data-kind="{{it.kind}}">{{#if it.photo}}<div class="slot has-photo"><img src="{{it.photo}}" alt="{{it.title_rw|it.title_en}}" loading="lazy"></div>{{else}}<div class="slot">{{it.title_rw|it.title_en}}</div>{{/if}}<b>{{it.title_rw|it.title_en}}</b><span>{{it.subtitle_rw|it.subtitle_en}}</span>{{#if it.story_en}}<p>{{it.story_rw|it.story_en}}</p>{{/if}}</article>{{/if}}{{/each}}</div></section>
 </main>
 <section class="closing" aria-label="Tangira">
   <div class="wrap">
