@@ -363,7 +363,7 @@
     document.body.classList.toggle('tip-on',!last); box.classList.toggle('point',last);
     if(last&&ask){ ask.classList.add('ask-pulse'); later(function(){ ask.classList.remove('ask-pulse'); },9000); }
     var el=document.createElement('div'); el.className='tipc';
-    el.innerHTML='<img class="tipb" alt="" src="'+box.getAttribute('data-blowy')+'"><div class="tipt"><p><span></span><i class="tipcur"></i></p></div>';
+    el.innerHTML='<svg class="tipb tiplogo" viewBox="0 0 74 56" fill="none" stroke-linecap="round" aria-hidden="true"><path d="M4 16h40a10 10 0 1 0-10-10" stroke="#ffffff" stroke-width="6"/><path d="M4 30h56a9 9 0 1 1-9 9" stroke="#9fc0ff" stroke-width="6"/><path d="M14 44h22" stroke="#FFC600" stroke-width="6"/></svg><div class="tipt"><p><span></span><i class="tipcur"></i></p></div>';
     if(c.img&&c.img!=='ask'){ var im=document.createElement('img'); im.className='tipph'; im.alt=''; im.src=c.img; el.querySelector('.tipt').prepend(im); }
     if(last){ el.style.cursor='pointer'; el.addEventListener('click',function(){ var b=document.getElementById('ask-btn'); if(b) b.click(); stop(); }); }
     box.innerHTML=''; box.appendChild(el); requestAnimationFrame(function(){ el.classList.add('in'); });

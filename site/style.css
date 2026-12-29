@@ -730,3 +730,4 @@ body.tip-run .wel-replay{opacity:0;pointer-events:none}
 .bprice p{margin:0 0 10px;font-size:18px;line-height:1.5}.bprice b{color:#FFC72C}
 .bprice ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:6px 16px;color:#dfe8f7}
 @media(max-width:560px){.bprice ul{grid-template-columns:1fr}}
+.tiplogo{background:#0A2240!important;padding:9px 7px!important;border-radius:12px!important;box-sizing:border-box}
