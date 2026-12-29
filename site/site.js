@@ -351,3 +351,17 @@
 (function(){ var p=location.pathname.replace(/\/+$/,''); var isHome=/(^|\/)(index\.html)?$/.test(p)||/\/rw$/.test(p);
   if(!isHome||location.hash) return; try{ history.scrollRestoration='manual'; }catch(e){}
   window.scrollTo(0,0); window.addEventListener('pageshow',function(e){ if(e.persisted) window.scrollTo(0,0); }); })();
+
+// Welcome story on the home page: opens by itself on each new visit (once per browser session), 5 slides, tap to move, X to close
+(function(){ var w=document.getElementById('wel'); if(!w) return; var sl=[].slice.call(w.querySelectorAll('.wel-slide')), bars=[].slice.call(w.querySelectorAll('.wel-bars i')), i=0, t=null, T=[6000,7000,7000,10000,0], last=null;
+  function show(n){ i=Math.max(0,Math.min(sl.length-1,n)); sl.forEach(function(s,k){ s.classList.toggle('on',k===i); }); bars.forEach(function(b,k){ b.classList.remove('on'); b.classList.toggle('done',k<i); void b.offsetWidth; if(k===i){ b.style.setProperty('--wel-t',(T[i]||1)+'ms'); b.classList.add('on'); if(!T[i]) b.classList.add('done'); } }); clearTimeout(t); if(T[i]) t=setTimeout(function(){ show(i+1); },T[i]); }
+  function open(){ last=document.activeElement; w.hidden=false; document.body.style.overflow='hidden'; show(0); var x=w.querySelector('.wel-x'); x&&x.focus(); }
+  function close(){ clearTimeout(t); w.hidden=true; document.body.style.overflow=''; try{ sessionStorage.setItem('ba-wel','1'); }catch(e){} if(last&&last.focus) last.focus(); }
+  w.querySelector('.wel-x').addEventListener('click',close); w.querySelector('.wel-look').addEventListener('click',close);
+  w.querySelector('.wel-next').addEventListener('click',function(){ if(i<sl.length-1) show(i+1); });
+  w.querySelector('.wel-prev').addEventListener('click',function(){ show(i-1); });
+  w.querySelectorAll('a').forEach(function(a){ a.addEventListener('click',function(){ try{ sessionStorage.setItem('ba-wel','1'); }catch(e){} }); });
+  document.addEventListener('keydown',function(e){ if(w.hidden) return; if(e.key==='Escape') close(); if(e.key==='ArrowRight') show(i+1); if(e.key==='ArrowLeft') show(i-1); });
+  var r=document.getElementById('wel-replay'); r&&r.addEventListener('click',open);
+  var seen=false; try{ seen=sessionStorage.getItem('ba-wel')==='1'; }catch(e){}
+  if(!seen&&!location.hash) setTimeout(open,1800); })();
